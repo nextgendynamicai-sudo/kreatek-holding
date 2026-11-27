@@ -907,6 +907,400 @@
       line-height: 1.68;
     }
 
+    /* Editorial Reel Autoplay Showcase */
+    .reel-section {
+      background: linear-gradient(160deg, #f5ecf9 0%, #fbf7fc 55%, #f0e3f6 100%);
+      padding: 72px 0;
+    }
+
+    .reel-panel {
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(198, 120, 224, 0.38) 0%, transparent 42%),
+        radial-gradient(circle at 10% 88%, rgba(110, 28, 138, 0.45) 0%, transparent 48%),
+        linear-gradient(132deg, #380e52 0%, #6b1f84 54%, #2b0c3e 100%);
+      color: #fff;
+      padding: 40px 24px;
+      box-shadow: 0 26px 65px rgba(42, 10, 58, 0.2);
+      display: grid;
+      gap: 38px;
+      align-items: center;
+    }
+
+    .reel-panel::before {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      right: -180px;
+      top: -220px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .reel-copy {
+      position: relative;
+      z-index: 1;
+    }
+
+    .reel-copy .eyebrow {
+      color: #f5dafa;
+    }
+
+    .reel-copy .eyebrow::before {
+      background: #f0bef8;
+    }
+
+    .reel-copy h2 {
+      color: #fff;
+      margin: 14px 0 16px;
+    }
+
+    .reel-copy > p {
+      color: #efe0f5;
+      font-size: 16px;
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+
+    .modality-cards {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .modality-card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .modality-card:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.28);
+      transform: translateY(-2px);
+    }
+
+    .modality-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.15);
+      color: #f8d8ff;
+      display: grid;
+      place-items: center;
+      flex: none;
+    }
+
+    .modality-icon svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .modality-card strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+
+    .modality-card span {
+      display: block;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #ead7f2;
+    }
+
+    .reel-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .reel-actions .btn-primary {
+      background: #fff;
+      color: #5e1679;
+      box-shadow: 0 12px 30px rgba(18, 3, 26, 0.3);
+    }
+
+    .reel-actions .btn-primary:hover {
+      background: #f8ebfc;
+    }
+
+    .reel-actions .quiet-link {
+      color: #f7e4fc;
+      border-color: rgba(244, 206, 252, 0.65);
+    }
+
+    .reel-stage {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .reel-bezel {
+      width: min(334px, 100%);
+      padding: 8px;
+      border-radius: 30px;
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.08));
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      box-shadow: 0 28px 65px rgba(15, 3, 22, 0.48);
+    }
+
+    .reel-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 22px;
+      overflow: hidden;
+      background: #1d0829;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .reel-frame video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .reel-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(18, 4, 26, 0.48) 0%, transparent 22%, transparent 76%, rgba(18, 4, 26, 0.62) 100%);
+      pointer-events: none;
+    }
+
+    .reel-topbar {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .reel-handle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(24, 6, 34, 0.6);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .reel-handle:hover {
+      background: rgba(129, 36, 156, 0.85);
+    }
+
+    .reel-handle svg {
+      width: 14px;
+      height: 14px;
+      color: #f6c8ff;
+    }
+
+    .reel-icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(24, 6, 34, 0.6);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .reel-icon-btn:hover {
+      background: rgba(129, 36, 156, 0.85);
+      transform: scale(1.05);
+    }
+
+    .reel-icon-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .reel-icon-btn .icon-play {
+      display: none;
+    }
+
+    .reel-frame.is-paused .reel-icon-btn .icon-play {
+      display: block;
+    }
+
+    .reel-frame.is-paused .reel-icon-btn .icon-pause {
+      display: none;
+    }
+
+    .reel-sound-btn {
+      position: absolute;
+      right: 12px;
+      bottom: 16px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(24, 6, 34, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .reel-sound-btn:hover {
+      transform: translateY(-1px);
+      background: rgba(129, 36, 156, 0.9);
+    }
+
+    .reel-sound-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .reel-sound-btn .sound-on {
+      display: none;
+    }
+
+    .reel-frame.is-unmuted .reel-sound-btn {
+      background: rgba(129, 36, 156, 0.9);
+      border-color: rgba(247, 212, 255, 0.55);
+    }
+
+    .reel-frame.is-unmuted .reel-sound-btn .sound-on {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .reel-frame.is-unmuted .reel-sound-btn .sound-off {
+      display: none;
+    }
+
+    .reel-sound-off-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+
+    .eq-bars i {
+      display: block;
+      width: 2.5px;
+      background: #f8d8ff;
+      border-radius: 2px;
+      animation: eqBounce 0.85s ease-in-out infinite alternate;
+    }
+
+    .eq-bars i:nth-child(1) { height: 5px; animation-delay: 0s; }
+    .eq-bars i:nth-child(2) { height: 11px; animation-delay: 0.2s; }
+    .eq-bars i:nth-child(3) { height: 7px; animation-delay: 0.4s; }
+
+    @keyframes eqBounce {
+      from { transform: scaleY(0.45); }
+      to { transform: scaleY(1); }
+    }
+
+    .reel-tap-pop {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%) scale(0.8);
+      z-index: 3;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: rgba(24, 6, 34, 0.68);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .reel-tap-pop.active {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .reel-tap-pop svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .reel-tap-pop .pop-on {
+      display: none;
+    }
+
+    .reel-frame.is-unmuted .reel-tap-pop .pop-on {
+      display: grid;
+      place-items: center;
+    }
+
+    .reel-frame.is-unmuted .reel-tap-pop .pop-off {
+      display: none;
+    }
+
+    .reel-progress {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3.5px;
+      background: rgba(255, 255, 255, 0.22);
+      z-index: 3;
+    }
+
+    .reel-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #e7a7fa, #ffffff);
+      transition: width 0.15s linear;
+    }
+
     /* FAQ Accordion */
     .faq {
       background: var(--paper);
@@ -1458,6 +1852,16 @@
         gap: 28px;
       }
 
+      .reel-section {
+        padding: 96px 0;
+      }
+
+      .reel-panel {
+        grid-template-columns: 1.12fr 0.88fr;
+        padding: 56px 54px;
+        gap: 48px;
+      }
+
       .faq-grid {
         grid-template-columns: 0.82fr 1.18fr;
         gap: 7%;
@@ -1809,6 +2213,87 @@
       </div>
     </section>
 
+    <!-- EDITORIAL AUTOPLAY REEL SHOWCASE -->
+    <section id="en-video" class="section reel-section" aria-labelledby="reel-heading">
+      <div class="wrap">
+        <div class="reel-panel reveal">
+          <div class="reel-copy">
+            <span class="eyebrow">En voz de la doctora</span>
+            <h2 id="reel-heading">¿En el centro del país o fuera de Venezuela?</h2>
+            <p>Conoce de cerca a la Dra. Mariagni Mendoza y elige la modalidad de valoración pensada para acompañarte sin importar dónde te encuentres hoy.</p>
+
+            <div class="modality-cards">
+              <div class="modality-card" role="button" tabindex="0" data-modality="Presencial en Valencia · Mañana" style="cursor:pointer;">
+                <span class="modality-icon"><i data-lucide="map-pin"></i></span>
+                <div>
+                  <strong>Consulta presencial en Valencia</strong>
+                  <span>Centro Médico Dr. Rafael Guerra Méndez · Torre D, Piso 6, Consultorio 611. Atención directa para Carabobo y el centro del país.</span>
+                </div>
+              </div>
+              <div class="modality-card" role="button" tabindex="0" data-modality="Consulta Online (Otra ciudad / Exterior)" style="cursor:pointer;">
+                <span class="modality-icon"><i data-lucide="video"></i></span>
+                <div>
+                  <strong>Consulta online nacional e internacional</strong>
+                  <span>Si vives en otra ciudad o en el exterior, evaluamos tu caso por videollamada para planificar tu viaje y procedimiento con seguridad.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="reel-actions">
+              <a class="btn btn-primary" href="#agendar">
+                Coordinar mi consulta <i data-lucide="arrow-up-right"></i>
+              </a>
+              <a class="quiet-link" href="https://www.instagram.com/reel/Deewfk9Iaq0/" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="instagram" style="width:15px;height:15px;"></i> Ver Reel en @dramariagniesculpe
+              </a>
+            </div>
+          </div>
+
+          <div class="reel-stage">
+            <div class="reel-bezel">
+              <div id="reel-frame" class="reel-frame" role="region" aria-label="Video de presentación de la Dra. Mariagni Mendoza">
+                <video
+                  id="doctora-reel-video"
+                  src="/doctoramm/assets/reel-doctora.mp4"
+                  poster="/doctoramm/assets/reel-poster.webp"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  webkit-playsinline
+                  preload="metadata">
+                </video>
+
+                <div class="reel-topbar">
+                  <a class="reel-handle" href="https://www.instagram.com/reel/Deewfk9Iaq0/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
+                    <i data-lucide="instagram"></i> @dramariagniesculpe
+                  </a>
+                  <button id="reel-play-toggle" class="reel-icon-btn" type="button" aria-label="Pausar o reproducir video">
+                    <span class="icon-pause"><i data-lucide="pause"></i></span>
+                    <span class="icon-play"><i data-lucide="play"></i></span>
+                  </button>
+                </div>
+
+                <div id="reel-tap-pop" class="reel-tap-pop" aria-hidden="true">
+                  <span class="pop-on"><i data-lucide="volume-2"></i></span>
+                  <span class="pop-off"><i data-lucide="volume-x"></i></span>
+                </div>
+
+                <button id="reel-sound-toggle" class="reel-sound-btn" type="button" aria-label="Activar sonido del video">
+                  <span class="sound-off reel-sound-off-wrap"><i data-lucide="volume-x"></i> Activar sonido</span>
+                  <span class="sound-on"><span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span> Con sonido</span>
+                </button>
+
+                <div class="reel-progress" aria-hidden="true">
+                  <div id="reel-progress-bar" class="reel-progress-bar"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section id="preguntas" class="section faq">
       <div class="wrap faq-grid">
@@ -1858,7 +2343,7 @@
               <span class="faq-chevron"><i data-lucide="chevron-down"></i></span>
             </summary>
             <div class="faq-answer">
-              <p>Sí. Si resides fuera de Valencia o en el extranjero, indícalo al solicitar disponibilidad para orientarte sobre la planificación de tiempos de viaje, evaluación presencial previa y estadía mínima recomendada para tus controles postoperatorios.</p>
+              <p>Sí. Si resides en otra ciudad o fuera de Venezuela, contamos con <strong>consulta online previa</strong> para evaluar tu caso a distancia, orientarte sobre tiempos de viaje, preparación preoperatoria y la estadía recomendada en Valencia para tu cirugía y controles.</p>
             </div>
           </details>
 
@@ -1921,12 +2406,13 @@
                 </select>
               </div>
               <div class="field">
-                <label for="schedule-preference">Preferencia de horario *</label>
+                <label for="schedule-preference">Modalidad / horario preferido *</label>
                 <select id="schedule-preference" name="horario" required>
                   <option value="" selected disabled>Selecciona tu preferencia</option>
-                  <option>Mañana</option>
-                  <option>Tarde</option>
-                  <option>Sin preferencia / Viajo desde otra ciudad</option>
+                  <option>Presencial en Valencia · Mañana</option>
+                  <option>Presencial en Valencia · Tarde</option>
+                  <option>Consulta Online (Otra ciudad / Exterior)</option>
+                  <option>Sin preferencia de horario</option>
                 </select>
               </div>
             </div>
@@ -2316,6 +2802,113 @@
           submitBtn.innerHTML = 'Solicitar disponibilidad <i data-lucide="arrow-up-right"></i>';
           if (window.lucide) lucide.createIcons();
         }
+      });
+
+      // Smart Autoplay Reel Controller
+      const reelVideo = document.getElementById("doctora-reel-video");
+      const reelFrame = document.getElementById("reel-frame");
+      const reelPlayBtn = document.getElementById("reel-play-toggle");
+      const reelSoundBtn = document.getElementById("reel-sound-toggle");
+      const reelProgress = document.getElementById("reel-progress-bar");
+      const reelTapPop = document.getElementById("reel-tap-pop");
+
+      if (reelVideo && reelFrame) {
+        const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        let userPaused = false;
+        let popTimer = null;
+
+        function syncReelState() {
+          reelFrame.classList.toggle("is-paused", reelVideo.paused);
+          reelFrame.classList.toggle("is-unmuted", !reelVideo.muted);
+          reelSoundBtn.setAttribute("aria-label", reelVideo.muted ? "Activar sonido del video" : "Silenciar video");
+          reelPlayBtn.setAttribute("aria-label", reelVideo.paused ? "Reproducir video" : "Pausar video");
+        }
+
+        function flashCenterPop() {
+          if (!reelTapPop) return;
+          reelTapPop.classList.add("active");
+          clearTimeout(popTimer);
+          popTimer = setTimeout(function () {
+            reelTapPop.classList.remove("active");
+          }, 520);
+        }
+
+        function toggleSound(e) {
+          if (e) e.stopPropagation();
+          reelVideo.muted = !reelVideo.muted;
+          if (!reelVideo.muted && reelVideo.paused) {
+            userPaused = false;
+            reelVideo.play().catch(function () {});
+          }
+          syncReelState();
+          flashCenterPop();
+        }
+
+        reelSoundBtn.addEventListener("click", toggleSound);
+
+        reelFrame.addEventListener("click", function (e) {
+          if (e.target.closest("a") || e.target.closest("button")) return;
+          toggleSound();
+        });
+
+        reelPlayBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          if (reelVideo.paused) {
+            userPaused = false;
+            reelVideo.play().catch(function () {});
+          } else {
+            userPaused = true;
+            reelVideo.pause();
+          }
+          syncReelState();
+        });
+
+        reelVideo.addEventListener("play", syncReelState);
+        reelVideo.addEventListener("pause", syncReelState);
+        reelVideo.addEventListener("volumechange", syncReelState);
+        reelVideo.addEventListener("timeupdate", function () {
+          if (reelVideo.duration) {
+            reelProgress.style.width = ((reelVideo.currentTime / reelVideo.duration) * 100).toFixed(1) + "%";
+          }
+        });
+
+        if (!prefersReduced) {
+          reelVideo.play().catch(function () {});
+          if ("IntersectionObserver" in window) {
+            const vidObserver = new IntersectionObserver(function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  if (!userPaused) reelVideo.play().catch(function () {});
+                } else {
+                  if (!reelVideo.paused) reelVideo.pause();
+                }
+              });
+            }, { threshold: 0.2, rootMargin: "200px 0px" });
+            vidObserver.observe(reelFrame);
+          }
+        } else {
+          reelVideo.pause();
+        }
+        syncReelState();
+      }
+
+      // Modality cards -> pre-select modality & scroll to booking form
+      document.querySelectorAll(".modality-card[data-modality]").forEach(function (card) {
+        function selectModality() {
+          scheduleSelect.value = card.dataset.modality;
+          preparedMessageEl.textContent = buildWhatsAppMessage().replace(/\*/g, "");
+          document.getElementById("agendar").scrollIntoView({ behavior: "smooth" });
+          setTimeout(function () {
+            fullNameInput.value ? procedureSelect.focus({ preventScroll: true }) : fullNameInput.focus({ preventScroll: true });
+          }, 480);
+        }
+        card.addEventListener("click", selectModality);
+        card.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            selectModality();
+          }
+        });
       });
     });
   </script>
