@@ -15,6 +15,8 @@
     { "source": "/propuestapizza", "destination": "/propuestapizza/index.html" },
     { "source": "/propuestapizza/", "destination": "/propuestapizza/index.html" },
     { "source": "/pasareladepago", "destination": "/pasareladepago/index.html" },
-    { "source": "/pasareladepago/", "destination": "/pasareladepago/index.html" }
+    { "source": "/pasareladepago/", "destination": "/pasareladepago/index.html" },
+    { "source": "/doctoramm", "destination": "/doctoramm/index.html" },
+    { "source": "/doctoramm/", "destination": "/doctoramm/index.html" }
   ]
 }
