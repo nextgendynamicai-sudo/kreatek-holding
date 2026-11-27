@@ -665,9 +665,27 @@
     }
 
     .about-photo {
-      min-height: 440px;
+      min-height: 460px;
       border-radius: 190px 190px 16px 16px;
       box-shadow: 16px 16px 0 var(--sand);
+      background: radial-gradient(circle at 50% 34%, #ffffff 0%, #f8f1fc 56%, #ecddf4 100%);
+    }
+
+    .about-photo::before {
+      display: block;
+      width: 78%;
+      border-color: rgba(129, 36, 156, 0.09);
+      transform: translate(0, -6%);
+      z-index: 0;
+    }
+
+    .about-photo img {
+      top: auto;
+      bottom: 0;
+      height: 95%;
+      object-fit: contain;
+      object-position: center bottom;
+      filter: drop-shadow(0 14px 26px rgba(58, 16, 82, 0.14));
     }
 
     .about-copy > p {
@@ -1588,7 +1606,7 @@
     <section id="doctora" class="section about">
       <div class="wrap about-grid">
         <div id="about-photo-placeholder" class="photo-placeholder about-photo reveal">
-          <img id="about-doctor-image" src="/doctoramm/assets/doctora-retrato.jpg" alt="Retrato profesional de la Dra. Mariagni Mendoza, Cirujana Plástica y Reconstructiva" loading="lazy" style="object-position: center 15%;" onerror="this.style.display='none';this.parentElement.classList.add('has-fallback')">
+          <img id="about-doctor-image" src="/doctoramm/assets/doctora-retrato.webp" alt="Retrato profesional de la Dra. Mariagni Mendoza, Cirujana Plástica y Reconstructiva" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('has-fallback')">
           <div class="photo-label">
             <div class="photo-monogram">MM</div>
             <strong>Dra. Mariagni Mendoza</strong>
