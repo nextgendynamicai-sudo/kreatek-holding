@@ -26,6 +26,10 @@
     { "source": "/pasareladepago", "destination": "/pasareladepago/index.html" },
     { "source": "/pasareladepago/", "destination": "/pasareladepago/index.html" },
     { "source": "/doctoramm", "destination": "/doctoramm/index.html" },
-    { "source": "/doctoramm/", "destination": "/doctoramm/index.html" }
+    { "source": "/doctoramm/", "destination": "/doctoramm/index.html" },
+    { "source": "/QuickDrop", "destination": "/QuickDrop/index.html" },
+    { "source": "/QuickDrop/", "destination": "/QuickDrop/index.html" },
+    { "source": "/quickdrop", "destination": "/QuickDrop/index.html" },
+    { "source": "/quickdrop/", "destination": "/QuickDrop/index.html" }
   ]
 }

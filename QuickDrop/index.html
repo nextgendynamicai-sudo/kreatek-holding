@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickDrop | Agencia de Marketing Digital Orientada a Ventas</title>
+  <meta name="description" content="QuickDrop: Agencia de marketing digital especializada en Paid Media, contenido estratégico, embudos de venta y escalamiento de marcas." />
+
+  <!-- Etiquetas Open Graph (Vista previa profesional al compartir en WhatsApp, Instagram y LinkedIn) -->
+  <meta property="og:title" content="QuickDrop | Construimos Máquinas de Ventas Digitales" />
+  <meta property="og:description" content="Pauta publicitaria de precisión, contenido viral y embudos de alta conversión. Solicita tu diagnóstico gratuito de 30 minutos." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- =================================================================== -->
+  <!-- ESPACIO LISTO PARA PÍXELES DE SEGUIMIENTO (Meta Pixel, GA4, Clarity)-->
+  <!-- Pega aquí tus scripts de seguimiento antes de publicar la web       -->
+  <!-- =================================================================== -->
+
+  <!-- Fuentes: Inter y Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuración personalizada de Tailwind basada en los colores del logo KD -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            qd: {
+              red: '#CE1212',
+              redHover: '#B00E0E',
+              redBright: '#EF2323',
+              black: '#09090B',
+              surface: '#141417',
+              border: '#27272A',
+            }
+          },
+          animation: {
+            'marquee': 'marquee 28s linear infinite',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Estilos auxiliares mínimos para sliders y scrollbars limpios */
+    body {
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    input[type="range"] {
+      accent-color: #CE1212;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="bg-white text-qd-black antialiased selection:bg-qd-red selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- 1. BARRA DE NAVEGACIÓN FIJA (HEADER)                                  -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-zinc-200/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logotipo Oficial QuickDrop (KD) -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <!-- SVG fiel al logo KD enviado: K invertida negra + D roja -->
+          <svg class="h-10 w-auto transition-transform duration-300 group-hover:scale-105" viewBox="0 0 210 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo QuickDrop KD">
+            <!-- K invertida en Negro -->
+            <rect x="68" y="5" width="28" height="100" fill="#09090B" />
+            <polygon points="8,34 40,34 68,62 68,85 8,34" fill="#09090B" />
+            <polygon points="8,105 40,105 68,72 68,50 8,105" fill="#09090B" />
+            <!-- D en Rojo QuickDrop -->
+            <path d="M96 5H142C178 5 202 25 202 55C202 85 178 105 142 105H96V5ZM125 30V80H141C160 80 172 70 172 55C172 40 160 30 141 30H125Z" fill="#CE1212" />
+          </svg>
+          <div class="flex flex-col leading-none">
+            <span class="font-display font-extrabold text-xl tracking-tight text-qd-black">Quick<span class="text-qd-red">Drop</span></span>
+            <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-500">Digital Growth</span>
+          </div>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-700">
+          <a href="#servicios" class="hover:text-qd-red transition-colors">Servicios</a>
+          <a href="#resultados" class="hover:text-qd-red transition-colors">Casos de Éxito</a>
+          <a href="#calculadora" class="hover:text-qd-red transition-colors">Calculadora ROI</a>
+          <a href="#metodo" class="hover:text-qd-red transition-colors">Método</a>
+          <a href="#planes" class="hover:text-qd-red transition-colors">Planes</a>
+          <a href="#faq" class="hover:text-qd-red transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Botón CTA Desktop -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contacto" class="inline-flex items-center gap-2 bg-qd-red hover:bg-qd-redHover text-white text-sm font-semibold px-5 py-3 rounded-xl shadow-lg shadow-qd-red/25 transition-all hover:-translate-y-0.5">
+            <span>Agendar Diagnóstico</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </a>
+        </div>
+
+        <!-- Botón Menú Móvil -->
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="md:hidden p-3 rounded-xl text-qd-black hover:bg-zinc-100 transition-colors">
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-zinc-200 px-4 pt-4 pb-6 space-y-2 shadow-xl">
+      <a href="#servicios" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-800 hover:bg-zinc-100">Servicios</a>
+      <a href="#resultados" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-800 hover:bg-zinc-100">Casos de Éxito</a>
+      <a href="#calculadora" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-800 hover:bg-zinc-100">Calculadora ROI</a>
+      <a href="#metodo" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-800 hover:bg-zinc-100">Método QuickDrop</a>
+      <a href="#planes" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-800 hover:bg-zinc-100">Planes</a>
+      <a href="#faq" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-800 hover:bg-zinc-100">Preguntas Frecuentes</a>
+      <a href="#contacto" class="mobile-link block mt-4 text-center bg-qd-red text-white font-semibold px-5 py-3.5 rounded-xl shadow-md">Agendar Diagnóstico Gratis</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. SECCIÓN HERO (PORTADA DE ALTO IMPACTO Y CONVERSIÓN)                -->
+  <!-- ===================================================================== -->
+  <section id="inicio" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-qd-black text-white overflow-hidden">
+    <!-- Resplandores sutiles de fondo -->
+    <div class="absolute top-0 right-0 w-[520px] h-[520px] bg-qd-red/20 rounded-full blur-[130px] -translate-y-1/3 translate-x-1/4 pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-[380px] h-[380px] bg-qd-red/10 rounded-full blur-[110px] translate-y-1/3 -translate-x-1/4 pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Columna Izquierda: Copy Persuasivo -->
+        <div class="lg:col-span-7 space-y-7">
+          <!-- Etiqueta de escasez / disponibilidad -->
+          <div class="inline-flex items-center gap-2.5 bg-white/5 border border-white/15 px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-zinc-200">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-qd-redBright opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-qd-redBright"></span>
+            </span>
+            <span>Cupos limitados: aceptando 3 nuevas marcas este mes</span>
+          </div>
+
+          <!-- Titular Principal -->
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.08]">
+            No vendemos likes.<br />
+            Construimos <span class="text-transparent bg-clip-text bg-gradient-to-r from-qd-redBright to-red-400">máquinas de ventas</span> digitales.
+          </h1>
+
+          <!-- Subtítulo -->
+          <p class="text-base sm:text-lg text-zinc-300 max-w-2xl leading-relaxed">
+            En <strong class="text-white">QuickDrop</strong> combinamos pauta publicitaria de precisión, contenido que detiene el scroll y embudos de alta conversión para escalar la facturación de tu negocio de forma predecible.
+          </p>
+
+          <!-- Botones de Acción -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#contacto" class="inline-flex items-center justify-center gap-2.5 bg-qd-red hover:bg-qd-redHover text-white font-semibold px-7 py-4 rounded-xl text-base shadow-xl shadow-qd-red/30 transition-all hover:-translate-y-0.5">
+              <span>Quiero escalar mis ventas</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </a>
+            <a href="#resultados" class="inline-flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold px-7 py-4 rounded-xl text-base transition-all">
+              <span>Ver casos reales</span>
+            </a>
+          </div>
+
+          <!-- Micro-garantías -->
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3 text-xs sm:text-sm text-zinc-400">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-qd-redBright" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+              <span>Contrato inicial de 3 meses (honorarios fijos)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-qd-redBright" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+              <span>Reportes en tiempo real</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-qd-redBright" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+              <span>Diagnóstico inicial 100% gratis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Dashboard de Resultados en Vivo (Visual de Autoridad) -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-qd-surface border border-qd-border rounded-3xl p-6 sm:p-7 shadow-2xl animate-float">
+            <!-- Encabezado del Dashboard -->
+            <div class="flex items-center justify-between pb-5 border-b border-qd-border">
+              <div class="flex items-center gap-3">
+                <!-- Mini Logo KD adaptado a modo oscuro (K blanca + D roja) -->
+                <div class="w-10 h-10 rounded-xl bg-qd-black border border-qd-border flex items-center justify-center p-1.5">
+                  <svg class="w-full h-auto" viewBox="0 0 210 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="68" y="5" width="28" height="100" fill="#FFFFFF" />
+                    <polygon points="8,34 40,34 68,62 68,85 8,34" fill="#FFFFFF" />
+                    <polygon points="8,105 40,105 68,72 68,50 8,105" fill="#FFFFFF" />
+                    <path d="M96 5H142C178 5 202 25 202 55C202 85 178 105 142 105H96V5ZM125 30V80H141C160 80 172 70 172 55C172 40 160 30 141 30H125Z" fill="#CE1212" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-white">Panel QuickDrop Ads</p>
+                  <p class="text-xs text-zinc-400">Últimos 30 días • Campaña Activa</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-full">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Activo
+              </span>
+            </div>
+
+            <!-- Métrica Principal -->
+            <div class="py-6">
+              <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Ingresos atribuidos a campañas</p>
+              <div class="flex items-baseline gap-3 mt-1.5">
+                <span class="font-display font-extrabold text-3xl sm:text-4xl text-white">$148,920</span>
+                <span class="inline-flex items-center text-xs font-bold text-emerald-400 bg-emerald-500/15 px-2 py-0.5 rounded-lg">+248%</span>
+              </div>
+            </div>
+
+            <!-- Gráfica de Barras Estilizada -->
+            <div class="grid grid-cols-7 gap-2 items-end h-28 pt-2 pb-4">
+              <div class="bg-zinc-800 rounded-t-lg h-[32%]"></div>
+              <div class="bg-zinc-800 rounded-t-lg h-[45%]"></div>
+              <div class="bg-zinc-700 rounded-t-lg h-[55%]"></div>
+              <div class="bg-zinc-700 rounded-t-lg h-[68%]"></div>
+              <div class="bg-qd-red/60 rounded-t-lg h-[78%]"></div>
+              <div class="bg-qd-red/85 rounded-t-lg h-[88%]"></div>
+              <div class="bg-qd-redBright rounded-t-lg h-[100%] shadow-lg shadow-qd-red/40"></div>
+            </div>
+
+            <!-- Tarjetas Inferiores de KPIs -->
+            <div class="grid grid-cols-2 gap-3 pt-2">
+              <div class="bg-qd-black/80 border border-qd-border rounded-2xl p-4">
+                <p class="text-xs text-zinc-400">ROAS Promedio</p>
+                <p class="font-display font-extrabold text-2xl text-white mt-1">5.4<span class="text-qd-redBright">x</span></p>
+                <p class="text-[11px] text-emerald-400 mt-0.5">+$5.40 por cada $1</p>
+              </div>
+              <div class="bg-qd-black/80 border border-qd-border rounded-2xl p-4">
+                <p class="text-xs text-zinc-400">Costo por Lead</p>
+                <p class="font-display font-extrabold text-2xl text-white mt-1">-42<span class="text-qd-redBright">%</span></p>
+                <p class="text-[11px] text-zinc-400 mt-0.5">Optimización semanal</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. PRUEBA SOCIAL: MARCAS Y MÉTRICAS DURAS                             -->
+  <!-- ===================================================================== -->
+  <section class="bg-zinc-50 border-y border-zinc-200 py-12 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-center text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500 mb-7">
+        Marcas y emprendedores que confían su crecimiento a QuickDrop
+      </p>
+
+      <!-- Carrusel infinito de marcas -->
+      <div class="relative overflow-hidden py-2">
+        <div class="flex w-[200%] animate-marquee marquee-track gap-12 items-center text-zinc-400 font-display font-extrabold text-xl sm:text-2xl tracking-tight select-none">
+          <span class="hover:text-qd-black transition-colors">VÉRTICE STUDIO</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">NOVA FIT</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">AURA COSMETICS</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">KINETIC MOTORS</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">BRASA URBANA</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">APEX INMOBILIARIA</span>
+          <span class="text-qd-red/40">•</span>
+          <!-- Duplicado para loop fluido -->
+          <span class="hover:text-qd-black transition-colors">VÉRTICE STUDIO</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">NOVA FIT</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">AURA COSMETICS</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">KINETIC MOTORS</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">BRASA URBANA</span>
+          <span class="text-qd-red/40">•</span>
+          <span class="hover:text-qd-black transition-colors">APEX INMOBILIARIA</span>
+        </div>
+      </div>
+
+      <!-- 4 Cifras de Autoridad -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10 pt-10 border-t border-zinc-200/80">
+        <div class="text-center">
+          <p class="font-display font-extrabold text-3xl sm:text-4xl text-qd-black">+$2.4<span class="text-qd-red">M</span></p>
+          <p class="text-sm text-zinc-600 mt-1">Gestionados en pauta digital</p>
+        </div>
+        <div class="text-center">
+          <p class="font-display font-extrabold text-3xl sm:text-4xl text-qd-black">4.6<span class="text-qd-red">x</span></p>
+          <p class="text-sm text-zinc-600 mt-1">Retorno promedio (ROAS)</p>
+        </div>
+        <div class="text-center">
+          <p class="font-display font-extrabold text-3xl sm:text-4xl text-qd-black">+65</p>
+          <p class="text-sm text-zinc-600 mt-1">Marcas escaladas con éxito</p>
+        </div>
+        <div class="text-center">
+          <p class="font-display font-extrabold text-3xl sm:text-4xl text-qd-black">94<span class="text-qd-red">%</span></p>
+          <p class="text-sm text-zinc-600 mt-1">Tasa de retención de clientes</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. CATÁLOGO DE SERVICIOS                                              -->
+  <!-- ===================================================================== -->
+  <section id="servicios" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-red bg-red-50 px-3.5 py-1.5 rounded-full mb-4">Nuestros Servicios</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-qd-black tracking-tight">
+          Todo lo que tu marca necesita para <span class="text-qd-red">dominar su mercado</span>
+        </h2>
+        <p class="text-zinc-600 text-base sm:text-lg mt-4">
+          Cada servicio está diseñado con un solo objetivo: atraer prospectos calificados y convertirlos en clientes recurrentes.
+        </p>
+      </div>
+
+      <!-- Grid de 6 Servicios -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+
+        <!-- Servicio 1 -->
+        <div class="group bg-white border border-zinc-200 hover:border-qd-red/50 rounded-3xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-zinc-200/60 hover:-translate-y-1 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-qd-black text-white group-hover:bg-qd-red transition-colors flex items-center justify-center mb-6">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-qd-black mb-3">Publicidad Digital (Paid Media)</h3>
+            <p class="text-sm text-zinc-600 leading-relaxed mb-5">
+              Campañas quirúrgicas en Meta Ads, Google Ads y TikTok Ads optimizadas diariamente para maximizar ventas y reducir tu costo por adquisición.
+            </p>
+            <ul class="space-y-2 text-sm text-zinc-700 mb-6">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Estrategia de embudos y retargeting</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Pruebas A/B continuas de anuncios</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Dashboard de métricas en vivo</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectService('Publicidad Digital (Paid Media)')" class="inline-flex items-center gap-2 text-sm font-bold text-qd-black group-hover:text-qd-red transition-colors">
+            <span>Cotizar este servicio</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </button>
+        </div>
+
+        <!-- Servicio 2 -->
+        <div class="group bg-white border border-zinc-200 hover:border-qd-red/50 rounded-3xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-zinc-200/60 hover:-translate-y-1 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-qd-black text-white group-hover:bg-qd-red transition-colors flex items-center justify-center mb-6">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9a2.25 2.25 0 002.25 2.25z" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-qd-black mb-3">Contenido Viral & Reels / UGC</h3>
+            <p class="text-sm text-zinc-600 leading-relaxed mb-5">
+              Guiones persuasivos, edición dinámica y diseño de alto impacto pensados para captar atención en los primeros 3 segundos y generar deseo de compra.
+            </p>
+            <ul class="space-y-2 text-sm text-zinc-700 mb-6">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Producción y edición de Reels/TikToks</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Creativos ganadores para anuncios</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Dirección creativa y copywriting</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectService('Contenido Viral & Reels / UGC')" class="inline-flex items-center gap-2 text-sm font-bold text-qd-black group-hover:text-qd-red transition-colors">
+            <span>Cotizar este servicio</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </button>
+        </div>
+
+        <!-- Servicio 3 -->
+        <div class="group bg-white border border-zinc-200 hover:border-qd-red/50 rounded-3xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-zinc-200/60 hover:-translate-y-1 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-qd-black text-white group-hover:bg-qd-red transition-colors flex items-center justify-center mb-6">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-qd-black mb-3">Diseño Web & Funnels de Venta</h3>
+            <p class="text-sm text-zinc-600 leading-relaxed mb-5">
+              Sitios web ultrarrápidos, Landing Pages de alta conversión y tiendas E-commerce estructuradas psicológicamente para cerrar más ventas.
+            </p>
+            <ul class="space-y-2 text-sm text-zinc-700 mb-6">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Diseño UX/UI 100% adaptable a móviles</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Integración con WhatsApp, pagos y CRM</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Instalación de Píxel y analítica GA4</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectService('Diseño Web & Funnels de Venta')" class="inline-flex items-center gap-2 text-sm font-bold text-qd-black group-hover:text-qd-red transition-colors">
+            <span>Cotizar este servicio</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </button>
+        </div>
+
+        <!-- Servicio 4 -->
+        <div class="group bg-white border border-zinc-200 hover:border-qd-red/50 rounded-3xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-zinc-200/60 hover:-translate-y-1 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-qd-black text-white group-hover:bg-qd-red transition-colors flex items-center justify-center mb-6">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-qd-black mb-3">Gestión de Redes Sociales</h3>
+            <p class="text-sm text-zinc-600 leading-relaxed mb-5">
+              Convertimos tus perfiles en canales de autoridad y confianza con una parrilla estratégica enfocada en educar, conectar y vender.
+            </p>
+            <ul class="space-y-2 text-sm text-zinc-700 mb-6">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Calendario editorial estratégico</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Optimización de bio y destacados</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Reporte mensual de crecimiento</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectService('Gestión de Redes Sociales')" class="inline-flex items-center gap-2 text-sm font-bold text-qd-black group-hover:text-qd-red transition-colors">
+            <span>Cotizar este servicio</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </button>
+        </div>
+
+        <!-- Servicio 5 -->
+        <div class="group bg-white border border-zinc-200 hover:border-qd-red/50 rounded-3xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-zinc-200/60 hover:-translate-y-1 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-qd-black text-white group-hover:bg-qd-red transition-colors flex items-center justify-center mb-6">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-qd-black mb-3">Branding & Identidad Visual</h3>
+            <p class="text-sm text-zinc-600 leading-relaxed mb-5">
+              Creamos marcas memorables que justifican precios premium y se diferencian al instante frente a una competencia genérica.
+            </p>
+            <ul class="space-y-2 text-sm text-zinc-700 mb-6">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Logotipo, paleta y manual de marca</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Sistema visual para redes y empaques</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Posicionamiento y tono de voz</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectService('Branding & Identidad Visual')" class="inline-flex items-center gap-2 text-sm font-bold text-qd-black group-hover:text-qd-red transition-colors">
+            <span>Cotizar este servicio</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </button>
+        </div>
+
+        <!-- Servicio 6 -->
+        <div class="group bg-white border border-zinc-200 hover:border-qd-red/50 rounded-3xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-zinc-200/60 hover:-translate-y-1 flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-qd-black text-white group-hover:bg-qd-red transition-colors flex items-center justify-center mb-6">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-qd-black mb-3">Automatización, CRM & Email</h3>
+            <p class="text-sm text-zinc-600 leading-relaxed mb-5">
+              Deja de perder prospectos por falta de seguimiento. Implementamos flujos automáticos en WhatsApp y correo que venden 24/7.
+            </p>
+            <ul class="space-y-2 text-sm text-zinc-700 mb-6">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Flujos de recuperación y recompra</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Automatización de leads en WhatsApp</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-qd-red"></span> Segmentación avanzada de clientes</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectService('Automatización, CRM & Email')" class="inline-flex items-center gap-2 text-sm font-bold text-qd-black group-hover:text-qd-red transition-colors">
+            <span>Cotizar este servicio</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. CALCULADORA INTERACTIVA DE CRECIMIENTO (HERRAMIENTA DE VENTA)      -->
+  <!-- ===================================================================== -->
+  <section id="calculadora" class="py-20 bg-qd-black text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-qd-surface border border-qd-border rounded-3xl p-8 sm:p-12 shadow-2xl">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+
+          <!-- Controles de la calculadora -->
+          <div class="lg:col-span-7 space-y-6">
+            <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-redBright bg-qd-red/15 px-3.5 py-1.5 rounded-full">Simulador de Escalamiento</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
+              Calcula el potencial de ventas de tu marca con <span class="text-qd-redBright">QuickDrop</span>
+            </h2>
+            <p class="text-zinc-400 text-sm sm:text-base">
+              Ajusta tu inversión mensual estimada en publicidad y el valor promedio de tu producto o servicio para proyectar un escenario conservador basado en nuestro ROAS histórico (4.2x).
+            </p>
+
+            <!-- Slider 1: Inversión en pauta -->
+            <div class="space-y-2 pt-2">
+              <div class="flex justify-between text-sm font-semibold">
+                <span class="text-zinc-300">Inversión mensual en pauta (Ads)</span>
+                <span id="ad-spend-display" class="text-qd-redBright font-display text-lg">$1,500 USD</span>
+              </div>
+              <input id="ad-spend-slider" type="range" min="300" max="15000" step="100" value="1500" class="w-full h-2 bg-zinc-800 rounded-lg cursor-pointer" />
+              <div class="flex justify-between text-xs text-zinc-500">
+                <span>$300</span>
+                <span>$15,000+</span>
+              </div>
+            </div>
+
+            <!-- Slider 2: Ticket promedio -->
+            <div class="space-y-2">
+              <div class="flex justify-between text-sm font-semibold">
+                <span class="text-zinc-300">Precio promedio de tu producto / servicio</span>
+                <span id="ticket-display" class="text-white font-display text-lg">$120 USD</span>
+              </div>
+              <input id="ticket-slider" type="range" min="20" max="2000" step="10" value="120" class="w-full h-2 bg-zinc-800 rounded-lg cursor-pointer" />
+              <div class="flex justify-between text-xs text-zinc-500">
+                <span>$20</span>
+                <span>$2,000+</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resultado proyectado -->
+          <div class="lg:col-span-5 bg-qd-black border border-qd-border rounded-2xl p-6 sm:p-8 space-y-6">
+            <div>
+              <p class="text-xs uppercase tracking-wider text-zinc-400 font-semibold">Facturación mensual proyectada</p>
+              <p id="projected-revenue" class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-2">$6,300</p>
+              <p class="text-xs text-emerald-400 mt-1 font-medium">Retorno estimado: 4.2x sobre inversión publicitaria</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 py-4 border-y border-qd-border">
+              <div>
+                <p class="text-xs text-zinc-400">Ventas estimadas / mes</p>
+                <p id="projected-sales" class="font-display font-bold text-2xl text-white mt-1">53</p>
+              </div>
+              <div>
+                <p class="text-xs text-zinc-400">Leads calificados / mes</p>
+                <p id="projected-leads" class="font-display font-bold text-2xl text-qd-redBright mt-1">~265</p>
+              </div>
+            </div>
+
+            <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-qd-red hover:bg-qd-redHover text-white font-semibold py-4 px-6 rounded-xl transition-all shadow-lg shadow-qd-red/25">
+              <span>Quiero lograr estos números</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </a>
+            <p class="text-[11px] text-zinc-500 text-center">*Proyección referencial sujeta a diagnóstico del nicho y oferta.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. CASOS DE ÉXITO (PORTAFOLIO CON RESULTADOS REALES)                  -->
+  <!-- ===================================================================== -->
+  <section id="resultados" class="py-20 lg:py-28 bg-zinc-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-red bg-red-50 px-3.5 py-1.5 rounded-full mb-4">Casos de Éxito</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-qd-black tracking-tight">
+            Resultados que hablan más fuerte que las promesas
+          </h2>
+        </div>
+
+        <!-- Filtros de categoría -->
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="case-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-qd-black text-white transition-all">Todos</button>
+          <button type="button" data-filter="ecommerce" class="case-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-zinc-700 border border-zinc-200 hover:border-qd-black transition-all">E-commerce</button>
+          <button type="button" data-filter="servicios" class="case-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-zinc-700 border border-zinc-200 hover:border-qd-black transition-all">Servicios / B2B</button>
+          <button type="button" data-filter="local" class="case-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-zinc-700 border border-zinc-200 hover:border-qd-black transition-all">Negocio Local</button>
+        </div>
+      </div>
+
+      <!-- Tarjetas de Casos de Éxito -->
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Caso 1 -->
+        <article data-category="ecommerce" class="case-card bg-white border border-zinc-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-qd-black overflow-hidden">
+              <img src="https://placehold.co/600x400/141417/FFFFFF?text=AURA+COSMETICS+%E2%80%A2+E-COMMERCE" alt="Caso de éxito Aura Cosmetics" onerror="this.src='https://placehold.co/600x400/09090B/CE1212?text=QuickDrop+Case'" class="w-full h-full object-cover opacity-90" />
+              <span class="absolute top-4 left-4 bg-qd-red text-white text-xs font-bold px-3 py-1 rounded-full">E-commerce</span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-display font-bold text-xl text-qd-black">Aura Cosmetics</h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                <strong>El Reto:</strong> Estancamiento en ventas online y alto costo por clic en Instagram.
+              </p>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                <strong>Solución QuickDrop:</strong> Reestructuración de Meta Ads + 12 videos UGC ganadores + optimización de tienda.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-4 border-t border-zinc-100 grid grid-cols-2 gap-4">
+            <div>
+              <p class="font-display font-extrabold text-2xl text-qd-red">+310%</p>
+              <p class="text-xs text-zinc-500">Facturación en 90 días</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl text-qd-black">5.8x</p>
+              <p class="text-xs text-zinc-500">ROAS sostenido</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Caso 2 -->
+        <article data-category="servicios" class="case-card bg-white border border-zinc-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-qd-black overflow-hidden">
+              <img src="https://placehold.co/600x400/141417/FFFFFF?text=APEX+INMOBILIARIA+%E2%80%A2+LEADS+B2B" alt="Caso de éxito Apex Inmobiliaria" onerror="this.src='https://placehold.co/600x400/09090B/CE1212?text=QuickDrop+Case'" class="w-full h-full object-cover opacity-90" />
+              <span class="absolute top-4 left-4 bg-qd-black text-white text-xs font-bold px-3 py-1 rounded-full">Servicios / B2B</span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-display font-bold text-xl text-qd-black">Apex Inmobiliaria</h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                <strong>El Reto:</strong> Recibían cientos de mensajes curiosos pero pocos compradores reales con capital.
+              </p>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                <strong>Solución QuickDrop:</strong> Embudo calificador con Landing Page + Google Ads de intención + CRM automático.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-4 border-t border-zinc-100 grid grid-cols-2 gap-4">
+            <div>
+              <p class="font-display font-extrabold text-2xl text-qd-red">-48%</p>
+              <p class="text-xs text-zinc-500">Costo por lead calificado</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl text-qd-black">19</p>
+              <p class="text-xs text-zinc-500">Cierres en el trimestre</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Caso 3 -->
+        <article data-category="local" class="case-card bg-white border border-zinc-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-qd-black overflow-hidden">
+              <img src="https://placehold.co/600x400/141417/FFFFFF?text=NOVA+FIT+CLUB+%E2%80%A2+NEGOCIO+LOCAL" alt="Caso de éxito Nova Fit Club" onerror="this.src='https://placehold.co/600x400/09090B/CE1212?text=QuickDrop+Case'" class="w-full h-full object-cover opacity-90" />
+              <span class="absolute top-4 left-4 bg-qd-red text-white text-xs font-bold px-3 py-1 rounded-full">Negocio Local</span>
+            </div>
+            <div class="p-7">
+              <h3 class="font-display font-bold text-xl text-qd-black">Nova Fit Club</h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                <strong>El Reto:</strong> Baja ocupación en horarios valle y dependencia total del boca a boca.
+              </p>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                <strong>Solución QuickDrop:</strong> Campañas geolocalizadas + oferta irresistible en Reels + seguimiento por WhatsApp.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 pb-7 pt-4 border-t border-zinc-100 grid grid-cols-2 gap-4">
+            <div>
+              <p class="font-display font-extrabold text-2xl text-qd-red">+185</p>
+              <p class="text-xs text-zinc-500">Nuevos miembros activos</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl text-qd-black">60 días</p>
+              <p class="text-xs text-zinc-500">Aforo al 95% de capacidad</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. EL MÉTODO QUICKDROP (PROCESO EN 4 PASOS)                           -->
+  <!-- ===================================================================== -->
+  <section id="metodo" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-red bg-red-50 px-3.5 py-1.5 rounded-full mb-4">Cómo Trabajamos</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-qd-black tracking-tight">
+          El Método <span class="text-qd-red">QuickDrop</span> en 4 pasos
+        </h2>
+        <p class="text-zinc-600 text-base sm:text-lg mt-4">
+          Sin procesos eternos ni burocracia. Pasamos de la auditoría al lanzamiento en tiempo récord.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-zinc-50 border border-zinc-200 rounded-3xl p-7 relative">
+          <span class="font-display font-extrabold text-5xl text-qd-red/15 absolute top-5 right-6">01</span>
+          <div class="w-11 h-11 rounded-xl bg-qd-black text-white font-display font-bold flex items-center justify-center mb-5">01</div>
+          <h3 class="font-display font-bold text-lg text-qd-black mb-2">Auditoría 360°</h3>
+          <p class="text-sm text-zinc-600 leading-relaxed">Analizamos tu oferta, redes, embudo, competencia y fugas de dinero actuales para encontrar oportunidades inmediatas.</p>
+        </div>
+
+        <div class="bg-zinc-50 border border-zinc-200 rounded-3xl p-7 relative">
+          <span class="font-display font-extrabold text-5xl text-qd-red/15 absolute top-5 right-6">02</span>
+          <div class="w-11 h-11 rounded-xl bg-qd-black text-white font-display font-bold flex items-center justify-center mb-5">02</div>
+          <h3 class="font-display font-bold text-lg text-qd-black mb-2">Estrategia & Oferta</h3>
+          <p class="text-sm text-zinc-600 leading-relaxed">Definimos tu cliente ideal, el ángulo de venta irresistible, los canales clave y metas claras de retorno (KPIs).</p>
+        </div>
+
+        <div class="bg-qd-black text-white border border-qd-black rounded-3xl p-7 relative shadow-xl">
+          <span class="font-display font-extrabold text-5xl text-white/10 absolute top-5 right-6">03</span>
+          <div class="w-11 h-11 rounded-xl bg-qd-red text-white font-display font-bold flex items-center justify-center mb-5">03</div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">El "Drop" (Lanzamiento)</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed">Producimos los creativos de alto impacto, configuramos tu embudo y encendemos las campañas para atraer clientes.</p>
+        </div>
+
+        <div class="bg-zinc-50 border border-zinc-200 rounded-3xl p-7 relative">
+          <span class="font-display font-extrabold text-5xl text-qd-red/15 absolute top-5 right-6">04</span>
+          <div class="w-11 h-11 rounded-xl bg-qd-black text-white font-display font-bold flex items-center justify-center mb-5">04</div>
+          <h3 class="font-display font-bold text-lg text-qd-black mb-2">Escalamiento</h3>
+          <p class="text-sm text-zinc-600 leading-relaxed">Medimos cada dólar invertido, apagamos lo que no rinde y escalamos los anuncios ganadores semana tras semana.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7.5. COMPARATIVA: ¿POR QUÉ QUICKDROP VS. OTRAS OPCIONES?              -->
+  <!-- ===================================================================== -->
+  <section id="comparativa" class="py-20 bg-qd-black text-white border-t border-qd-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-redBright bg-qd-red/15 px-3.5 py-1.5 rounded-full mb-4">Comparativa Real</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
+          ¿Por qué escalar con <span class="text-qd-redBright">QuickDrop</span>?
+        </h2>
+        <p class="text-zinc-400 text-base sm:text-lg mt-4">
+          Compara el costo, el tiempo y el retorno real frente a intentar hacerlo por tu cuenta o contratar una agencia tradicional.
+        </p>
+      </div>
+
+      <!-- Tabla Comparativa Responsiva -->
+      <div class="overflow-x-auto rounded-3xl border border-qd-border bg-qd-surface shadow-2xl">
+        <table class="w-full text-left border-collapse min-w-[680px]">
+          <thead>
+            <tr class="border-b border-qd-border text-xs uppercase tracking-wider text-zinc-400">
+              <th class="p-6 font-semibold w-1/4">Criterio</th>
+              <th class="p-6 font-semibold w-1/4">Hacerlo Tú Solo</th>
+              <th class="p-6 font-semibold w-1/4">Agencia Tradicional</th>
+              <th class="p-6 font-extrabold text-white bg-qd-red/15 border-x border-qd-red/40 w-1/4">
+                <span class="inline-flex items-center gap-2 text-qd-redBright">★ QuickDrop</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-qd-border text-sm">
+            <tr>
+              <td class="p-6 font-semibold text-white">Enfoque principal</td>
+              <td class="p-6 text-zinc-400">Prueba y error sin datos</td>
+              <td class="p-6 text-zinc-400">Posts bonitos y "likes"</td>
+              <td class="p-6 font-semibold text-white bg-qd-red/10 border-x border-qd-red/30">Ventas, Leads calificados y ROAS</td>
+            </tr>
+            <tr>
+              <td class="p-6 font-semibold text-white">Equipo involucrado</td>
+              <td class="p-6 text-zinc-400">Tú (quitando tiempo a tu negocio)</td>
+              <td class="p-6 text-zinc-400">1 junior sobrecargado</td>
+              <td class="p-6 font-semibold text-white bg-qd-red/10 border-x border-qd-red/30">Estratega + Trafficker + Creativos</td>
+            </tr>
+            <tr>
+              <td class="p-6 font-semibold text-white">Transparencia en Ads</td>
+              <td class="p-6 text-zinc-400">Gasto sin optimización técnica</td>
+              <td class="p-6 text-zinc-400">Costos ocultos o cuentas cerradas</td>
+              <td class="p-6 font-semibold text-white bg-qd-red/10 border-x border-qd-red/30">100% tuyo: honorarios separados de Ads</td>
+            </tr>
+            <tr>
+              <td class="p-6 font-semibold text-white">Velocidad de lanzamiento</td>
+              <td class="p-6 text-zinc-400">Meses aprendiendo herramientas</td>
+              <td class="p-6 text-zinc-400">3 a 6 semanas en arrancar</td>
+              <td class="p-6 font-semibold text-white bg-qd-red/10 border-x border-qd-red/30">Lanzamiento ágil en días</td>
+            </tr>
+            <tr>
+              <td class="p-6 font-semibold text-white">Esquema de contrato</td>
+              <td class="p-6 text-zinc-400">Sin estructura ni seguimiento</td>
+              <td class="p-6 text-zinc-400">Contratos anuales rígidos</td>
+              <td class="p-6 font-semibold text-white bg-qd-red/10 border-x border-b border-qd-red/30">3 meses de prueba fijos → Renovable a 6</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7.8. FILTRO DE CALIFICACIÓN: ¿PARA QUIÉN SÍ / NO ES QUICKDROP?        -->
+  <!-- ===================================================================== -->
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-red bg-red-50 px-3.5 py-1.5 rounded-full mb-4">Honestidad Total</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-qd-black tracking-tight">
+          ¿Es QuickDrop la agencia adecuada para ti?
+        </h2>
+        <p class="text-zinc-600 text-sm sm:text-base mt-3">
+          Preferimos trabajar con menos marcas, pero entregar resultados extraordinarios a cada una.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Columna SÍ -->
+        <div class="bg-qd-black text-white rounded-3xl p-8 sm:p-10 border-2 border-qd-black shadow-xl">
+          <div class="inline-flex items-center gap-2 bg-emerald-500/15 text-emerald-400 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-5">
+            <span>✓</span> SÍ es para ti si...
+          </div>
+          <ul class="space-y-4 text-sm sm:text-base text-zinc-200">
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span>Tienes un producto o servicio validado que ya resuelve un problema real y quieres escalar sus ventas.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span>Cuentas con al menos <strong>$300/mes disponibles para pauta (Ads)</strong> adicionales a los honorarios del plan.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span>Entiendes que el marketing profesional es un proceso medible de <strong>3 meses iniciales</strong> para construir un sistema rentable.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span>Tienes capacidad para atender a los nuevos clientes y prospectos que llevaremos a tu WhatsApp o tienda.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna NO -->
+        <div class="bg-zinc-50 text-qd-black rounded-3xl p-8 sm:p-10 border border-zinc-200">
+          <div class="inline-flex items-center gap-2 bg-red-100 text-qd-red text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-5">
+            <span>✕</span> NO es para ti si...
+          </div>
+          <ul class="space-y-4 text-sm sm:text-base text-zinc-600">
+            <li class="flex items-start gap-3">
+              <span class="text-qd-red font-bold mt-0.5">✕</span>
+              <span>Buscas fórmulas mágicas para hacerte rico en 48 horas sin estrategia ni inversión publicitaria.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-qd-red font-bold mt-0.5">✕</span>
+              <span>Solo quieres acumular seguidores o "likes" sin importar si generan facturación real para tu empresa.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-qd-red font-bold mt-0.5">✕</span>
+              <span>No dispones de presupuesto separado para pautar anuncios en Meta, Google o TikTok.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-qd-red font-bold mt-0.5">✕</span>
+              <span>No estás dispuesto a mejorar tu atención al cliente ni a medir resultados junto a nuestro equipo.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. PLANES DE CRECIMIENTO                                              -->
+  <!-- ===================================================================== -->
+  <section id="planes" class="py-20 lg:py-28 bg-zinc-50 border-y border-zinc-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-red bg-red-50 px-3.5 py-1.5 rounded-full mb-4">Planes Flexibles</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-qd-black tracking-tight">
+          Elige el impulso ideal para tu etapa actual
+        </h2>
+        <p class="text-zinc-600 text-base sm:text-lg mt-4">
+          Transparencia total. Todos los planes se adaptan a las necesidades específicas de tu industria en la llamada de diagnóstico.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+
+        <!-- Plan 1: Impulso -->
+        <div class="bg-white border border-zinc-200 rounded-3xl p-8 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-zinc-500">Para comenzar a vender</p>
+            <h3 class="font-display font-extrabold text-2xl text-qd-black mt-2">Plan Impulso</h3>
+            <p class="text-sm text-zinc-600 mt-2">Ideal para negocios locales y marcas en crecimiento que necesitan flujo constante de clientes.</p>
+            <div class="my-6 pb-6 border-b border-zinc-200">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display font-extrabold text-4xl text-qd-black">$350</span>
+                <span class="text-sm text-zinc-500"> / mes</span>
+              </div>
+              <p class="inline-flex items-center gap-1.5 mt-2.5 text-xs font-semibold text-qd-red bg-red-50 border border-red-100 px-3 py-1 rounded-full">
+                + $300 disponibles en Ads
+              </p>
+            </div>
+            <ul class="space-y-3.5 text-sm text-zinc-700">
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> Gestión de campañas en Meta Ads</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> 8 piezas de contenido estratégico (Reels/Posts)</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> Optimización de perfil y WhatsApp Business</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> Reporte mensual de resultados y ROAS</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPlan('Plan Impulso ($350/mes + $300 Ads)')" class="mt-8 w-full py-3.5 px-5 rounded-xl border-2 border-qd-black text-qd-black font-bold hover:bg-qd-black hover:text-white transition-all">
+            Elegir Plan Impulso
+          </button>
+        </div>
+
+        <!-- Plan 2: Crecimiento (Más Popular) -->
+        <div class="bg-qd-black text-white border-2 border-qd-red rounded-3xl p-8 relative shadow-2xl shadow-qd-red/15 flex flex-col justify-between lg:-translate-y-3">
+          <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-qd-red text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">
+            Más Elegido
+          </span>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-qd-redBright">Escalamiento acelerado</p>
+            <h3 class="font-display font-extrabold text-2xl text-white mt-2">Plan Crecimiento</h3>
+            <p class="text-sm text-zinc-300 mt-2">Nuestro sistema más rentable: pauta multicanal + contenido viral + embudo de conversión.</p>
+            <div class="my-6 pb-6 border-b border-qd-border">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display font-extrabold text-4xl text-white">$600</span>
+                <span class="text-sm text-zinc-400"> / mes</span>
+              </div>
+              <p class="inline-flex items-center gap-1.5 mt-2.5 text-xs font-semibold text-qd-redBright bg-qd-red/15 border border-qd-red/30 px-3 py-1 rounded-full">
+                + Mínimo $300 disponibles para Ads
+              </p>
+            </div>
+            <ul class="space-y-3.5 text-sm text-zinc-200">
+              <li class="flex items-start gap-2.5"><span class="text-qd-redBright font-bold">✓</span> Meta Ads + Google Ads / TikTok Ads</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-redBright font-bold">✓</span> 16 piezas de alto impacto (Reels, UGC y diseños)</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-redBright font-bold">✓</span> Landing Page de alta conversión incluida</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-redBright font-bold">✓</span> Automatización de seguimiento de leads</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-redBright font-bold">✓</span> Reunión quincenal de optimización + Dashboard 24/7</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPlan('Plan Crecimiento ($600/mes + mín. $300 Ads)')" class="mt-8 w-full py-4 px-5 rounded-xl bg-qd-red hover:bg-qd-redHover text-white font-bold shadow-lg shadow-qd-red/30 transition-all">
+            Escalar con Plan Crecimiento
+          </button>
+        </div>
+
+        <!-- Plan 3: Escala 360 -->
+        <div class="bg-white border border-zinc-200 rounded-3xl p-8 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-zinc-500">Departamento de marketing completo</p>
+            <h3 class="font-display font-extrabold text-2xl text-qd-black mt-2">Plan Escala 360°</h3>
+            <p class="text-sm text-zinc-600 mt-2">Para e-commerce consolidados y empresas que buscan dominar su categoría con un equipo dedicado.</p>
+            <div class="my-6 pb-6 border-b border-zinc-200">
+              <span class="font-display font-extrabold text-4xl text-qd-black">A medida</span>
+              <span class="text-sm text-zinc-500"> / mensual</span>
+            </div>
+            <ul class="space-y-3.5 text-sm text-zinc-700">
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> Gestión integral de pauta sin límite de inversión</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> Producción audiovisual y branding continuo</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> Embudos completos, Email Marketing y CRM</li>
+              <li class="flex items-start gap-2.5"><span class="text-qd-red font-bold">✓</span> Director de cuenta dedicado + soporte prioritario</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPlan('Plan Escala 360° (A medida)')" class="mt-8 w-full py-3.5 px-5 rounded-xl border-2 border-qd-black text-qd-black font-bold hover:bg-qd-black hover:text-white transition-all">
+            Solicitar Propuesta A Medida
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Bloque de Condiciones y Transparencia Contractual -->
+      <div class="mt-12 bg-white border border-zinc-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-9 h-9 rounded-xl bg-qd-red/10 text-qd-red flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-lg text-qd-black">Condiciones claras desde el día 1</h3>
+            <p class="text-xs sm:text-sm text-zinc-500">Trabajamos con total transparencia para proteger tu inversión y asegurar resultados medibles.</p>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-zinc-50 border border-zinc-200/80 rounded-2xl p-5">
+            <p class="text-xs font-bold uppercase tracking-wider text-qd-red mb-1.5">01 • Inversión Publicitaria</p>
+            <h4 class="font-display font-bold text-base text-qd-black mb-2">Honorarios separados de la inversión en Ads</h4>
+            <p class="text-sm text-zinc-600 leading-relaxed">
+              Los precios de nuestros planes corresponden exclusivamente a los <strong>honorarios de gestión y estrategia de QuickDrop</strong>. El presupuesto destinado a anuncios (Ads) es completamente aparte y se paga directamente a las plataformas publicitarias para que tengas 100% de control y transparencia.
+            </p>
+          </div>
+
+          <div class="bg-zinc-50 border border-zinc-200/80 rounded-2xl p-5">
+            <p class="text-xs font-bold uppercase tracking-wider text-qd-red mb-1.5">02 • Modalidad de Contrato</p>
+            <h4 class="font-display font-bold text-base text-qd-black mb-2">Contrato de 3 meses renovable a 6 meses</h4>
+            <p class="text-sm text-zinc-600 leading-relaxed">
+              Trabajamos con un <strong>contrato inicial de prueba de 3 meses con honorarios fijos</strong> para ejecutar, optimizar y validar resultados reales. Si deseas continuar tras ese periodo, el contrato se renueva a <strong>6 meses</strong> y lo único que se conversa para reformular —ya con resultados comprobados— son los <strong>honorarios</strong> y la <strong>inversión disponible en Ads</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. TESTIMONIOS DE CLIENTES                                            -->
+  <!-- ===================================================================== -->
+  <section class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-red bg-red-50 px-3.5 py-1.5 rounded-full mb-4">Testimonios</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-qd-black">Lo que dicen quienes ya escalaron con nosotros</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="bg-zinc-50 border border-zinc-200 rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex text-qd-red mb-4 text-lg">★★★★★</div>
+            <p class="text-sm text-zinc-700 leading-relaxed italic">
+              "Antes trabajamos con dos agencias que solo nos entregaban diseños bonitos pero cero ventas. Con QuickDrop en el segundo mes ya habíamos triplicado los pedidos diarios en nuestra tienda."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-5 border-t border-zinc-200">
+            <div class="w-11 h-11 rounded-full bg-qd-black text-white font-display font-bold flex items-center justify-center">CM</div>
+            <div>
+              <p class="text-sm font-bold text-qd-black">Camila Mendoza</p>
+              <p class="text-xs text-zinc-500">Fundadora, Aura Cosmetics</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-zinc-50 border border-zinc-200 rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex text-qd-red mb-4 text-lg">★★★★★</div>
+            <p class="text-sm text-zinc-700 leading-relaxed italic">
+              "Su velocidad de ejecución es brutal. En 10 días tenían la landing page, los anuncios y las automatizaciones listas. Hoy nuestro equipo comercial tiene la agenda llena toda la semana."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-5 border-t border-zinc-200">
+            <div class="w-11 h-11 rounded-full bg-qd-red text-white font-display font-bold flex items-center justify-center">RG</div>
+            <div>
+              <p class="text-sm font-bold text-qd-black">Ricardo Gómez</p>
+              <p class="text-xs text-zinc-500">Director Comercial, Apex Inmobiliaria</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-zinc-50 border border-zinc-200 rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex text-qd-red mb-4 text-lg">★★★★★</div>
+            <p class="text-sm text-zinc-700 leading-relaxed italic">
+              "Lo que más valoro es la claridad con los números. No hablan en chino, te muestran exactamente cuánto invertiste y cuánto retornó. Son verdaderos socios de crecimiento."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-5 border-t border-zinc-200">
+            <div class="w-11 h-11 rounded-full bg-qd-black text-white font-display font-bold flex items-center justify-center">AV</div>
+            <div>
+              <p class="text-sm font-bold text-qd-black">Andrés Valera</p>
+              <p class="text-xs text-zinc-500">CEO, Nova Fit Club</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. PREGUNTAS FRECUENTES (FAQ INTERACTIVO)                            -->
+  <!-- ===================================================================== -->
+  <section id="faq" class="py-20 bg-zinc-50 border-t border-zinc-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-red bg-red-50 px-3.5 py-1.5 rounded-full mb-4">Dudas Comunes</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-qd-black">Preguntas Frecuentes</h2>
+      </div>
+
+      <div class="space-y-4">
+        <!-- FAQ 1 -->
+        <div class="faq-item bg-white border border-zinc-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left px-6 py-5 font-semibold text-qd-black hover:text-qd-red transition-colors">
+            <span>¿En cuánto tiempo empezaré a ver resultados reales?</span>
+            <span class="faq-icon text-2xl font-light text-qd-red transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed">
+            Con campañas de Publicidad Digital (Paid Media), los primeros prospectos y ventas suelen llegar en los primeros 7 a 14 días tras el lanzamiento. Los primeros 30 días sirven para recolectar datos y optimizar, y a partir del segundo mes escalamos los anuncios más rentables.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-white border border-zinc-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left px-6 py-5 font-semibold text-qd-black hover:text-qd-red transition-colors">
+            <span>¿Los honorarios del plan incluyen la inversión en Ads (anuncios)?</span>
+            <span class="faq-icon text-2xl font-light text-qd-red transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed">
+            No. Los honorarios de QuickDrop están completamente separados de la inversión en anuncios (Ads). El presupuesto publicitario se paga directamente desde tu método de pago a Meta, Google o TikTok para garantizar 100% de transparencia y que tú seas el único dueño de tu cuenta y tus datos.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-white border border-zinc-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left px-6 py-5 font-semibold text-qd-black hover:text-qd-red transition-colors">
+            <span>¿Cómo funciona el contrato y la renovación del servicio?</span>
+            <span class="faq-icon text-2xl font-light text-qd-red transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed">
+            Iniciamos con un contrato de prueba de <strong>3 meses con honorarios fijos</strong>, tiempo necesario para estructurar, lanzar y optimizar tus campañas. Una vez obtenidos resultados, si deseas continuar trabajando con nosotros, el contrato pasa a ser <strong>renovable a 6 meses</strong> y lo único que se conversa para reformular son los honorarios y la inversión disponible en Ads para la siguiente fase de escalamiento.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-white border border-zinc-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full flex items-center justify-between text-left px-6 py-5 font-semibold text-qd-black hover:text-qd-red transition-colors">
+            <span>¿Trabajan con empresas fuera de mi ciudad o país?</span>
+            <span class="faq-icon text-2xl font-light text-qd-red transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-zinc-600 leading-relaxed">
+            ¡Sí! Atendemos marcas en toda Latinoamérica, Estados Unidos y España. Toda nuestra operación, reportes en vivo y reuniones estratégicas están diseñadas para funcionar sin fronteras.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 11. SECCIÓN DE CONVERSIÓN FINAL Y FORMULARIO INTELIGENTE              -->
+  <!-- ===================================================================== -->
+  <section id="contacto" class="py-20 lg:py-28 bg-qd-black text-white relative overflow-hidden">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-qd-red/15 blur-[130px] pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Columna Izquierda: Oferta de Diagnóstico Gratuito -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-qd-redBright bg-qd-red/15 px-3.5 py-1.5 rounded-full">Empieza Hoy</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight">
+            Solicita tu <span class="text-qd-redBright">Diagnóstico Gratuito</span> de 30 minutos
+          </h2>
+          <p class="text-zinc-300 text-base leading-relaxed">
+            Cuéntanos sobre tu negocio y nuestro equipo analizará tu presencia actual para entregarte una hoja de ruta clara sobre cómo duplicar tus ventas. Sin compromiso.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-qd-red/20 text-qd-redBright flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">1</div>
+              <p class="text-sm text-zinc-300"><strong class="text-white">Auditoría en vivo</strong> de tus redes, anuncios o sitio web.</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-qd-red/20 text-qd-redBright flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">2</div>
+              <p class="text-sm text-zinc-300"><strong class="text-white">Plan de acción personalizado</strong> con presupuesto recomendado.</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-qd-red/20 text-qd-redBright flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">3</div>
+              <p class="text-sm text-zinc-300"><strong class="text-white">Respuesta en menos de 24 horas</strong> hábiles vía WhatsApp o correo.</p>
+            </div>
+          </div>
+
+          <div class="pt-4">
+            <a href="https://wa.me/584120000000?text=Hola%20equipo%20de%20QuickDrop,%20quiero%20agendar%20mi%20diagn%C3%B3stico%20gratuito%20para%20escalar%20mi%20marca." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-6 py-3.5 rounded-xl transition-all shadow-lg">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" /></svg>
+              <span>Escribir directo por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Formulario Calificador -->
+        <div class="lg:col-span-7 bg-qd-surface border border-qd-border rounded-3xl p-7 sm:p-10 shadow-2xl">
+          <form id="lead-form" class="space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="nombre" class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Tu Nombre *</label>
+                <input id="nombre" name="nombre" type="text" required placeholder="Ej. Carlos Pérez" class="w-full bg-qd-black border border-qd-border focus:border-qd-red rounded-xl px-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none transition-colors" />
+              </div>
+              <div>
+                <label for="marca" class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Marca / Instagram / Web *</label>
+                <input id="marca" name="marca" type="text" required placeholder="Ej. @tumarca o tumarca.com" class="w-full bg-qd-black border border-qd-border focus:border-qd-red rounded-xl px-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none transition-colors" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="whatsapp" class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">WhatsApp *</label>
+                <input id="whatsapp" name="whatsapp" type="tel" required placeholder="Ej. +58 412 000 0000" class="w-full bg-qd-black border border-qd-border focus:border-qd-red rounded-xl px-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none transition-colors" />
+              </div>
+              <div>
+                <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Correo Electrónico *</label>
+                <input id="email" name="email" type="email" required placeholder="nombre@empresa.com" class="w-full bg-qd-black border border-qd-border focus:border-qd-red rounded-xl px-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none transition-colors" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="servicio" class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Servicio o Plan de Interés</label>
+                <select id="servicio" name="servicio" class="w-full bg-qd-black border border-qd-border focus:border-qd-red rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none transition-colors">
+                  <option value="Diagnóstico General 360°">Diagnóstico General 360°</option>
+                  <option value="Publicidad Digital (Paid Media)">Publicidad Digital (Paid Media)</option>
+                  <option value="Contenido Viral & Reels / UGC">Contenido Viral & Reels / UGC</option>
+                  <option value="Diseño Web & Funnels de Venta">Diseño Web & Funnels de Venta</option>
+                  <option value="Gestión de Redes Sociales">Gestión de Redes Sociales</option>
+                  <option value="Branding & Identidad Visual">Branding & Identidad Visual</option>
+                  <option value="Automatización, CRM & Email">Automatización, CRM & Email</option>
+                  <option value="Plan Impulso ($350/mes + $300 Ads)">Plan Impulso ($350/mes + $300 Ads)</option>
+                  <option value="Plan Crecimiento ($600/mes + mín. $300 Ads)">Plan Crecimiento ($600/mes + mín. $300 Ads)</option>
+                  <option value="Plan Escala 360° (A medida)">Plan Escala 360° (A medida)</option>
+                </select>
+              </div>
+              <div>
+                <label for="presupuesto" class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Presupuesto Mensual Estimado</label>
+                <select id="presupuesto" name="presupuesto" class="w-full bg-qd-black border border-qd-border focus:border-qd-red rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none transition-colors">
+                  <option value="$500 - $1,000 USD">$500 - $1,000 USD</option>
+                  <option value="$1,000 - $3,000 USD" selected>$1,000 - $3,000 USD</option>
+                  <option value="$3,000 - $5,000 USD">$3,000 - $5,000 USD</option>
+                  <option value="Más de $5,000 USD">Más de $5,000 USD</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="mensaje" class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">¿Cuál es tu mayor reto hoy?</label>
+              <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuéntanos brevemente qué vendes y qué meta quieres alcanzar en los próximos 90 días..." class="w-full bg-qd-black border border-qd-border focus:border-qd-red rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none transition-colors"></textarea>
+            </div>
+
+            <!-- Mensaje de error inline -->
+            <p id="form-error" class="hidden text-xs font-medium text-red-400 bg-red-500/10 border border-red-500/20 px-4 py-2.5 rounded-xl"></p>
+
+            <button type="submit" class="w-full bg-qd-red hover:bg-qd-redHover text-white font-bold py-4 px-6 rounded-xl text-base shadow-xl shadow-qd-red/30 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              <span>Solicitar Diagnóstico Gratuito</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </form>
+
+          <!-- Estado de éxito tras enviar el formulario -->
+          <div id="form-success" class="hidden text-center py-10 space-y-4">
+            <div class="w-16 h-16 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mx-auto">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-white">¡Solicitud lista para enviar!</h3>
+            <p id="success-detail" class="text-sm text-zinc-300 max-w-md mx-auto leading-relaxed"></p>
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" /></svg>
+                <span>Abrir en WhatsApp ahora</span>
+              </a>
+              <button type="button" id="reset-form-btn" class="inline-flex items-center gap-2 text-sm font-semibold text-zinc-400 hover:text-white px-4 py-2">
+                Editar datos
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 12. PIE DE PÁGINA (FOOTER)                                            -->
+  <!-- ===================================================================== -->
+  <footer class="bg-qd-black border-t border-qd-border text-zinc-400 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-qd-border">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <!-- Logo KD versión fondo oscuro -->
+            <svg class="h-9 w-auto" viewBox="0 0 210 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="68" y="5" width="28" height="100" fill="#FFFFFF" />
+              <polygon points="8,34 40,34 68,62 68,85 8,34" fill="#FFFFFF" />
+              <polygon points="8,105 40,105 68,72 68,50 8,105" fill="#FFFFFF" />
+              <path d="M96 5H142C178 5 202 25 202 55C202 85 178 105 142 105H96V5ZM125 30V80H141C160 80 172 70 172 55C172 40 160 30 141 30H125Z" fill="#CE1212" />
+            </svg>
+            <span class="font-display font-extrabold text-xl text-white">Quick<span class="text-qd-redBright">Drop</span></span>
+          </div>
+          <p class="text-sm max-w-sm leading-relaxed">
+            Agencia de marketing digital de alto rendimiento. Combinamos creatividad, datos y velocidad para escalar marcas ambiciosas.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-sm mb-4">Navegación</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#servicios" class="hover:text-white transition-colors">Servicios</a></li>
+            <li><a href="#resultados" class="hover:text-white transition-colors">Casos de Éxito</a></li>
+            <li><a href="#calculadora" class="hover:text-white transition-colors">Calculadora ROI</a></li>
+            <li><a href="#planes" class="hover:text-white transition-colors">Planes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-sm mb-4">Contacto Directo</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>hola@quickdropdigital.com</li>
+            <li>Atención Global (LATAM • USA • España)</li>
+            <li class="flex gap-3 pt-2">
+              <a href="#contacto" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-qd-surface border border-qd-border hover:border-qd-red text-white flex items-center justify-center text-xs font-bold transition-colors">IG</a>
+              <a href="#contacto" aria-label="TikTok" class="w-9 h-9 rounded-lg bg-qd-surface border border-qd-border hover:border-qd-red text-white flex items-center justify-center text-xs font-bold transition-colors">TT</a>
+              <a href="#contacto" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-qd-surface border border-qd-border hover:border-qd-red text-white flex items-center justify-center text-xs font-bold transition-colors">IN</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        <p>© 2026 QuickDrop Digital. Todos los derechos reservados.</p>
+        <div class="flex items-center gap-5">
+          <button type="button" onclick="openLegalModal('privacidad')" class="hover:text-white transition-colors underline-offset-4 hover:underline">Política de Privacidad</button>
+          <button type="button" onclick="openLegalModal('terminos')" class="hover:text-white transition-colors underline-offset-4 hover:underline">Términos y Condiciones</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL LEGAL (PRIVACIDAD Y TÉRMINOS PARA CUMPLIMIENTO DE ADS)          -->
+  <!-- ===================================================================== -->
+  <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-white text-qd-black rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-5 border-b border-zinc-200">
+        <h3 id="legal-modal-title" class="font-display font-extrabold text-xl text-qd-black">Aviso Legal</h3>
+        <button type="button" onclick="closeLegalModal()" aria-label="Cerrar ventana" class="p-2 rounded-xl hover:bg-zinc-100 text-zinc-600 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div id="legal-modal-body" class="p-6 overflow-y-auto text-sm text-zinc-600 space-y-4 leading-relaxed"></div>
+      <div class="px-6 py-4 border-t border-zinc-200 bg-zinc-50 flex justify-end">
+        <button type="button" onclick="closeLegalModal()" class="bg-qd-black hover:bg-qd-red text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- BOTÓN FLOTANTE DE WHATSAPP                                            -->
+  <!-- ===================================================================== -->
+  <a href="https://wa.me/584120000000?text=Hola%20QuickDrop,%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20marketing%20digital." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full shadow-2xl flex items-center justify-center transition-transform hover:scale-110">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" /></svg>
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS INTERACTIVOS (MENÚ, CALCULADORA, FILTROS, FAQ Y FORMULARIO)   -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Menú móvil desplegable
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      const toggleMenu = () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', !isHidden);
+        iconOpen.classList.toggle('hidden', isHidden);
+        iconClose.classList.toggle('hidden', !isHidden);
+      };
+
+      if (menuBtn) {
+        menuBtn.addEventListener('click', toggleMenu);
+      }
+      mobileLinks.forEach(link => link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) toggleMenu();
+      }));
+
+      // 2. Calculadora Interactiva de ROI
+      const adSpendSlider = document.getElementById('ad-spend-slider');
+      const ticketSlider = document.getElementById('ticket-slider');
+      const adSpendDisplay = document.getElementById('ad-spend-display');
+      const ticketDisplay = document.getElementById('ticket-display');
+      const projectedRevenue = document.getElementById('projected-revenue');
+      const projectedSales = document.getElementById('projected-sales');
+      const projectedLeads = document.getElementById('projected-leads');
+
+      const updateCalculator = () => {
+        try {
+          const spend = Number(adSpendSlider.value);
+          const ticket = Number(ticketSlider.value);
+          const roas = 4.2; // Retorno conservador histórico
+          const revenue = Math.round(spend * roas);
+          const sales = Math.max(1, Math.round(revenue / ticket));
+          const leads = Math.max(sales * 4, Math.round(sales * 5));
+
+          adSpendDisplay.textContent = `$${spend.toLocaleString('en-US')} USD`;
+          ticketDisplay.textContent = `$${ticket.toLocaleString('en-US')} USD`;
+          projectedRevenue.textContent = `$${revenue.toLocaleString('en-US')}`;
+          projectedSales.textContent = sales.toLocaleString('en-US');
+          projectedLeads.textContent = `~${leads.toLocaleString('en-US')}`;
+        } catch (err) {
+          console.error('Error al actualizar la calculadora de ROI:', err);
+        }
+      };
+
+      if (adSpendSlider && ticketSlider) {
+        adSpendSlider.addEventListener('input', updateCalculator);
+        ticketSlider.addEventListener('input', updateCalculator);
+        updateCalculator();
+      }
+
+      // 3. Filtros de Casos de Éxito
+      const filterButtons = document.querySelectorAll('.case-filter');
+      const caseCards = document.querySelectorAll('.case-card');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-qd-black', 'text-white');
+            b.classList.add('bg-white', 'text-zinc-700', 'border', 'border-zinc-200');
+          });
+          btn.classList.remove('bg-white', 'text-zinc-700', 'border', 'border-zinc-200');
+          btn.classList.add('bg-qd-black', 'text-white');
+
+          caseCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 4. Acordeón de Preguntas Frecuentes (FAQ)
+      const faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          const content = item.querySelector('.faq-content');
+          const icon = item.querySelector('.faq-icon');
+          const isOpen = !content.classList.contains('hidden');
+
+          // Cerrar los demás elementos
+          document.querySelectorAll('.faq-item').forEach(otherItem => {
+            otherItem.querySelector('.faq-content').classList.add('hidden');
+            otherItem.querySelector('.faq-icon').textContent = '+';
+          });
+
+          if (!isOpen) {
+            content.classList.remove('hidden');
+            icon.textContent = '−';
+          }
+        });
+      });
+
+      // 5. Validación y Envío del Formulario de Contacto conectado a WhatsApp
+      const leadForm = document.getElementById('lead-form');
+      const formError = document.getElementById('form-error');
+      const formSuccess = document.getElementById('form-success');
+      const successDetail = document.getElementById('success-detail');
+      const whatsappDirectLink = document.getElementById('whatsapp-direct-link');
+      const resetFormBtn = document.getElementById('reset-form-btn');
+
+      // Reemplaza este número por tu WhatsApp real (código de país + número, sin espacios ni símbolos)
+      const QUICKDROP_WHATSAPP = '584120000000';
+
+      if (leadForm) {
+        leadForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          formError.classList.add('hidden');
+
+          const nombre = document.getElementById('nombre').value.trim();
+          const marca = document.getElementById('marca').value.trim();
+          const whatsapp = document.getElementById('whatsapp').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const servicio = document.getElementById('servicio').value;
+          const presupuesto = document.getElementById('presupuesto').value;
+          const mensaje = document.getElementById('mensaje').value.trim() || 'Sin comentarios adicionales.';
+
+          if (!nombre || !marca || !whatsapp || !email) {
+            formError.textContent = 'Por favor completa los campos obligatorios (*) para agendar tu diagnóstico.';
+            formError.classList.remove('hidden');
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            formError.textContent = 'Por favor ingresa un correo electrónico válido.';
+            formError.classList.remove('hidden');
+            return;
+          }
+
+          // Construir mensaje prellenado de WhatsApp con todos los datos del cliente
+          const textoWA =
+            `¡Hola equipo de QuickDrop! Quiero solicitar mi diagnóstico gratuito.%0A%0A` +
+            `• *Nombre:* ${encodeURIComponent(nombre)}%0A` +
+            `• *Marca / Web:* ${encodeURIComponent(marca)}%0A` +
+            `• *WhatsApp:* ${encodeURIComponent(whatsapp)}%0A` +
+            `• *Correo:* ${encodeURIComponent(email)}%0A` +
+            `• *Interés:* ${encodeURIComponent(servicio)}%0A` +
+            `• *Presupuesto:* ${encodeURIComponent(presupuesto)}%0A` +
+            `• *Reto actual:* ${encodeURIComponent(mensaje)}`;
+
+          const waUrl = `https://wa.me/${QUICKDROP_WHATSAPP}?text=${textoWA}`;
+          whatsappDirectLink.href = waUrl;
+
+          // Mostrar confirmación personalizada y abrir WhatsApp
+          leadForm.classList.add('hidden');
+          successDetail.textContent = `¡Perfecto, ${nombre}! Hemos preparado tu ficha para "${servicio}" (${marca}). Haz clic en el botón verde para enviarla directo a nuestro WhatsApp y agendar tu diagnóstico.`;
+          formSuccess.classList.remove('hidden');
+
+          try {
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+          } catch (err) {
+            console.error('El navegador bloqueó la apertura automática; el usuario puede usar el botón directo.', err);
+          }
+        });
+      }
+
+      if (resetFormBtn) {
+        resetFormBtn.addEventListener('click', () => {
+          leadForm.reset();
+          formSuccess.classList.add('hidden');
+          leadForm.classList.remove('hidden');
+        });
+      }
+
+      // Cerrar modal legal al hacer clic fuera del cuadro
+      const legalModal = document.getElementById('legal-modal');
+      if (legalModal) {
+        legalModal.addEventListener('click', (e) => {
+          if (e.target === legalModal) closeLegalModal();
+        });
+      }
+    });
+
+    // Funciones globales para modales legales (Privacidad y Términos)
+    function openLegalModal(type) {
+      const modal = document.getElementById('legal-modal');
+      const title = document.getElementById('legal-modal-title');
+      const body = document.getElementById('legal-modal-body');
+
+      if (type === 'privacidad') {
+        title.textContent = 'Política de Privacidad — QuickDrop';
+        body.innerHTML = `
+          <p>En <strong>QuickDrop Digital</strong> valoramos y protegemos tu privacidad. Los datos suministrados en nuestros formularios (nombre, marca, correo electrónico y número de WhatsApp) se utilizan exclusivamente para realizar tu diagnóstico gratuito, enviarte propuestas comerciales y mantener comunicación sobre nuestros servicios.</p>
+          <p><strong>Uso de analítica y píxeles:</strong> Este sitio puede utilizar cookies y herramientas de medición como Meta Pixel y Google Analytics para analizar el tráfico y mejorar la relevancia de nuestros anuncios. Nunca vendemos ni compartimos tus datos personales con terceros no autorizados.</p>
+          <p>Puedes solicitar la actualización o eliminación de tus datos en cualquier momento escribiendo a <strong>hola@quickdropdigital.com</strong>.</p>
+        `;
+      } else {
+        title.textContent = 'Términos y Condiciones de Servicio — QuickDrop';
+        body.innerHTML = `
+          <p><strong>1. Honorarios e Inversión Publicitaria:</strong> Los montos publicados en los planes de QuickDrop corresponden exclusivamente a honorarios profesionales por estrategia, gestión y producción. La inversión en pauta publicitaria (Ads) es completamente separada y es abonada directamente por el cliente a las plataformas correspondientes (Meta, Google, TikTok).</p>
+          <p><strong>2. Duración y Renovación:</strong> Todos los servicios recurrentes inician con un contrato de prueba de <strong>3 meses con honorarios fijos</strong>. Tras validar resultados, el servicio puede renovarse por un periodo de <strong>6 meses</strong>, momento en el cual únicamente se acuerdan ajustes en honorarios y presupuesto disponible en Ads.</p>
+          <p><strong>3. Proyecciones y Resultados:</strong> Las cifras mostradas en la calculadora de ROI y casos de éxito son referenciales y dependen del nicho, oferta, presupuesto y atención comercial de cada cliente.</p>
+        `;
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLegalModal() {
+      const modal = document.getElementById('legal-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Funciones globales para preseleccionar servicio o plan desde las tarjetas
+    function selectService(serviceName) {
+      const select = document.getElementById('servicio');
+      if (select) select.value = serviceName;
+      document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectPlan(planName) {
+      const select = document.getElementById('servicio');
+      if (select) select.value = planName;
+      document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
