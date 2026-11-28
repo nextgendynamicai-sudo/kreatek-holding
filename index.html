@@ -339,7 +339,7 @@
             <span class="shares__number stat__number" data-count="3998000">0</span>
           </div>
           <div class="shares__price">Valor de la acción: <span class="neon-blue-text">$2</span></div>
-          <a href="#" class="btn btn--primary shares__btn" data-hover>
+          <a href="#contact" onclick="document.getElementById('holding-interest') && (document.getElementById('holding-interest').value='Adquisición de Acciones ($2 USD c/u)')" class="btn btn--primary shares__btn" data-hover>
             <span>Comprar Acciones</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M7 17L17 7M17 7H7M17 7V17"/>
@@ -430,13 +430,50 @@
       <h2 class="section__title">
         ¿Listo Para Ser Parte<br/>Del <span class="gradient-text">Futuro</span>?
       </h2>
-      <p class="section__desc" style="margin: 0 auto;">
+      <p class="section__desc" style="margin: 0 auto 28px;">
         Si tu empresa necesita escalar con inteligencia artificial, 
         estrategia real y tecnología de verdad, hablemos.
       </p>
+
+      <form id="holding-contact-form" style="max-width:560px;margin:0 auto 26px;background:rgba(12,16,28,0.82);border:1px solid rgba(0,245,255,0.22);border-radius:20px;padding:24px;text-align:left;backdrop-filter:blur(12px);">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:14px;">
+          <div>
+            <label for="holding-name" style="display:block;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px;">Nombre o Empresa *</label>
+            <input id="holding-name" type="text" required placeholder="Tu nombre o corporación" style="width:100%;height:44px;background:#070a12;border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:0 12px;color:#fff;font-size:15px;" />
+          </div>
+          <div>
+            <label for="holding-wa" style="display:block;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px;">WhatsApp *</label>
+            <input id="holding-wa" type="tel" required placeholder="+58 412 0000000" style="width:100%;height:44px;background:#070a12;border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:0 12px;color:#fff;font-size:15px;" />
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:14px;">
+          <div>
+            <label for="holding-email" style="display:block;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px;">Correo Electrónico</label>
+            <input id="holding-email" type="email" placeholder="correo@empresa.com" style="width:100%;height:44px;background:#070a12;border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:0 12px;color:#fff;font-size:15px;" />
+          </div>
+          <div>
+            <label for="holding-interest" style="display:block;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px;">Área de Interés *</label>
+            <select id="holding-interest" required style="width:100%;height:44px;background:#070a12;border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:0 12px;color:#fff;font-size:15px;">
+              <option value="Alianza / Escalamiento Corporativo">Alianza / Escalamiento Corporativo</option>
+              <option value="Adquisición de Acciones ($2 USD c/u)">Adquisición de Acciones ($2 USD c/u)</option>
+              <option value="Software Kreatek Dev / IA">Software Kreatek Dev / IA</option>
+              <option value="Marketing Estratégico (QuickDrop)">Marketing Estratégico (QuickDrop)</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-bottom:16px;">
+          <label for="holding-msg" style="display:block;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px;">Mensaje o Propuesta</label>
+          <textarea id="holding-msg" rows="2" placeholder="Cuéntanos brevemente tu requerimiento o cantidad de acciones..." style="width:100%;background:#070a12;border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:10px 12px;color:#fff;font-size:15px;resize:vertical;"></textarea>
+        </div>
+        <button id="holding-submit-btn" type="submit" class="btn btn--primary" style="width:100%;justify-content:center;cursor:pointer;">
+          <span>Enviar Solicitud a Kreatek →</span>
+        </button>
+        <p id="holding-status" style="margin:12px 0 0;font-size:13px;text-align:center;min-height:18px;"></p>
+      </form>
+
       <div class="cta-section__actions">
-        <a href="mailto:hello@kreatek.lat" class="btn btn--primary" data-hover>
-          Contactar →
+        <a href="mailto:hello@kreatek.lat" class="btn btn--ghost" data-hover>
+          hello@kreatek.lat
         </a>
         <a href="#ecosystem" class="btn btn--ghost" data-hover>
           Ver Ecosistema

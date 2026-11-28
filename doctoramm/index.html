@@ -2765,10 +2765,34 @@
         };
 
         try {
+          // Enviar automáticamente al Panel Central Cifrado de Kreatek (/api/leads)
+          try {
+            await fetch("/api/leads", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              keepalive: true,
+              body: JSON.stringify({
+                action: "submit",
+                subdominio: "doctoramm",
+                subdominioLabel: "Dra. Mariagni Mendoza",
+                categoria: "Salud & Cirugía Plástica",
+                nombre: payload.nombre_completo,
+                whatsapp: payload.whatsapp,
+                interes: payload.procedimiento,
+                detalles: {
+                  modalidad_y_horario: payload.preferencia_horario,
+                  consultorio: "Guerra Méndez · Torre D, Piso 6, Cons. 611"
+                },
+                origenUrl: window.location.href
+              })
+            });
+          } catch (_) {}
+
           if (SITE_CONFIG.webhookUrl) {
             const res = await fetch(SITE_CONFIG.webhookUrl, {
               method: "POST",
               headers: { "Content-Type": "application/json", "Accept": "application/json" },
+              keepalive: true,
               body: JSON.stringify(payload)
             });
             if (!res.ok) throw new Error("Webhook error");

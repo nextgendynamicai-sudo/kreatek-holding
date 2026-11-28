@@ -30,6 +30,12 @@
     { "source": "/QuickDrop", "destination": "/QuickDrop" },
     { "source": "/QuickDrop/", "destination": "/QuickDrop" },
     { "source": "/quickdrop", "destination": "/QuickDrop" },
-    { "source": "/quickdrop/", "destination": "/QuickDrop" }
+    { "source": "/quickdrop/", "destination": "/QuickDrop" },
+    { "source": "/dashboard", "destination": "/dashboard" },
+    { "source": "/dashboard/", "destination": "/dashboard" },
+    { "source": "/Dashboard", "destination": "/dashboard" },
+    { "source": "/Dashboard/", "destination": "/dashboard" },
+    { "source": "/admin", "destination": "/dashboard" },
+    { "source": "/admin/", "destination": "/dashboard" }
   ]
 }

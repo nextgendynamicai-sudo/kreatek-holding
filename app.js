@@ -313,6 +313,64 @@ document.addEventListener('DOMContentLoaded', () => {
   new SectionHighlight();
   new HierarchyPulse();
   new RippleEffect();
+
+  // Central Lead Intake for Kreatek Holding root form
+  const holdingForm = document.getElementById('holding-contact-form');
+  if (holdingForm) {
+    holdingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const statusEl = document.getElementById('holding-status');
+      const btn = document.getElementById('holding-submit-btn');
+      const nombre = document.getElementById('holding-name').value.trim();
+      const whatsapp = document.getElementById('holding-wa').value.trim();
+      const email = document.getElementById('holding-email').value.trim();
+      const interes = document.getElementById('holding-interest').value;
+      const mensaje = document.getElementById('holding-msg').value.trim();
+
+      if (!nombre || !whatsapp) {
+        statusEl.style.color = '#f87171';
+        statusEl.textContent = 'Completa tu nombre y WhatsApp para continuar.';
+        return;
+      }
+
+      btn.disabled = true;
+      statusEl.style.color = '#38bdf8';
+      statusEl.textContent = 'Registrando solicitud…';
+
+      try {
+        const res = await fetch('/api/leads', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          keepalive: true,
+          body: JSON.stringify({
+            action: 'submit',
+            subdominio: 'kreatek-holding',
+            subdominioLabel: 'Kreatek Holding',
+            categoria: 'Holding & Acciones',
+            nombre,
+            whatsapp,
+            email,
+            interes,
+            detalles: { mensaje: mensaje || 'Sin mensaje adicional' },
+            origenUrl: window.location.href
+          })
+        });
+        const data = await res.json();
+        if (data && data.ok) {
+          statusEl.style.color = '#34d399';
+          statusEl.textContent = 'Solicitud recibida en el Command Center de Kreatek. Te contactaremos pronto.';
+          holdingForm.reset();
+        } else {
+          throw new Error('Error');
+        }
+      } catch (_) {
+        statusEl.style.color = '#f87171';
+        statusEl.textContent = 'No se pudo enviar en este momento. Intenta nuevamente.';
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
 });
 
 // ============================================

@@ -2148,6 +2148,36 @@
         toast.classList.remove('show');
       }, 2500);
     }
+
+    // Registrar solicitudes e interacciones de la propuesta en el Panel Central Kreatek
+    document.querySelectorAll('a[href*="wa.me"]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const label = (link.textContent || 'Contacto WhatsApp Propuesta').replace(/\s+/g, ' ').trim();
+        const cartSummaryText = cart.length > 0
+          ? cart.map((i) => `${i.name} ($${i.price.toFixed(2)})`).join(', ')
+          : 'Sin ítems en carrito de prueba';
+        try {
+          fetch('/api/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            keepalive: true,
+            body: JSON.stringify({
+              action: 'submit',
+              subdominio: 'propuestapizza',
+              subdominioLabel: 'Propuesta Pizzería',
+              categoria: 'Propuestas & Pedidos',
+              nombre: 'Prospecto Propuesta Pizzería',
+              interes: label,
+              detalles: {
+                accion_seleccionada: label,
+                carrito_demo: cartSummaryText
+              },
+              origenUrl: window.location.href
+            })
+          });
+        } catch (_) {}
+      });
+    });
   </script>
 </body>
 </html>

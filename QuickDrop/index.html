@@ -1757,11 +1757,37 @@
             localStorage.setItem('quickdrop_leads', JSON.stringify(history));
           } catch (_) {}
 
+          // Enviar automáticamente al Panel Central Cifrado de Kreatek (/api/leads)
+          try {
+            await fetch('/api/leads', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              keepalive: true,
+              body: JSON.stringify({
+                action: 'submit',
+                subdominio: 'QuickDrop',
+                subdominioLabel: 'QuickDrop Agency',
+                categoria: 'Marketing & Ventas',
+                nombre,
+                whatsapp,
+                email,
+                interes: servicio,
+                detalles: {
+                  marca_o_web: marca,
+                  presupuesto_estimado: presupuesto,
+                  reto_actual: mensaje
+                },
+                origenUrl: window.location.href
+              })
+            });
+          } catch (_) {}
+
           if (QUICKDROP_CONFIG.webhookUrl) {
             try {
               await fetch(QUICKDROP_CONFIG.webhookUrl, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                keepalive: true,
                 body: JSON.stringify(leadPayload)
               });
             } catch (_) {}
