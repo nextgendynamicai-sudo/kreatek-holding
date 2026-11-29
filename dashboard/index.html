@@ -899,12 +899,20 @@
         <div class="brand">
           <div class="brand-mark">⚡</div>
           <div class="brand-title">
-            <strong>Kreatek Lead Center</strong>
-            <span><i class="pulse-dot"></i> Bóveda sincronizada · <span id="sync-time-label">Ahora</span></span>
+            <strong>Kreatek Master Dashboard</strong>
+            <span><i class="pulse-dot"></i> Control Maestro · <span id="sync-time-label">Ahora</span></span>
           </div>
         </div>
 
         <div class="topbar-actions">
+          <button id="btn-open-clients" type="button" class="btn-ghost" style="border-color:rgba(0,229,255,0.45);background:rgba(0,229,255,0.1);color:var(--cyan);">
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path>
+            </svg>
+            <span>Clientes & Links CRM</span>
+            <span id="tenants-badge-count" class="tab-count" style="background:rgba(0,229,255,0.2);color:#fff;">0</span>
+          </button>
+
           <button id="btn-refresh" type="button" class="btn-ghost" title="Sincronizar nuevos formularios">
             <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
@@ -1023,6 +1031,80 @@
     </main>
   </div>
 
+  <!-- ==================== MODAL: GESTOR DE CLIENTES & LINKS DE REGISTRO CRM ==================== -->
+  <div id="clients-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="clients-modal-title">
+    <div class="modal-box" style="width:min(760px,100%);">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+        <div>
+          <h2 id="clients-modal-title" style="margin:0;font-family:var(--font-display);font-size:20px;">Accesos CRM por Subdominio</h2>
+          <p style="margin:3px 0 0;font-size:12.5px;color:var(--text-soft);">Genera un link único de registro para que el dueño de cada subdominio cree su usuario y vea únicamente su propio CRM.</p>
+        </div>
+        <button id="close-clients-modal" type="button" class="btn-ghost" style="height:34px;padding:0 11px;">Cerrar ✕</button>
+      </div>
+
+      <!-- Generador de Invitación -->
+      <form id="create-invite-form" style="background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:16px;margin-bottom:18px;">
+        <div style="font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--cyan);margin-bottom:10px;">1. Crear nuevo link de registro de cliente</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:10px;">
+          <div>
+            <label for="invite-subdomain" style="display:block;font-size:11px;color:var(--text-soft);margin-bottom:4px;">Subdominio que verá el cliente *</label>
+            <select id="invite-subdomain" class="select-ctrl" required>
+              <option value="doctoramm">Dra. Mariagni Mendoza (/doctoramm)</option>
+              <option value="QuickDrop">QuickDrop Agency (/QuickDrop)</option>
+              <option value="pasareladepago">Pasarela de Pagos (/pasareladepago)</option>
+              <option value="propuestapizza">Propuesta Pizzería (/propuestapizza)</option>
+              <option value="kreatek-holding">Kreatek Holding (Principal)</option>
+              <option value="__custom__">+ Otro subdominio personalizado…</option>
+            </select>
+          </div>
+          <div>
+            <label for="invite-hint" style="display:block;font-size:11px;color:var(--text-soft);margin-bottom:4px;">Nombre del cliente (opcional)</label>
+            <input id="invite-hint" type="text" class="input-ctrl" placeholder="Ej. Dra. Mariagni Mendoza" />
+          </div>
+        </div>
+
+        <div id="custom-subdomain-row" style="display:none;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:10px;">
+          <div>
+            <input id="custom-sub-slug" type="text" class="input-ctrl" placeholder="Identificador (ej. clinica-valencia)" />
+          </div>
+          <div>
+            <input id="custom-sub-label" type="text" class="input-ctrl" placeholder="Nombre visible (ej. Clínica Valencia)" />
+          </div>
+        </div>
+
+        <button id="btn-generate-invite" type="submit" class="btn-unlock" style="height:42px;font-size:13.5px;">
+          <span>Generar Link Único de Registro</span>
+        </button>
+
+        <!-- Resultado inmediato del link generado -->
+        <div id="generated-link-box" style="display:none;margin-top:14px;padding:13px;border-radius:12px;background:var(--emerald-dim);border:1px solid rgba(16,185,129,0.4);">
+          <div style="font-size:11.5px;font-weight:700;color:#6ee7b7;margin-bottom:6px;">✓ Link de registro listo para enviar (un solo uso):</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <input id="generated-link-input" type="text" readonly class="input-ctrl" style="flex:1;min-width:220px;font-family:var(--font-mono);font-size:12px;height:38px;" />
+            <button id="btn-copy-gen-link" type="button" class="btn-ghost" style="height:38px;border-color:#34d399;color:#6ee7b7;">Copiar Link</button>
+            <a id="btn-wa-gen-link" href="#" target="_blank" rel="noopener noreferrer" class="mini-wa-btn" style="height:38px;padding:0 13px;display:inline-flex;align-items:center;">Enviar por WhatsApp ↗</a>
+          </div>
+        </div>
+      </form>
+
+      <!-- Lista de Usuarios Registrados -->
+      <div style="margin-bottom:18px;">
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-soft);margin-bottom:8px;">
+          Usuarios con cuenta activa en <a href="/crm" target="_blank" style="color:var(--cyan);text-decoration:underline;">kreatek.lat/crm</a>
+        </div>
+        <div id="tenants-list-container" style="display:grid;gap:8px;"></div>
+      </div>
+
+      <!-- Lista de Invitaciones Pendientes -->
+      <div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-soft);margin-bottom:8px;">
+          Links de invitación pendientes de usar
+        </div>
+        <div id="invites-list-container" style="display:grid;gap:8px;"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- ==================== MODAL: INTEGRAR NUEVOS SUBDOMINIOS ==================== -->
   <div id="snippet-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="snippet-title">
     <div class="modal-box">
@@ -1074,6 +1156,8 @@
 
       let activeKey = sessionStorage.getItem(SESSION_KEY) || "";
       let allLeads = [];
+      let allTenants = [];
+      let allInvites = [];
       let currentSubdomain = "all";
       let pollTimer = null;
       let inactivityTimer = null;
@@ -1216,9 +1300,11 @@
           }
           if (data && data.ok && Array.isArray(data.leads)) {
             allLeads = data.leads;
+            allTenants = data.tenants || [];
+            allInvites = data.invites || [];
             syncTimeLabel.textContent = new Date().toLocaleTimeString("es-VE", { hour: "2-digit", minute: "2-digit" });
             renderAll();
-            if (!silent) showToast("Panel sincronizado");
+            if (!silent) showToast("Panel maestro sincronizado");
           }
         } catch (_) {
           if (!silent) showToast("Error de red al actualizar");
@@ -1455,6 +1541,66 @@
         renderKPIs();
         renderTabs();
         renderLeads();
+        renderClientsManager();
+      }
+
+      function renderClientsManager() {
+        const badge = document.getElementById("tenants-badge-count");
+        if (badge) badge.textContent = allTenants.length;
+
+        const tBox = document.getElementById("tenants-list-container");
+        if (tBox) {
+          if (!allTenants.length) {
+            tBox.innerHTML = `<div style="padding:12px;border-radius:10px;border:1px dashed var(--border);color:var(--text-muted);font-size:12.5px;">Aún no hay clientes registrados. Genera y envía un link arriba.</div>`;
+          } else {
+            tBox.innerHTML = allTenants.map((t) => {
+              const th = getTheme(t.subdominio, t.subdominioLabel);
+              return `
+                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--border);">
+                  <div>
+                    <strong style="font-size:13.5px;">${escapeHtml(t.nombre)}</strong>
+                    <span style="font-size:12px;color:var(--text-soft);margin-left:6px;">(${escapeHtml(t.username)})</span>
+                    <div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+                      <span class="subdomain-pill" style="font-size:11px;padding:2px 8px;color:${th.color};background:${th.bg};border:1px solid ${th.border};">${escapeHtml(th.label)}</span>
+                      <span style="font-size:11px;color:${t.active ? "var(--emerald)" : "#fca5a5"};font-weight:700;">● ${t.active ? "Activo" : "Pausado"}</span>
+                    </div>
+                  </div>
+                  <div style="display:flex;gap:6px;align-items:center;">
+                    <button type="button" class="btn-ghost" style="height:32px;font-size:11.5px;" data-tenant-toggle="${escapeHtml(t.id)}" data-next-active="${!t.active}">
+                      ${t.active ? "Pausar acceso" : "Reactivar"}
+                    </button>
+                    <button type="button" class="btn-del-lead" data-tenant-del="${escapeHtml(t.id)}">Eliminar</button>
+                  </div>
+                </div>
+              `;
+            }).join("");
+          }
+        }
+
+        const iBox = document.getElementById("invites-list-container");
+        if (iBox) {
+          const pending = allInvites.filter((i) => !i.used && i.token);
+          if (!pending.length) {
+            iBox.innerHTML = `<div style="padding:12px;border-radius:10px;border:1px dashed var(--border);color:var(--text-muted);font-size:12.5px;">No hay invitaciones pendientes sin usar.</div>`;
+          } else {
+            iBox.innerHTML = pending.map((inv) => {
+              const fullUrl = `${window.location.origin}/crm?invite=${encodeURIComponent(inv.token)}`;
+              const th = getTheme(inv.subdominio, inv.subdominioLabel);
+              return `
+                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--border);">
+                  <div>
+                    <span class="subdomain-pill" style="font-size:11px;padding:2px 8px;color:${th.color};background:${th.bg};border:1px solid ${th.border};">${escapeHtml(th.label)}</span>
+                    ${inv.clientHint ? `<span style="font-size:12.5px;margin-left:8px;font-weight:600;">Para: ${escapeHtml(inv.clientHint)}</span>` : ""}
+                  </div>
+                  <div style="display:flex;gap:6px;align-items:center;">
+                    <button type="button" class="mini-copy-btn" data-copy-invite="${escapeHtml(fullUrl)}" style="padding:5px 10px;font-size:11.5px;color:var(--cyan);">Copiar Link</button>
+                    <button type="button" class="btn-del-lead" data-invite-revoke="${escapeHtml(inv.id)}">Revocar</button>
+                  </div>
+                </div>
+              `;
+            }).join("");
+          }
+        }
       }
 
       // Event Delegation on Leads List
@@ -1534,6 +1680,8 @@
             activeKey = keyCandidate;
             sessionStorage.setItem(SESSION_KEY, activeKey);
             allLeads = data.leads || [];
+            allTenants = data.tenants || [];
+            allInvites = data.invites || [];
             lockScreen.style.display = "none";
             appShell.style.display = "block";
             syncTimeLabel.textContent = new Date().toLocaleTimeString("es-VE", { hour: "2-digit", minute: "2-digit" });
@@ -1616,6 +1764,113 @@
       document.getElementById("close-snippet-modal").addEventListener("click", () => snippetModal.classList.remove("open"));
       snippetModal.addEventListener("click", (e) => {
         if (e.target === snippetModal) snippetModal.classList.remove("open");
+      });
+
+      // Clients & Invite Links Modal Logic
+      const clientsModal = document.getElementById("clients-modal");
+      const inviteSubSelect = document.getElementById("invite-subdomain");
+      const customSubRow = document.getElementById("custom-subdomain-row");
+      const genBox = document.getElementById("generated-link-box");
+      const genInput = document.getElementById("generated-link-input");
+      const waGenLink = document.getElementById("btn-wa-gen-link");
+
+      document.getElementById("btn-open-clients").addEventListener("click", () => {
+        genBox.style.display = "none";
+        clientsModal.classList.add("open");
+      });
+      document.getElementById("close-clients-modal").addEventListener("click", () => clientsModal.classList.remove("open"));
+      clientsModal.addEventListener("click", (e) => {
+        if (e.target === clientsModal) clientsModal.classList.remove("open");
+      });
+
+      inviteSubSelect.addEventListener("change", () => {
+        customSubRow.style.display = inviteSubSelect.value === "__custom__" ? "grid" : "none";
+      });
+
+      document.getElementById("create-invite-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        let subSlug = inviteSubSelect.value;
+        let subLabel = "";
+        if (subSlug === "__custom__") {
+          subSlug = document.getElementById("custom-sub-slug").value.trim();
+          subLabel = document.getElementById("custom-sub-label").value.trim() || subSlug;
+          if (!subSlug) {
+            showToast("Escribe el identificador del subdominio");
+            return;
+          }
+        }
+        const clientHint = document.getElementById("invite-hint").value.trim();
+        const btn = document.getElementById("btn-generate-invite");
+        btn.disabled = true;
+
+        const { status, data } = await apiCall({
+          action: "create_invite",
+          subdominio: subSlug,
+          subdominioLabel: subLabel,
+          clientHint
+        });
+        btn.disabled = false;
+
+        if (status === 200 && data && data.ok && data.newInviteToken) {
+          allTenants = data.tenants || [];
+          allInvites = data.invites || [];
+          renderClientsManager();
+
+          const fullLink = `${window.location.origin}/crm?invite=${encodeURIComponent(data.newInviteToken)}`;
+          genInput.value = fullLink;
+          const waMsg = `Hola${clientHint ? " " + clientHint : ""}, aquí tienes tu enlace único de registro para activar el acceso privado a tu CRM en Kreatek:\n\n${fullLink}`;
+          waGenLink.href = `https://wa.me/?text=${encodeURIComponent(waMsg)}`;
+          genBox.style.display = "block";
+          showToast("Link de registro generado");
+        } else {
+          showToast("No se pudo generar el link");
+        }
+      });
+
+      document.getElementById("btn-copy-gen-link").addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText(genInput.value); showToast("Link copiado al portapapeles"); } catch (_) {}
+      });
+
+      clientsModal.addEventListener("click", async (e) => {
+        const copyInv = e.target.closest("[data-copy-invite]");
+        if (copyInv) {
+          try { await navigator.clipboard.writeText(copyInv.getAttribute("data-copy-invite")); showToast("Link copiado"); } catch (_) {}
+          return;
+        }
+        const revBtn = e.target.closest("[data-invite-revoke]");
+        if (revBtn) {
+          const invId = revBtn.getAttribute("data-invite-revoke");
+          const { data } = await apiCall({ action: "revoke_invite", inviteId: invId });
+          if (data && data.ok) {
+            allInvites = data.invites || [];
+            renderClientsManager();
+            showToast("Link revocado");
+          }
+          return;
+        }
+        const togBtn = e.target.closest("[data-tenant-toggle]");
+        if (togBtn) {
+          const usrId = togBtn.getAttribute("data-tenant-toggle");
+          const nextActive = togBtn.getAttribute("data-next-active") === "true";
+          const { data } = await apiCall({ action: "toggle_tenant", userId: usrId, active: nextActive });
+          if (data && data.ok) {
+            allTenants = data.tenants || [];
+            renderClientsManager();
+            showToast(nextActive ? "Acceso reactivado" : "Acceso pausado");
+          }
+          return;
+        }
+        const delBtn = e.target.closest("[data-tenant-del]");
+        if (delBtn) {
+          if (!confirm("¿Eliminar permanentemente el acceso CRM de este usuario?")) return;
+          const usrId = delBtn.getAttribute("data-tenant-del");
+          const { data } = await apiCall({ action: "delete_tenant", userId: usrId });
+          if (data && data.ok) {
+            allTenants = data.tenants || [];
+            renderClientsManager();
+            showToast("Usuario eliminado");
+          }
+        }
       });
 
       // Auto-resume active tab session if unlocked

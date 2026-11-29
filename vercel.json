@@ -36,6 +36,10 @@
     { "source": "/Dashboard", "destination": "/dashboard" },
     { "source": "/Dashboard/", "destination": "/dashboard" },
     { "source": "/admin", "destination": "/dashboard" },
-    { "source": "/admin/", "destination": "/dashboard" }
+    { "source": "/admin/", "destination": "/dashboard" },
+    { "source": "/crm", "destination": "/crm" },
+    { "source": "/crm/", "destination": "/crm" },
+    { "source": "/CRM", "destination": "/crm" },
+    { "source": "/CRM/", "destination": "/crm" }
   ]
 }
