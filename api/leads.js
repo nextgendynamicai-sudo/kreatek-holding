@@ -296,7 +296,10 @@ const SUBDOMAIN_META = {
   nextgendynamicai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" },
   nextgendynamicsai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" },
   kreatekdevelopingsystems: { slug: "KreatekDevelopingSystems", label: "Kreatek Developing Systems", category: "Ingeniería de Software & IA" },
-  kds: { slug: "KreatekDevelopingSystems", label: "Kreatek Developing Systems", category: "Ingeniería de Software & IA" }
+  kds: { slug: "KreatekDevelopingSystems", label: "Kreatek Developing Systems", category: "Ingeniería de Software & IA" },
+  yc: { slug: "YC", label: "Yuliacreative (/YC)", category: "Agencia Creativa & Marketing" },
+  yuliacreative: { slug: "YC", label: "Yuliacreative (/YC)", category: "Agencia Creativa & Marketing" },
+  creativeyulia: { slug: "YC", label: "Yuliacreative (/YC)", category: "Agencia Creativa & Marketing" }
 };
 
 function normalizeSubdomain(rawSlug, rawLabel, rawCategory) {

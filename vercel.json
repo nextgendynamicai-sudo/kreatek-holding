@@ -56,6 +56,14 @@
     { "source": "/kreatekdevelopingsystems", "destination": "/KreatekDevelopingSystems" },
     { "source": "/kreatekdevelopingsystems/", "destination": "/KreatekDevelopingSystems" },
     { "source": "/kds", "destination": "/KreatekDevelopingSystems" },
-    { "source": "/kds/", "destination": "/KreatekDevelopingSystems" }
+    { "source": "/kds/", "destination": "/KreatekDevelopingSystems" },
+    { "source": "/YC", "destination": "/YC" },
+    { "source": "/YC/", "destination": "/YC" },
+    { "source": "/yc", "destination": "/YC" },
+    { "source": "/yc/", "destination": "/YC" },
+    { "source": "/yuliacreative", "destination": "/YC" },
+    { "source": "/yuliacreative/", "destination": "/YC" },
+    { "source": "/creativeyulia", "destination": "/YC" },
+    { "source": "/creativeyulia/", "destination": "/YC" }
   ]
 }
