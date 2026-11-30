@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0D0D10" />
+  <title>Latam Know | Red de Creadores UGC &amp; Distribución de Alto Impacto</title>
+  <meta name="description" content="Latam Know UGC Agency (KREATEK Holding). Red de creadores UGC y distribución de contenido de alto impacto para monetización y escalabilidad de marcas en Latinoamérica." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kreatek.lat/LatamKnow" />
+
+  <meta property="og:locale" content="es_LA" />
+  <meta property="og:site_name" content="Latam Know — UGC Agency" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kreatek.lat/LatamKnow" />
+  <meta property="og:title" content="Latam Know | Red de Creadores UGC & Distribución Escalable" />
+  <meta property="og:description" content="Conectamos marcas con creadores nativos de alto impacto para dominar TikTok, Reels y Paid Ads sin estética corporativa acartonada." />
+  <meta property="og:image" content="https://kreatek.lat/LatamKnow/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Latam Know | UGC Agency — KREATEK Holding" />
+  <meta name="twitter:image" content="https://kreatek.lat/LatamKnow/og-image.png" />
+
+  <link rel="icon" type="image/png" href="/LatamKnow/assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --paper: #F7F7F4;
+      --white: #FFFFFF;
+      --ink: #0D0D10;
+      --charcoal: #1E1E24;
+      --muted: #52525B;
+      --line: #E2E2DA;
+      --crimson: #FF2E54;
+      --acid: #D9F99D;
+      --font-display: 'Syne', sans-serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; overflow-x: clip; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.58;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Nav */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 247, 244, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--ink);
+    }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 14px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 1.5px solid var(--ink);
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
+    .brand-txt strong { display: block; font-family: var(--font-display); font-size: 1.05rem; letter-spacing: -0.02em; }
+    .brand-txt span { display: block; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .nav-links { display: none; gap: 28px; font-size: 0.88rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+    .nav-links a:hover { color: var(--crimson); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      border: 1.5px solid var(--ink);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+    .btn-ink {
+      background: var(--ink);
+      color: var(--white);
+      box-shadow: 4px 4px 0 var(--crimson);
+    }
+    .btn-ink:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--crimson); }
+    .btn-paper { background: var(--white); color: var(--ink); }
+    .btn-paper:hover { background: var(--acid); }
+    .nav-holding {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--ink);
+      background: var(--white);
+    }
+
+    /* Hero */
+    .hero { padding: 54px 0 68px; border-bottom: 1.5px solid var(--ink); }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 38px; align-items: center; }
+    .sticker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink);
+      color: var(--acid);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4.8vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+    .highlight-bar {
+      background: var(--crimson);
+      color: var(--white);
+      padding: 0 10px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+    .hero p { font-size: 1.06rem; color: var(--charcoal); max-width: 600px; margin-bottom: 26px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 30px; }
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      border-top: 1.5px solid var(--ink);
+      padding-top: 20px;
+      max-width: 560px;
+    }
+    .m-num { font-family: var(--font-display); font-size: clamp(1.1rem, 2.2vw, 1.45rem); font-weight: 800; }
+    .m-lbl { font-size: 0.78rem; color: var(--muted); }
+
+    .logo-poster {
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 10px 10px 0 var(--ink);
+    }
+    .logo-poster-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--line);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .logo-stage {
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: var(--white);
+    }
+    .logo-stage img { width: 225px; height: 225px; object-fit: contain; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .pill-mono {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      background: var(--paper);
+    }
+
+    /* Strip */
+    .strip {
+      background: var(--ink);
+      color: var(--white);
+      padding: 16px 0;
+      border-bottom: 1.5px solid var(--ink);
+      overflow: hidden;
+    }
+    .strip-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .strip-list span em { color: var(--acid); font-style: normal; }
+
+    /* Sections */
+    .section { padding: 70px 0; }
+    .section-ink { background: var(--ink); color: var(--white); }
+    .section-head { max-width: 700px; margin-bottom: 38px; }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--crimson);
+      display: block;
+      margin-bottom: 8px;
+    }
+    .title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.5vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .card-brutal {
+      background: var(--white);
+      border: 1.5px solid var(--ink);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 5px 5px 0 var(--ink);
+      transition: transform 0.18s ease;
+    }
+    .card-brutal:hover { transform: translate(-2px, -2px); }
+    .card-brutal h3 { font-family: var(--font-display); font-size: 1.16rem; margin-bottom: 8px; }
+    .card-brutal p { font-size: 0.92rem; color: var(--charcoal); }
+
+    /* Interactive Planner */
+    .dual-shell {
+      background: #17171D;
+      border: 1.5px solid #30303B;
+      border-radius: 24px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .mode-switch {
+      display: inline-flex;
+      background: #0D0D10;
+      border: 1px solid #30303B;
+      border-radius: 12px;
+      padding: 5px;
+      gap: 6px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .mode-btn {
+      padding: 10px 18px;
+      border-radius: 9px;
+      border: none;
+      background: transparent;
+      color: #A1A1AA;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .mode-btn.active { background: var(--acid); color: var(--ink); }
+    .out-card {
+      background: #0D0D10;
+      border: 1px solid #3F3F46;
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .kpi-box { background: #18181F; padding: 14px; border-radius: 12px; border: 1px solid #27272F; }
+    .kpi-box small { display: block; font-size: 0.74rem; color: #A1A1AA; }
+    .kpi-box strong { font-family: var(--font-mono); font-size: 1.25rem; color: var(--acid); }
+
+    /* Form */
+    .form-box {
+      background: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: 24px;
+      padding: 28px;
+      max-width: 760px;
+      margin: 0 auto;
+      box-shadow: 8px 8px 0 var(--ink);
+    }
+    .form-row { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 16px; }
+    .fg label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .ctrl {
+      width: 100%;
+      height: 46px;
+      border-radius: 10px;
+      border: 1.5px solid var(--ink);
+      background: var(--paper);
+      padding: 0 14px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+    textarea.ctrl { height: auto; min-height: 92px; padding: 12px 14px; resize: vertical; }
+    .ctrl:focus { outline: none; background: var(--white); box-shadow: 0 0 0 3px rgba(255, 46, 84, 0.22); }
+    .status-msg { margin-top: 12px; text-align: center; font-weight: 700; font-size: 0.9rem; min-height: 22px; }
+
+    .footer { background: var(--ink); color: #A1A1AA; padding: 44px 0; border-top: 1px solid #27272F; }
+    .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.85rem; }
+    .footer-links a:hover { color: var(--acid); }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .nav-holding { display: inline-flex; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .form-row { grid-template-columns: repeat(2, 1fr); }
+      .footer-inner { flex-direction: row; align-items: center; }
+    }
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: 1.25fr 0.88fr; gap: 50px; }
+      .dual-shell { grid-template-columns: 1.05fr 0.95fr; padding: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="#inicio" class="brand">
+        <div class="brand-logo">
+          <img src="/LatamKnow/assets/logo.png" alt="Latam Know UGC Agency Logo" />
+        </div>
+        <div class="brand-txt">
+          <strong>LATAM KNOW</strong>
+          <span>UGC AGENCY · KREATEK HOLD</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#distribucion">Red UGC</a>
+        <a href="#planificador">Escala &amp; Creadores</a>
+        <a href="#conectar">Conectar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="/" class="nav-holding">← Holding</a>
+        <a href="#conectar" class="btn btn-ink" style="padding: 10px 16px; font-size: 0.82rem;">Activar Campaña</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="sticker">CREATOR NETWORK • TIKTOK · REELS · SHORTS · PAID UGC</div>
+          <h1>Red de creadores UGC y distribución que <span class="highlight-bar">monetiza atención</span>.</h1>
+          <p>
+            <strong>Latam Know</strong> conecta marcas ambiciosas con una red entrenada de creadores UGC en Latinoamérica y EE. UU. Producimos, testeamos hooks y distribuimos contenido nativo de alto impacto diseñado para escalar campañas orgánicas y pagadas.
+          </p>
+          <div class="hero-ctas">
+            <a href="#conectar" class="btn btn-ink">Escalar Mi Marca con UGC →</a>
+            <a href="#planificador" class="btn btn-paper">Quiero Monetizar como Creador</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="m-num">3x Hooks</div>
+              <div class="m-lbl">Por cada pieza entregada</div>
+            </div>
+            <div>
+              <div class="m-num">100% Nativo</div>
+              <div class="m-lbl">Estética que convierte</div>
+            </div>
+            <div>
+              <div class="m-num">LATAM + US</div>
+              <div class="m-lbl">Red multi-acento</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="logo-poster">
+          <div class="logo-poster-head">
+            <span>OFFICIAL DIVISION SEAL</span>
+            <span style="color: var(--crimson);">KDS-14 NETWORK</span>
+          </div>
+          <div class="logo-stage">
+            <img src="/LatamKnow/assets/logo.png" alt="Logo oficial Latam Know UGC Agency" />
+          </div>
+          <div class="tag-row">
+            <span class="pill-mono">UGC Direct-Response</span>
+            <span class="pill-mono">Spark Ads Ready</span>
+            <span class="pill-mono">Creator Monetization</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="container strip-list">
+        <span><em>//</em> UNBOXING &amp; DEMOS</span>
+        <span><em>//</em> PROBLEMA → SOLUCIÓN</span>
+        <span><em>//</em> WHITELISTING &amp; SPARK ADS</span>
+        <span><em>//</em> SEMBRADO MULTICANAL</span>
+        <span><em>//</em> ECOSISTEMA KREATEK</span>
+      </div>
+    </div>
+
+    <section id="distribucion" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">// Motor de Crecimiento Orgánico &amp; Pago</span>
+          <h2 class="title">Por qué las marcas pierden presupuesto sin una red UGC estructurada</h2>
+          <p style="color: var(--charcoal);">Los anuncios tradicionales fatigan en días. La distribución con creadores reales mantiene el costo por adquisición bajo y dispara la prueba social.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-brutal">
+            <span class="pill-mono" style="margin-bottom: 12px; display: inline-block;">01 · PRODUCCIÓN UGC</span>
+            <h3>Guiones de Respuesta Directa</h3>
+            <p>Estructuramos cada video con 3 ganchos visuales en los primeros 3 segundos, demostración genuina del producto y llamado directo a conversión.</p>
+          </article>
+          <article class="card-brutal">
+            <span class="pill-mono" style="margin-bottom: 12px; display: inline-block;">02 · DISTRIBUCIÓN ACTIVA</span>
+            <h3>Volumen Multi-Perfil en LATAM</h3>
+            <p>Orquestamos publicaciones sincronizadas y seeding estratégico con talento variado para multiplicar impresiones orgánicas y testear ángulos ganadores.</p>
+          </article>
+          <article class="card-brutal">
+            <span class="pill-mono" style="margin-bottom: 12px; display: inline-block;">03 · MONETIZACIÓN &amp; COMUNIDAD</span>
+            <h3>Creadores Entrenados para Vender</h3>
+            <p>Nuestros creadores reciben briefs precisos, métricas de retención y retos de monetización integrados con la red financiera del holding.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="planificador" class="section section-ink">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker" style="color: var(--acid);">// Simulador &amp; Selector Dual</span>
+          <h2 class="title">Configura tu volumen de contenido o postula a la red</h2>
+        </div>
+
+        <div class="dual-shell">
+          <div>
+            <div class="mode-switch">
+              <button type="button" class="mode-btn active" data-mode="marca">Soy Marca / Empresa</button>
+              <button type="button" class="mode-btn" data-mode="creador">Soy Creador UGC</button>
+            </div>
+
+            <div id="lk-marca-controls" style="display: grid; gap: 18px;">
+              <div>
+                <div style="display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 8px;">
+                  <span>Piezas UGC Base por Mes</span>
+                  <strong id="lk-qty-lbl" style="font-family: var(--font-mono); color: var(--acid);">16 Videos</strong>
+                </div>
+                <input type="range" id="lk-qty" min="8" max="60" step="4" value="16" style="width: 100%; accent-color: #D9F99D; cursor: pointer;" />
+              </div>
+              <p style="font-size: 0.9rem; color: #D4D4D8;">
+                Cada video incluye variantes de primeros 3 segundos para evitar fatiga publicitaria en Meta Ads y TikTok Ads, además de derechos de uso comercial.
+              </p>
+            </div>
+
+            <div id="lk-creador-controls" style="display: none;">
+              <p style="font-size: 0.95rem; color: #E4E4E7; margin-bottom: 12px;">
+                Buscamos creadores naturales, expresivos y disciplinados con buena iluminación y audio claro (iPhone / Android gama media-alta). No necesitas cientos de miles de seguidores para monetizar haciendo UGC real para marcas.
+              </p>
+              <span class="pill-mono" style="background: #27272F; color: var(--acid); border-color: var(--acid);">Pagos por campaña + retos de desempeño</span>
+            </div>
+          </div>
+
+          <div class="out-card">
+            <div class="kpi-grid">
+              <div class="kpi-box">
+                <small id="lk-kpi1-lbl">Variantes de Hook Incluidas</small>
+                <strong id="lk-kpi1-val">48 Creativos</strong>
+              </div>
+              <div class="kpi-box">
+                <small id="lk-kpi2-lbl">Entrega Inicial</small>
+                <strong id="lk-kpi2-val">7–10 Días</strong>
+              </div>
+            </div>
+            <button type="button" id="lk-sync-btn" class="btn" style="width: 100%; background: var(--acid); color: var(--ink); border-color: var(--acid);">
+              Llevar Configuración al Formulario →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conectar" class="section">
+      <div class="container">
+        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
+          <span class="kicker">// Intake Latam Know</span>
+          <h2 class="title">Conecta tu marca o únete a la red de creadores</h2>
+        </div>
+
+        <div class="form-box">
+          <form id="lk-form">
+            <div class="form-row">
+              <div class="fg">
+                <label for="lk-role">Perfil de Registro *</label>
+                <select id="lk-role" class="ctrl" required>
+                  <option value="Marca — Paquete de Creadores UGC">Soy Marca — Quiero Creadores UGC</option>
+                  <option value="Creador — Postulación Red Latam Know">Soy Creador UGC — Quiero Monetizar</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label for="lk-name">Nombre / Marca *</label>
+                <input id="lk-name" class="ctrl" type="text" required placeholder="Tu nombre o nombre de marca" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fg">
+                <label for="lk-wa">WhatsApp *</label>
+                <input id="lk-wa" class="ctrl" type="tel" required placeholder="+58 412 0000000" />
+              </div>
+              <div class="fg">
+                <label for="lk-email">Correo Electrónico *</label>
+                <input id="lk-email" class="ctrl" type="email" required placeholder="contacto@marca.com" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fg">
+                <label for="lk-social">Instagram / TikTok / Portafolio</label>
+                <input id="lk-social" class="ctrl" type="text" placeholder="@usuario o enlace de reels" />
+              </div>
+              <div class="fg">
+                <label for="lk-volume">Objetivo o Volumen Mensual</label>
+                <input id="lk-volume" class="ctrl" type="text" value="16 Videos Base (48 Hooks)" />
+              </div>
+            </div>
+            <div class="fg" style="margin-bottom: 18px;">
+              <label for="lk-notes">Nicho, país o detalle de campaña</label>
+              <textarea id="lk-notes" class="ctrl" placeholder="Cuéntanos sobre tus productos (si eres marca) o tu estilo/nicho frente a cámara (si eres creador)..."></textarea>
+            </div>
+            <button id="lk-submit" type="submit" class="btn btn-ink" style="width: 100%; padding: 15px 24px; font-size: 1rem;">
+              Enviar Registro a Latam Know →
+            </button>
+            <p id="lk-status" class="status-msg"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #FFFFFF; font-family: var(--font-display);">LATAM KNOW</strong>
+        <p style="font-size: 0.82rem; margin-top: 4px;">Red UGC Oficial de <a href="/" style="color: var(--acid);">KREATEK Holding</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Holding</a>
+        <a href="/MovaWorks">Mova Works</a>
+        <a href="/nexgendynamicAI">NextGen AI</a>
+        <a href="/QuickDrop">QuickDrop</a>
+        <a href="/KreatekDevelopingSystems">Developing Systems</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let mode = 'marca';
+      const qtySlider = document.getElementById('lk-qty');
+      const modeBtns = document.querySelectorAll('.mode-btn');
+
+      function updatePlanner() {
+        if (mode === 'marca') {
+          const qty = Number(qtySlider.value);
+          document.getElementById('lk-qty-lbl').textContent = qty + ' Videos';
+          document.getElementById('lk-kpi1-lbl').textContent = 'Variantes de Hook Incluidas';
+          document.getElementById('lk-kpi1-val').textContent = (qty * 3) + ' Creativos';
+          document.getElementById('lk-kpi2-lbl').textContent = 'Entrega Inicial';
+          document.getElementById('lk-kpi2-val').textContent = '7–10 Días';
+        } else {
+          document.getElementById('lk-kpi1-lbl').textContent = 'Modalidad de Ingreso';
+          document.getElementById('lk-kpi1-val').textContent = 'Por Campaña';
+          document.getElementById('lk-kpi2-lbl').textContent = 'Alcance de Marcas';
+          document.getElementById('lk-kpi2-val').textContent = 'LATAM & US';
+        }
+      }
+
+      modeBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          modeBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          mode = btn.dataset.mode;
+          document.getElementById('lk-marca-controls').style.display = mode === 'marca' ? 'grid' : 'none';
+          document.getElementById('lk-creador-controls').style.display = mode === 'creador' ? 'block' : 'none';
+          document.getElementById('lk-role').value = mode === 'marca'
+            ? 'Marca — Paquete de Creadores UGC'
+            : 'Creador — Postulación Red Latam Know';
+          document.getElementById('lk-volume').value = mode === 'marca'
+            ? `${qtySlider.value} Videos Base (${qtySlider.value * 3} Hooks)`
+            : 'Postulación Talento Creador UGC';
+          updatePlanner();
+        });
+      });
+
+      qtySlider.addEventListener('input', () => {
+        updatePlanner();
+        if (mode === 'marca') {
+          document.getElementById('lk-volume').value = `${qtySlider.value} Videos Base (${qtySlider.value * 3} Hooks)`;
+        }
+      });
+
+      document.getElementById('lk-sync-btn').addEventListener('click', () => {
+        document.getElementById('conectar').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      const form = document.getElementById('lk-form');
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const statusEl = document.getElementById('lk-status');
+        const btn = document.getElementById('lk-submit');
+        btn.disabled = true;
+        statusEl.style.color = '#0D0D10';
+        statusEl.textContent = 'Enviando registro a Latam Know...';
+
+        try {
+          const res = await fetch('/api/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            keepalive: true,
+            body: JSON.stringify({
+              action: 'submit',
+              subdominio: 'LatamKnow',
+              subdominioLabel: 'Latam Know (UGC)',
+              categoria: 'Red de Creadores UGC',
+              nombre: document.getElementById('lk-name').value.trim(),
+              whatsapp: document.getElementById('lk-wa').value.trim(),
+              email: document.getElementById('lk-email').value.trim(),
+              interes: document.getElementById('lk-role').value,
+              detalles: {
+                Perfil_Social: document.getElementById('lk-social').value.trim() || 'No indicado',
+                Configuracion_Volumen: document.getElementById('lk-volume').value.trim(),
+                Notas: document.getElementById('lk-notes').value.trim() || 'Sin detalles adicionales'
+              },
+              origenUrl: window.location.href
+            })
+          });
+          const data = await res.json().catch(() => ({ ok: false }));
+          if (!res.ok || !data.ok) throw new Error('Error');
+          statusEl.style.color = '#047857';
+          statusEl.textContent = 'Registro confirmado en Latam Know. Nuestro equipo de coordinación te contactará pronto.';
+          form.reset();
+        } catch (_) {
+          statusEl.style.color = '#DC2626';
+          statusEl.textContent = 'No se pudo completar el registro. Intenta de nuevo.';
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

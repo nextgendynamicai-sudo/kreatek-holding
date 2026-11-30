@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#311068" />
+  <title>Make Your Self | Academia Digital Internacional de Transformación y Ejecución</title>
+  <meta name="description" content="Academia digital internacional de educación práctica y objetiva (KREATEK Holding). Transformación personal y profesional mediante metodologías disruptivas." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kreatek.lat/MakeYourSelf" />
+
+  <meta property="og:locale" content="es_LA" />
+  <meta property="og:site_name" content="Make Your Self — KREATEK Holding" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kreatek.lat/MakeYourSelf" />
+  <meta property="og:title" content="Make Your Self | Educación Práctica y Transformación Disruptiva" />
+  <meta property="og:description" content="Metodologías objetivas sin relleno académico para dominar ejecución personal, liderazgo profesional e ingresos digitales." />
+  <meta property="og:image" content="https://kreatek.lat/MakeYourSelf/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Make Your Self | Academia Internacional KREATEK" />
+  <meta name="twitter:image" content="https://kreatek.lat/MakeYourSelf/og-image.png" />
+
+  <link rel="icon" type="image/png" href="/MakeYourSelf/assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-void: #0B0617;
+      --bg-surface: #140B29;
+      --bg-light: #F7F5FC;
+      --white: #FFFFFF;
+      --indigo: #311068;
+      --violet: #7C3AED;
+      --magenta: #EC4899;
+      --ink: #120B24;
+      --slate: #4B4460;
+      --line: #E4DCF5;
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; overflow-x: clip; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-light);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Nav */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 6, 23, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      color: #FFFFFF;
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: #FFFFFF;
+      padding: 4px;
+      border: 1px solid rgba(236, 72, 153, 0.45);
+      flex-shrink: 0;
+    }
+    .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
+    .brand-text strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-text span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #F472B6;
+    }
+    .nav-links {
+      display: none;
+      gap: 28px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #CBD5E1;
+    }
+    .nav-links a:hover { color: #FFFFFF; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+    }
+    .btn-gradient {
+      background: linear-gradient(135deg, var(--violet) 0%, var(--magenta) 100%);
+      color: #FFFFFF;
+      box-shadow: 0 12px 28px rgba(124, 58, 237, 0.35);
+    }
+    .btn-gradient:hover { transform: translateY(-1px); box-shadow: 0 16px 34px rgba(236, 72, 153, 0.42); }
+    .btn-dark-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+    }
+    .btn-dark-ghost:hover { border-color: var(--magenta); background: rgba(255, 255, 255, 0.12); }
+    .nav-back {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #E2E8F0;
+    }
+    .nav-back:hover { border-color: var(--magenta); color: #FFFFFF; }
+
+    /* Hero */
+    .hero {
+      background:
+        radial-gradient(circle at 80% 20%, rgba(236, 72, 153, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 15% 85%, rgba(124, 58, 237, 0.26) 0%, transparent 50%),
+        var(--bg-void);
+      color: #FFFFFF;
+      padding: 60px 0 76px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #F9A8D4;
+      background: rgba(236, 72, 153, 0.14);
+      border: 1px solid rgba(236, 72, 153, 0.34);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.15rem, 4.7vw, 3.65rem);
+      font-weight: 700;
+      line-height: 1.07;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+    .grad-text {
+      background: linear-gradient(120deg, #C4B5FD 0%, #F472B6 60%, #FB7185 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      font-size: 1.06rem;
+      color: #CBD5E1;
+      max-width: 600px;
+      margin-bottom: 28px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 22px;
+      max-width: 560px;
+    }
+    .stat-num { font-family: var(--font-display); font-size: clamp(1.1rem, 2.2vw, 1.5rem); font-weight: 700; color: #FFFFFF; }
+    .stat-lbl { font-size: 0.78rem; color: #94A3B8; }
+
+    .hero-card {
+      background: var(--bg-surface);
+      border: 1px solid rgba(124, 58, 237, 0.45);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.45);
+    }
+    .logo-stage {
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 20px;
+      margin: 18px 0 22px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .logo-stage img { width: 190px; height: 190px; object-fit: contain; }
+    .card-points { display: grid; gap: 11px; font-size: 0.88rem; color: #E2E8F0; }
+    .card-point { display: flex; gap: 10px; align-items: flex-start; }
+    .chip-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, var(--violet), var(--magenta));
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    .section { padding: 72px 0; }
+    .section-head { max-width: 690px; margin-bottom: 40px; }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--violet);
+      display: block;
+      margin-bottom: 10px;
+    }
+    .title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.5vw, 2.6rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+    .sub { color: var(--slate); font-size: 1rem; }
+
+    /* Grid cards */
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .card-white {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 26px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card-white:hover { transform: translateY(-4px); border-color: var(--violet); }
+    .card-white h3 { font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px; }
+    .card-white p { font-size: 0.92rem; color: var(--slate); }
+
+    /* Interactive Tracks */
+    .track-panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: 0 20px 50px rgba(18, 11, 36, 0.06);
+    }
+    .track-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .track-tab {
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--bg-light);
+      color: var(--slate);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .track-tab.active {
+      background: linear-gradient(135deg, var(--violet), var(--magenta));
+      color: #FFFFFF;
+      border-color: transparent;
+    }
+    .track-body {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .mod-list { list-style: none; display: grid; gap: 10px; margin-top: 14px; }
+    .mod-list li {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--bg-light);
+      border: 1px solid var(--line);
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      gap: 10px;
+    }
+    .track-meta-box {
+      background: var(--bg-void);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 24px;
+      border: 1px solid rgba(236, 72, 153, 0.3);
+    }
+
+    /* Form */
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 28px;
+      max-width: 760px;
+      margin: 0 auto;
+      box-shadow: 0 24px 48px rgba(18, 11, 36, 0.06);
+    }
+    .form-row { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 16px; }
+    .fg label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .ctrl {
+      width: 100%;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid #D8D2E8;
+      background: #FAF9FE;
+      padding: 0 14px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+    textarea.ctrl { height: auto; min-height: 92px; padding: 12px 14px; resize: vertical; }
+    .ctrl:focus { outline: none; border-color: var(--violet); background: #FFFFFF; box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.14); }
+    .status-msg { margin-top: 12px; text-align: center; font-weight: 600; font-size: 0.9rem; min-height: 22px; }
+
+    .footer {
+      background: var(--bg-void);
+      color: #94A3B8;
+      padding: 44px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.85rem; }
+    .footer-links a:hover { color: #F472B6; }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .nav-back { display: inline-flex; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .form-row { grid-template-columns: repeat(2, 1fr); }
+      .footer-inner { flex-direction: row; align-items: center; }
+    }
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: 1.25fr 0.9fr; gap: 52px; }
+      .track-body { grid-template-columns: 1.3fr 0.9fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="#inicio" class="brand">
+        <div class="brand-logo">
+          <img src="/MakeYourSelf/assets/logo.png" alt="Make Your Self Logo" />
+        </div>
+        <div class="brand-text">
+          <strong>Make Your Self</strong>
+          <span>KREATEK ACADEMY · NIVEL 02</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#filosofia">Metodología</a>
+        <a href="#tracks">Programas</a>
+        <a href="#ecosistema">Ecosistema LMS</a>
+        <a href="#inscripcion">Aplicar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="/" class="nav-back">← Holding</a>
+        <a href="#inscripcion" class="btn btn-gradient" style="padding: 10px 16px; font-size: 0.84rem;">Iniciar Ruta</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Academia Digital Internacional · Educación Práctica &amp; Objetiva</div>
+          <h1>Transformación personal y profesional sin teoría vacía: <span class="grad-text">ejecución pura</span>.</h1>
+          <p>
+            <strong>Make Your Self</strong> es la división internacional de educación práctica del holding KREATEK. Reemplazamos currículos académicos lentos por metodologías disruptivas orientadas a disciplina operativa, dominio profesional y resultados medibles en mercados globales.
+          </p>
+          <div class="hero-ctas">
+            <a href="#inscripcion" class="btn btn-gradient">Solicitar Acceso a Academia →</a>
+            <a href="#tracks" class="btn btn-dark-ghost">Explorar Rutas de Formación</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-num">100%</div>
+              <div class="stat-lbl">Práctica y objetiva</div>
+            </div>
+            <div>
+              <div class="stat-num">LMS KDS-13</div>
+              <div class="stat-lbl">Progreso por métricas</div>
+            </div>
+            <div>
+              <div class="stat-num">Global</div>
+              <div class="stat-lbl">Estándar internacional</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.1);">
+            <div>
+              <span style="font-family: var(--font-mono); font-size: 0.68rem; color: #F472B6; letter-spacing: 0.12em; text-transform: uppercase; display: block;">Identidad Oficial</span>
+              <strong>Make Your Self</strong>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.68rem; padding: 4px 10px; border-radius: 999px; background: rgba(124, 58, 237, 0.28); color: #DDD6FE; border: 1px solid rgba(167, 139, 250, 0.4);">LMS ACTIVO</span>
+          </div>
+          <div class="logo-stage">
+            <img src="/MakeYourSelf/assets/logo.png" alt="Logo oficial Make Your Self" />
+          </div>
+          <div class="card-points">
+            <div class="card-point">
+              <span class="chip-num">1</span>
+              <span><strong>Metodologías Disruptivas:</strong> Sistemas probados para romper parálisis por análisis.</span>
+            </div>
+            <div class="card-point">
+              <span class="chip-num">2</span>
+              <span><strong>Arquitectura Propia:</strong> Seguimiento real de avance dentro del ecosistema LMS de Kreatek.</span>
+            </div>
+            <div class="card-point">
+              <span class="chip-num">3</span>
+              <span><strong>Puente Profesional:</strong> Integración directa con habilidades digitales e inglés ejecutivo.</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="filosofia" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">// Enfoque Pedagógico Disruptivo</span>
+          <h2 class="title">Por qué nuestro método supera la formación tradicional</h2>
+          <p class="sub">Diseñado para profesionales, emprendedores y operadores que necesitan herramientas aplicables desde la semana uno.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-white">
+            <span class="kicker" style="margin-bottom: 8px;">01 · CERO RELLENO</span>
+            <h3>Educación Práctica y Objetiva</h3>
+            <p>Cada módulo elimina horas de teoría irrelevante para ir directo a frameworks ejecutables, hábitos verificables y métricas semanales.</p>
+          </article>
+          <article class="card-white">
+            <span class="kicker" style="margin-bottom: 8px;">02 · MENTALIDAD + OFICIO</span>
+            <h3>Transformación Dual</h3>
+            <p>Unimos estructura personal (foco, disciplina, toma de decisiones) con competencias profesionales de alta demanda en Latinoamérica y EE. UU.</p>
+          </article>
+          <article class="card-white">
+            <span class="kicker" style="margin-bottom: 8px;">03 · TRAZABILIDAD LMS</span>
+            <h3>Plataforma de Progreso Real</h3>
+            <p>Impulsada por la arquitectura KDS-13 de Kreatek: acceso inmediato, hitos evaluados y continuidad entre programas high-ticket y membresías.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tracks" class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">// Explorador de Rutas</span>
+          <h2 class="title">Elige tu área de transformación y dominio</h2>
+        </div>
+
+        <div class="track-panel">
+          <div class="track-tabs" id="mys-tabs">
+            <button type="button" class="track-tab active" data-track="personal">01. Estructura Personal &amp; Alto Rendimiento</button>
+            <button type="button" class="track-tab" data-track="profesional">02. Aceleración Profesional &amp; Ventas</button>
+            <button type="button" class="track-tab" data-track="global">03. Ruta Global + Ecosistema Bilingüe</button>
+          </div>
+
+          <div class="track-body">
+            <div>
+              <h3 id="mys-track-title" style="font-family: var(--font-display); font-size: 1.45rem; margin-bottom: 8px;">Estructura Personal &amp; Alto Rendimiento</h3>
+              <p id="mys-track-desc" style="color: var(--slate); font-size: 0.96rem;">Reingeniería de hábitos, gestión energética, claridad estratégica y disciplina diaria orientada a metas cuantificables.</p>
+              <ul class="mod-list" id="mys-track-list">
+                <li><span>→</span><span>Auditoría de tiempo, foco y eliminación de hábitos de fuga</span></li>
+                <li><span>→</span><span>Sistema semanal de ejecución por sprints objetivos</span></li>
+                <li><span>→</span><span>Autoliderazgo bajo presión y toma de decisiones</span></li>
+              </ul>
+            </div>
+
+            <div class="track-meta-box">
+              <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #F472B6; letter-spacing: 0.12em; text-transform: uppercase;">Infraestructura LMS · KDS-13</span>
+              <h4 id="mys-track-badge" style="font-family: var(--font-display); font-size: 1.25rem; margin: 8px 0 10px;">Acceso Digital Internacional</h4>
+              <p style="font-size: 0.88rem; color: #CBD5E1; margin-bottom: 18px;">
+                Completa el formulario inferior seleccionando esta ruta para recibir orientación de ingreso, modalidad y fecha de cohorte o acceso directo.
+              </p>
+              <button type="button" id="mys-select-track-btn" class="btn btn-gradient" style="width: 100%;">
+                Pre-seleccionar Esta Ruta →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecosistema" class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="track-meta-box" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; padding: 32px;">
+          <div style="max-width: 680px;">
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #A78BFA; text-transform: uppercase; letter-spacing: 0.12em;">Sinergia Educativa KREATEK</span>
+            <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin: 6px 0;">¿Buscas complementar tu perfil profesional con dominio real del inglés?</h3>
+            <p style="font-size: 0.92rem; color: #CBD5E1;">Make Your Self opera en sinergia directa con <strong>30k English Plus</strong> sobre nuestra tecnología LMS para acelerar carreras sin fronteras.</p>
+          </div>
+          <a href="/30kEnglishPlus" class="btn btn-dark-ghost">Conocer 30k English Plus ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscripcion" class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
+          <span class="kicker">// Solicitud de Ingreso</span>
+          <h2 class="title">Empieza tu proceso en Make Your Self</h2>
+          <p class="sub">Déjanos tus datos y el objetivo que deseas desbloquear para asignarte el programa adecuado.</p>
+        </div>
+
+        <div class="form-card">
+          <form id="mys-form">
+            <div class="form-row">
+              <div class="fg">
+                <label for="mys-name">Nombre Completo *</label>
+                <input id="mys-name" class="ctrl" type="text" required placeholder="Tu nombre completo" />
+              </div>
+              <div class="fg">
+                <label for="mys-wa">WhatsApp *</label>
+                <input id="mys-wa" class="ctrl" type="tel" required placeholder="+58 412 0000000" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fg">
+                <label for="mys-email">Correo Electrónico *</label>
+                <input id="mys-email" class="ctrl" type="email" required placeholder="tu@correo.com" />
+              </div>
+              <div class="fg">
+                <label for="mys-country">País / Ciudad *</label>
+                <input id="mys-country" class="ctrl" type="text" required placeholder="Ej. Caracas, Venezuela / Remoto" />
+              </div>
+            </div>
+            <div class="fg" style="margin-bottom: 16px;">
+              <label for="mys-track">Ruta de Interés *</label>
+              <select id="mys-track" class="ctrl" required>
+                <option value="Estructura Personal & Alto Rendimiento">01. Estructura Personal &amp; Alto Rendimiento</option>
+                <option value="Aceleración Profesional & Ventas">02. Aceleración Profesional &amp; Ventas</option>
+                <option value="Ruta Global + Ecosistema Bilingüe">03. Ruta Global + Ecosistema Bilingüe</option>
+                <option value="Programa Corporativo para Equipos">04. Capacitación Corporativa para Equipos</option>
+              </select>
+            </div>
+            <div class="fg" style="margin-bottom: 18px;">
+              <label for="mys-goal">Objetivo principal en los próximos 90 días</label>
+              <textarea id="mys-goal" class="ctrl" placeholder="Cuéntanos qué habilidad, hábito o meta profesional quieres conquistar..."></textarea>
+            </div>
+            <button id="mys-submit" type="submit" class="btn btn-gradient" style="width: 100%; padding: 15px 24px; font-size: 1rem;">
+              Enviar Solicitud a Make Your Self →
+            </button>
+            <p id="mys-status" class="status-msg"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #FFFFFF; font-family: var(--font-display);">Make Your Self</strong>
+        <p style="font-size: 0.82rem; margin-top: 4px;">Academia Internacional de <a href="/" style="color: #F472B6;">KREATEK Holding</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Holding</a>
+        <a href="/30kEnglishPlus">30k English Plus</a>
+        <a href="/LatamKnow">Latam Know</a>
+        <a href="/GrowthPartnerHouse">Growth Partner House</a>
+        <a href="/KreatekDevelopingSystems">Developing Systems</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const tracks = {
+        personal: {
+          title: 'Estructura Personal & Alto Rendimiento',
+          desc: 'Reingeniería de hábitos, gestión energética, claridad estratégica y disciplina diaria orientada a metas cuantificables.',
+          selectVal: 'Estructura Personal & Alto Rendimiento',
+          badge: 'Transformación Personal · Sprint 90D',
+          items: [
+            'Auditoría de tiempo, foco y eliminación de hábitos de fuga',
+            'Sistema semanal de ejecución por sprints objetivos',
+            'Autoliderazgo bajo presión y toma de decisiones'
+          ]
+        },
+        profesional: {
+          title: 'Aceleración Profesional & Ventas',
+          desc: 'Herramientas prácticas de posicionamiento, comunicación comercial, ejecución en proyectos digitales y monetización de habilidades.',
+          selectVal: 'Aceleración Profesional & Ventas',
+          badge: 'Habilidades Monetizables · Enfoque Práctico',
+          items: [
+            'Comunicación persuasiva, negociación y cierre objetivo',
+            'Diseño de propuesta profesional de alto valor en mercado global',
+            'Productividad operativa con herramientas digitales actuales'
+          ]
+        },
+        global: {
+          title: 'Ruta Global + Ecosistema Bilingüe',
+          desc: 'Integración de formación práctica con preparación internacional y conexión directa con el ecosistema 30k English Plus.',
+          selectVal: 'Ruta Global + Ecosistema Bilingüe',
+          badge: 'Proyección Internacional · LMS Integrado',
+          items: [
+            'Estandarización profesional para clientes y empresas remotas',
+            'Transición acelerada hacia entornos bilingües de negocio',
+            'Integración de portafolio y empleabilidad de alto impacto'
+          ]
+        }
+      };
+
+      let activeKey = 'personal';
+      const tabs = document.querySelectorAll('.track-tab');
+
+      tabs.forEach(t => {
+        t.addEventListener('click', () => {
+          tabs.forEach(x => x.classList.remove('active'));
+          t.classList.add('active');
+          activeKey = t.dataset.track;
+          const d = tracks[activeKey];
+          document.getElementById('mys-track-title').textContent = d.title;
+          document.getElementById('mys-track-desc').textContent = d.desc;
+          document.getElementById('mys-track-badge').textContent = d.badge;
+          document.getElementById('mys-track-list').innerHTML = d.items.map(i => `<li><span>→</span><span>${i}</span></li>`).join('');
+        });
+      });
+
+      document.getElementById('mys-select-track-btn').addEventListener('click', () => {
+        document.getElementById('mys-track').value = tracks[activeKey].selectVal;
+        document.getElementById('inscripcion').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      const form = document.getElementById('mys-form');
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const statusEl = document.getElementById('mys-status');
+        const btn = document.getElementById('mys-submit');
+        btn.disabled = true;
+        statusEl.style.color = '#7C3AED';
+        statusEl.textContent = 'Registrando tu solicitud en Make Your Self...';
+
+        try {
+          const res = await fetch('/api/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            keepalive: true,
+            body: JSON.stringify({
+              action: 'submit',
+              subdominio: 'MakeYourSelf',
+              subdominioLabel: 'Make Your Self',
+              categoria: 'Educación & Transformación',
+              nombre: document.getElementById('mys-name').value.trim(),
+              whatsapp: document.getElementById('mys-wa').value.trim(),
+              email: document.getElementById('mys-email').value.trim(),
+              interes: document.getElementById('mys-track').value,
+              detalles: {
+                Pais_Ciudad: document.getElementById('mys-country').value.trim(),
+                Meta_90_Dias: document.getElementById('mys-goal').value.trim() || 'Sin objetivo escrito'
+              },
+              origenUrl: window.location.href
+            })
+          });
+          const data = await res.json().catch(() => ({ ok: false }));
+          if (!res.ok || !data.ok) throw new Error('Error');
+          statusEl.style.color = '#047857';
+          statusEl.textContent = '¡Solicitud enviada! Nuestro equipo académico te contactará muy pronto.';
+          form.reset();
+        } catch (_) {
+          statusEl.style.color = '#B91C1C';
+          statusEl.textContent = 'No se pudo enviar en este momento. Intenta nuevamente.';
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

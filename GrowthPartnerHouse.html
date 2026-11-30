@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#064E3B" />
+  <title>Growth Partner House | Aceleración Comercial, RevShare y Escalamiento B2B</title>
+  <meta name="description" content="División de aceleración empresarial de KREATEK Holding. Alianzas estratégicas de crecimiento, depuración operativa, auditoría financiera y sistemas de cierre enfocados 100 % en facturación neta." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kreatek.lat/GrowthPartnerHouse" />
+
+  <meta property="og:locale" content="es_LA" />
+  <meta property="og:site_name" content="Growth Partner House — KREATEK Holding" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kreatek.lat/GrowthPartnerHouse" />
+  <meta property="og:title" content="Growth Partner House | Escalamiento Empresarial y Partnerships RevShare" />
+  <meta property="og:description" content="Convertimos negocios con tracción y puntos de venta en activos altamente rentables mediante auditoría operativa, ofertas irresistibles e infraestructura comercial." />
+  <meta property="og:image" content="https://kreatek.lat/GrowthPartnerHouse/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Growth Partner House | KREATEK Holding" />
+  <meta name="twitter:image" content="https://kreatek.lat/GrowthPartnerHouse/og-image.png" />
+
+  <link rel="icon" type="image/png" href="/GrowthPartnerHouse/assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-paper: #FAF8F3;
+      --bg-white: #FFFFFF;
+      --bg-emerald-deep: #051F19;
+      --bg-obsidian: #0A1412;
+      --emerald: #065F46;
+      --emerald-bright: #10B981;
+      --gold: #C89B3C;
+      --gold-dark: #A1761F;
+      --ink: #0F172A;
+      --body: #475569;
+      --line: #E5E1D8;
+      --font-serif: 'Fraunces', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; overflow-x: clip; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-paper);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 243, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid rgba(200, 155, 60, 0.35);
+      padding: 4px;
+      box-shadow: 0 4px 12px rgba(6, 78, 59, 0.08);
+      flex-shrink: 0;
+    }
+    .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
+    .brand-text strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+    .brand-text span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      font-weight: 600;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--body);
+    }
+    .nav-links a:hover { color: var(--emerald); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border-radius: 12px;
+      padding: 12px 22px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--bg-emerald-deep);
+      color: #FFFFFF;
+      box-shadow: 0 10px 24px rgba(5, 31, 25, 0.18);
+    }
+    .btn-primary:hover { background: var(--emerald); transform: translateY(-1px); }
+    .btn-gold {
+      background: var(--gold);
+      color: #091411;
+    }
+    .btn-gold:hover { background: #D9AC4A; transform: translateY(-1px); }
+    .btn-outline {
+      background: var(--bg-white);
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    .btn-outline:hover { border-color: var(--emerald); color: var(--emerald); }
+    .nav-holding {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      color: var(--body);
+    }
+    .nav-holding:hover { border-color: var(--gold); color: var(--ink); }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 72px;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(200, 155, 60, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 10% 80%, rgba(6, 95, 70, 0.08) 0%, transparent 50%),
+        var(--bg-paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      background: rgba(6, 95, 70, 0.08);
+      border: 1px solid rgba(6, 95, 70, 0.2);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .eyebrow .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4.6vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--emerald);
+    }
+    .hero-desc {
+      font-size: 1.08rem;
+      color: var(--body);
+      max-width: 600px;
+      margin-bottom: 28px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      max-width: 560px;
+    }
+    .metric-val {
+      font-family: var(--font-mono);
+      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      font-weight: 700;
+      color: var(--bg-emerald-deep);
+    }
+    .metric-lbl { font-size: 0.78rem; color: var(--body); margin-top: 2px; }
+
+    /* Hero Crest Card */
+    .crest-card {
+      background: var(--bg-emerald-deep);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 28px;
+      border: 1px solid rgba(200, 155, 60, 0.35);
+      box-shadow: 0 28px 60px rgba(5, 31, 25, 0.22);
+    }
+    .crest-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      gap: 10px;
+    }
+    .crest-head small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+    }
+    .crest-head strong { font-size: 1.05rem; font-weight: 700; }
+    .status-pill {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #6EE7B7;
+      white-space: nowrap;
+    }
+    .crest-logo-stage {
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 22px;
+      margin: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(200, 155, 60, 0.35);
+    }
+    .crest-logo-stage img {
+      width: 190px;
+      height: 190px;
+      object-fit: contain;
+    }
+    .crest-list { display: grid; gap: 12px; font-size: 0.88rem; color: #D1FAE5; }
+    .crest-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .crest-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(200, 155, 60, 0.22);
+      border: 1px solid rgba(200, 155, 60, 0.55);
+      color: var(--gold);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    .section { padding: 72px 0; }
+    .section-dark {
+      background: var(--bg-obsidian);
+      color: #F8FAFC;
+    }
+    .section-head { max-width: 680px; margin-bottom: 42px; }
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-dark);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .section-dark .section-kicker { color: var(--gold); }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.4vw, 2.55rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .section-sub { color: var(--body); font-size: 1rem; }
+    .section-dark .section-sub { color: #94A3B8; }
+
+    /* Pillars Grid */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .pillar-card {
+      background: var(--bg-white);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 26px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--emerald);
+      box-shadow: 0 18px 34px rgba(15, 23, 42, 0.06);
+    }
+    .pillar-code {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-bottom: 12px;
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(200, 155, 60, 0.12);
+    }
+    .pillar-card h3 { font-size: 1.12rem; font-weight: 800; margin-bottom: 8px; }
+    .pillar-card p { font-size: 0.9rem; color: var(--body); }
+
+    /* Simulator */
+    .sim-box {
+      background: #101C19;
+      border: 1px solid rgba(200, 155, 60, 0.28);
+      border-radius: 26px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .field-lbl {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #CBD5E1;
+      margin-bottom: 8px;
+    }
+    .field-val {
+      font-family: var(--font-mono);
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--gold);
+      height: 8px;
+      cursor: pointer;
+    }
+    .track-pills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .track-pill {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      color: #E2E8F0;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+    .track-pill.active {
+      background: rgba(200, 155, 60, 0.18);
+      border-color: var(--gold);
+      color: #FDE68A;
+    }
+    .sim-output {
+      background: rgba(5, 31, 25, 0.85);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .sim-kpi {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .sim-kpi small { display: block; font-size: 0.74rem; color: #94A3B8; margin-bottom: 4px; }
+    .sim-kpi strong { font-family: var(--font-mono); font-size: 1.25rem; color: #6EE7B7; }
+    .sim-kpi.gold strong { color: #FCD34D; }
+
+    /* Fit Section */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .fit-card {
+      background: var(--bg-white);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    .fit-card h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+    .fit-list { list-style: none; display: grid; gap: 10px; font-size: 0.92rem; color: var(--body); }
+    .fit-list li { display: flex; gap: 10px; align-items: flex-start; }
+
+    /* Form Section */
+    .form-wrap {
+      background: var(--bg-white);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 28px;
+      max-width: 780px;
+      margin: 0 auto;
+      box-shadow: 0 24px 48px rgba(15, 23, 42, 0.06);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .input-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .input-ctrl {
+      width: 100%;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid #CBD5E1;
+      background: #FAF9F6;
+      padding: 0 14px;
+      font-size: 0.94rem;
+      color: var(--ink);
+      font-family: inherit;
+    }
+    textarea.input-ctrl { height: auto; padding: 12px 14px; min-height: 92px; resize: vertical; }
+    .input-ctrl:focus { outline: none; border-color: var(--emerald); background: #FFFFFF; box-shadow: 0 0 0 3px rgba(6, 95, 70, 0.12); }
+
+    .sim-banner {
+      display: none;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(6, 95, 70, 0.08);
+      border: 1px solid rgba(6, 95, 70, 0.25);
+      font-size: 0.85rem;
+      color: var(--emerald);
+      font-weight: 600;
+    }
+    .form-status {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: center;
+      min-height: 22px;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-obsidian);
+      color: #94A3B8;
+      padding: 44px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.85rem;
+    }
+    .footer-links a:hover { color: var(--gold); }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .nav-holding { display: inline-flex; }
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .form-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-inner { flex-direction: row; align-items: center; }
+    }
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: 1.25fr 0.9fr; gap: 52px; }
+      .grid-4 { grid-template-columns: repeat(4, 1fr); }
+      .sim-box { grid-template-columns: 1.05fr 0.95fr; padding: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="#inicio" class="brand">
+        <div class="brand-logo">
+          <img src="/GrowthPartnerHouse/assets/logo.png" alt="Growth Partner House Logo" />
+        </div>
+        <div class="brand-text">
+          <strong>Growth Partner House</strong>
+          <span>KREATEK HOLDING · NIVEL 02</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#pilares">Estrategia</a>
+        <a href="#simulador">Simulador RevShare</a>
+        <a href="#criterios">Criterios</a>
+        <a href="#postular">Postular</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="/" class="nav-holding">← Kreatek Holding</a>
+        <a href="#postular" class="btn btn-primary" style="padding: 10px 16px; font-size: 0.84rem;">Auditar Empresa</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span>Brazo de Aceleración B2B &amp; Alianzas RevShare</span>
+          </div>
+          <h1>Aceleración estratégica para escalar <em>facturación neta real</em>.</h1>
+          <p class="hero-desc">
+            No vendemos consultoría teórica en diapositivas. Entramos como socios estratégicos de crecimiento: depuramos tu operación, auditamos márgenes financieros, rediseñamos tu oferta irresistible y conectamos infraestructura de adquisición y cierre enfocada en convertir puntos de venta y negocios digitales en activos escalables.
+          </p>
+          <div class="hero-ctas">
+            <a href="#postular" class="btn btn-primary">Solicitar Evaluación de Alianza →</a>
+            <a href="#simulador" class="btn btn-outline">Simular Proyección RevShare</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">100%</div>
+              <div class="metric-lbl">Enfoque en facturación neta</div>
+            </div>
+            <div>
+              <div class="metric-val">RevShare</div>
+              <div class="metric-lbl">Crecimiento compartido</div>
+            </div>
+            <div>
+              <div class="metric-val">P&amp;L + Ops</div>
+              <div class="metric-lbl">Auditoría y depuración</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="crest-card">
+          <div class="crest-head">
+            <div>
+              <small>Identidad Corporativa</small>
+              <strong>Growth Partner House</strong>
+            </div>
+            <span class="status-pill">SOCIOS ACTIVOS</span>
+          </div>
+          <div class="crest-logo-stage">
+            <img src="/GrowthPartnerHouse/assets/logo.png" alt="Logotipo oficial Growth Partner House" />
+          </div>
+          <div class="crest-list">
+            <div class="crest-item">
+              <span class="crest-num">1</span>
+              <span><strong>Depuración Operativa:</strong> Eliminación de fricción administrativa y auditoría financiera real.</span>
+            </div>
+            <div class="crest-item">
+              <span class="crest-num">2</span>
+              <span><strong>Oferta &amp; Cierre:</strong> Diseño de ofertas high-ticket y sistemas comerciales replicables.</span>
+            </div>
+            <div class="crest-item">
+              <span class="crest-num">3</span>
+              <span><strong>Expansión Escalonada:</strong> Infraestructura tecnológica KREATEK conectada a tráfico de precisión.</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="pilares" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// Arquitectura de Intervención (KDS-10)</span>
+          <h2 class="section-title">Cuatro engranajes para transformar empresas estancadas en máquinas comerciales</h2>
+          <p class="section-sub">Integramos estrategia directiva, finanzas limpias y sistemas comerciales de ejecución rápida.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="pillar-card">
+            <span class="pillar-code">01 · AUDITORÍA FINANCIERA</span>
+            <h3>Depuración de Márgenes &amp; P&amp;L</h3>
+            <p>Diagnosticamos dónde se fuga caja entre costos operativos, adquisición ineficiente y precios mal calibrados antes de inyectar volumen.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-code">02 · OFERTA IRRESISTIBLE</span>
+            <h3>Empaquetamiento y Ticket</h3>
+            <p>Reestructuramos tus productos o servicios en paquetes de alta percepción de valor que multiplican el valor por cliente (LTV).</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-code">03 · ADQUISICIÓN &amp; FUNNELS</span>
+            <h3>Infraestructura de Demanda</h3>
+            <p>Desplegamos activos de captación, creativos orientados a respuesta directa y seguimiento CRM automatizado sin fugas.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-code">04 · REVSHARE &amp; ESCALA</span>
+            <h3>Sistemas de Cierre &amp; Expansión</h3>
+            <p>Estructuramos scripts, pipelines de cierre comercial y alianzas de crecimiento compartido alineadas directamente a resultados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="simulador" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// Simulador de Potencial</span>
+          <h2 class="section-title">Proyecta el impacto de una estructura Growth Partner</h2>
+          <p class="section-sub">Ajusta tu nivel de facturación mensual y modelo de negocio para estimar el potencial de expansión.</p>
+        </div>
+
+        <div class="sim-box">
+          <div style="display: grid; gap: 22px;">
+            <div>
+              <div class="field-lbl">
+                <span>Modelo Principal de Negocio</span>
+              </div>
+              <div class="track-pills" id="gph-tracks">
+                <button type="button" class="track-pill active" data-mult="2.05" data-leak="0.22" data-label="Comercio / Puntos de Venta">Puntos de Venta</button>
+                <button type="button" class="track-pill" data-mult="2.35" data-leak="0.26" data-label="Negocio Digital / Info">Negocio Digital</button>
+                <button type="button" class="track-pill" data-mult="1.90" data-leak="0.19" data-label="Servicios High-Ticket B2B">Servicios High-Ticket</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="field-lbl">
+                <span>Facturación Mensual Actual</span>
+                <span class="field-val" id="gph-rev-lbl">$12,000 USD / mes</span>
+              </div>
+              <input type="range" id="gph-rev" min="2000" max="100000" step="1000" value="12000" />
+            </div>
+
+            <div>
+              <div class="field-lbl">
+                <span>Margen Operativo Neto Estimado</span>
+                <span class="field-val" id="gph-margin-lbl">22%</span>
+              </div>
+              <input type="range" id="gph-margin" min="10" max="50" step="2" value="22" />
+            </div>
+          </div>
+
+          <div class="sim-output">
+            <div>
+              <div style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; color: var(--gold); text-transform: uppercase; margin-bottom: 12px;">Proyección a 90–120 Días con Intervención</div>
+              <div class="sim-kpis">
+                <div class="sim-kpi">
+                  <small>Objetivo Mensual Escalado</small>
+                  <strong id="gph-target-out">$24,600</strong>
+                </div>
+                <div class="sim-kpi gold">
+                  <small>Caja Recuperable / Depuración</small>
+                  <strong id="gph-leak-out">+$2,640/mes</strong>
+                </div>
+                <div class="sim-kpi">
+                  <small>Utilidad Neta Proyectada</small>
+                  <strong id="gph-profit-out">$6,888/mes</strong>
+                </div>
+                <div class="sim-kpi gold">
+                  <small>Estructura Sugerida</small>
+                  <strong id="gph-model-out" style="font-size: 0.95rem;">Fee Base + RevShare</strong>
+                </div>
+              </div>
+            </div>
+            <button type="button" id="gph-apply-sim" class="btn btn-gold" style="width: 100%;">
+              Postular con Esta Proyección →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="criterios" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// Criterio de Selección</span>
+          <h2 class="section-title">No tomamos proyectos desde cero; escalamos tracción comprobada</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="fit-card" style="border-color: rgba(6, 95, 70, 0.3);">
+            <h3 style="color: var(--emerald);">✓ Ideal para Growth Partner House</h3>
+            <ul class="fit-list">
+              <li><span>•</span><span>Negocios con producto o servicio validado que ya generan ventas mensuales constantes.</span></li>
+              <li><span>•</span><span>Comercios con puntos de venta físicos buscando duplicar flujo y sistematizar su expansión.</span></li>
+              <li><span>•</span><span>Fundadores dispuestos a abrir sus números para auditoría financiera y depuración de procesos.</span></li>
+              <li><span>•</span><span>Empresas digitales o high-ticket listas para implementar sistemas comerciales de respuesta directa.</span></li>
+            </ul>
+          </div>
+          <div class="fit-card">
+            <h3 style="color: #991B1B;">✕ Cuándo no somos la división correcta</h3>
+            <ul class="fit-list">
+              <li><span>•</span><span>Ideas sin primera venta o sin validación mínima en mercado real.</span></li>
+              <li><span>•</span><span>Empresas que solo buscan "llevar redes sociales por likes" sin foco en retorno y caja.</span></li>
+              <li><span>•</span><span>Equipos cerrados a reestructurar ofertas, precios o métricas operativas.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="postular" class="section" style="padding-top: 20px;">
+      <div class="container">
+        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
+          <span class="section-kicker">// Mesa de Evaluación Corporativa</span>
+          <h2 class="section-title">Postula tu empresa a una alianza Growth Partner</h2>
+          <p class="section-sub">Tu solicitud ingresa directamente al Command Center de Kreatek Holding para revisión ejecutiva.</p>
+        </div>
+
+        <div class="form-wrap">
+          <div id="gph-sim-banner" class="sim-banner"></div>
+          <form id="gph-form">
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="gph-name">Nombre y Cargo *</label>
+                <input id="gph-name" class="input-ctrl" type="text" required placeholder="Ej. Carlos Méndez — CEO" />
+              </div>
+              <div class="input-group">
+                <label for="gph-company">Empresa o Marca *</label>
+                <input id="gph-company" class="input-ctrl" type="text" required placeholder="Nombre comercial" />
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="gph-wa">WhatsApp Directo *</label>
+                <input id="gph-wa" class="input-ctrl" type="tel" required placeholder="+58 412 0000000" />
+              </div>
+              <div class="input-group">
+                <label for="gph-email">Correo Corporativo *</label>
+                <input id="gph-email" class="input-ctrl" type="email" required placeholder="direccion@empresa.com" />
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="gph-stage">Etapa Actual de Tracción *</label>
+                <select id="gph-stage" class="input-ctrl" required>
+                  <option value="Tracción inicial ($2k - $10k/mes)">Tracción inicial ($2k - $10k/mes)</option>
+                  <option value="Escala media ($10k - $35k/mes)">Escala media ($10k - $35k/mes)</option>
+                  <option value="Empresa consolidada (+$35k/mes)">Empresa consolidada (+$35k/mes)</option>
+                  <option value="Cadena / Múltiples puntos de venta">Cadena / Múltiples puntos de venta</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label for="gph-interest">Foco Prioritario *</label>
+                <select id="gph-interest" class="input-ctrl" required>
+                  <option value="Alianza Growth Partner (RevShare)">Alianza Growth Partner (RevShare)</option>
+                  <option value="Auditoría Operativa & Financiera">Auditoría Operativa &amp; Financiera</option>
+                  <option value="Reestructuración Comercial & Oferta">Reestructuración Comercial &amp; Oferta</option>
+                  <option value="Expansión Puntos de Venta">Expansión Puntos de Venta</option>
+                </select>
+              </div>
+            </div>
+            <div class="input-group" style="margin-bottom: 18px;">
+              <label for="gph-notes">Cuello de botella principal o meta de facturación</label>
+              <textarea id="gph-notes" class="input-ctrl" placeholder="Describe brevemente tu modelo actual, márgenes y qué te frena para duplicar ventas..."></textarea>
+            </div>
+            <button id="gph-submit" type="submit" class="btn btn-primary" style="width: 100%; padding: 15px 24px; font-size: 1rem;">
+              Enviar Postulación a Growth Partner House →
+            </button>
+            <p id="gph-status" class="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #FFFFFF; font-size: 1rem;">Growth Partner House</strong>
+        <p style="font-size: 0.82rem; margin-top: 4px;">División Estratégica B2B de <a href="/" style="color: var(--gold);">KREATEK Holding</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Holding</a>
+        <a href="/QuantumBusinessSystems">Quantum Business</a>
+        <a href="/KreatekDevelopingSystems">Developing Systems</a>
+        <a href="/nexgendynamicAI">NextGen AI</a>
+        <a href="/QuickDrop">QuickDrop</a>
+        <a href="mailto:hello@kreatek.lat">hello@kreatek.lat</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let currentMult = 2.05;
+      let currentLeak = 0.22;
+      let currentTrack = 'Comercio / Puntos de Venta';
+      let lastProjectionText = '';
+
+      const revInput = document.getElementById('gph-rev');
+      const marginInput = document.getElementById('gph-margin');
+      const trackBtns = document.querySelectorAll('.track-pill');
+
+      function fmt(n) {
+        return '$' + Math.round(n).toLocaleString('en-US');
+      }
+
+      function updateSim() {
+        const rev = Number(revInput.value);
+        const margin = Number(marginInput.value);
+        const target = rev * currentMult;
+        const recovered = rev * currentLeak;
+        const projMargin = Math.min(margin + 6, 58) / 100;
+        const profit = target * projMargin;
+
+        document.getElementById('gph-rev-lbl').textContent = fmt(rev) + ' USD / mes';
+        document.getElementById('gph-margin-lbl').textContent = margin + '%';
+        document.getElementById('gph-target-out').textContent = fmt(target);
+        document.getElementById('gph-leak-out').textContent = '+' + fmt(recovered) + '/mes';
+        document.getElementById('gph-profit-out').textContent = fmt(profit) + '/mes';
+        document.getElementById('gph-model-out').textContent = rev >= 25000 ? 'Partnership RevShare Directo' : 'Fee Base + RevShare';
+
+        lastProjectionText = `Track: ${currentTrack} | Actual: ${fmt(rev)}/mes (${margin}% margen) | Objetivo proyectado: ${fmt(target)}/mes | Caja recuperable estimada: +${fmt(recovered)}/mes`;
+      }
+
+      trackBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          trackBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentMult = Number(btn.dataset.mult);
+          currentLeak = Number(btn.dataset.leak);
+          currentTrack = btn.dataset.label;
+          updateSim();
+        });
+      });
+
+      revInput.addEventListener('input', updateSim);
+      marginInput.addEventListener('input', updateSim);
+      updateSim();
+
+      document.getElementById('gph-apply-sim').addEventListener('click', () => {
+        const banner = document.getElementById('gph-sim-banner');
+        banner.style.display = 'block';
+        banner.textContent = 'Proyección adjunta: ' + lastProjectionText;
+        document.getElementById('postular').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      const form = document.getElementById('gph-form');
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const statusEl = document.getElementById('gph-status');
+        const btn = document.getElementById('gph-submit');
+        const nombre = document.getElementById('gph-name').value.trim();
+        const empresa = document.getElementById('gph-company').value.trim();
+        const whatsapp = document.getElementById('gph-wa').value.trim();
+        const email = document.getElementById('gph-email').value.trim();
+        const etapa = document.getElementById('gph-stage').value;
+        const interes = document.getElementById('gph-interest').value;
+        const notes = document.getElementById('gph-notes').value.trim();
+
+        btn.disabled = true;
+        statusEl.style.color = '#065F46';
+        statusEl.textContent = 'Registrando evaluación en Kreatek Command Center...';
+
+        try {
+          const res = await fetch('/api/leads', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            keepalive: true,
+            body: JSON.stringify({
+              action: 'submit',
+              subdominio: 'GrowthPartnerHouse',
+              subdominioLabel: 'Growth Partner House',
+              categoria: 'Aceleración B2B & RevShare',
+              nombre: `${nombre} (${empresa})`,
+              whatsapp,
+              email,
+              interes,
+              detalles: {
+                Empresa: empresa,
+                Etapa_Traccion: etapa,
+                Proyeccion_Simulador: lastProjectionText,
+                Notas: notes || 'Sin notas adicionales'
+              },
+              origenUrl: window.location.href
+            })
+          });
+          const data = await res.json().catch(() => ({ ok: false }));
+          if (!res.ok || !data.ok) throw new Error('Error');
+          statusEl.style.color = '#047857';
+          statusEl.textContent = 'Postulación recibida correctamente. Nuestro equipo directivo analizará tu caso.';
+          form.reset();
+        } catch (_) {
+          statusEl.style.color = '#B91C1C';
+          statusEl.textContent = 'No se pudo enviar en este momento. Intenta de nuevo o escribe a hello@kreatek.lat.';
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

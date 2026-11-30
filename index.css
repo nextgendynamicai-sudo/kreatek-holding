@@ -211,6 +211,9 @@ button {
 }
 
 .nav__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 700;
@@ -220,6 +223,18 @@ button {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+.nav__logo-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #ffffff;
+  padding: 3px;
+  border: 1px solid rgba(216, 178, 154, 0.55);
+  box-shadow: 0 0 14px rgba(0, 245, 255, 0.18);
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .nav__logo span {
@@ -679,28 +694,89 @@ button {
   border-color: rgba(0, 245, 255, 0.5);
 }
 
-.holding-card__icon {
-  width: 64px;
-  height: 64px;
+.holding-card__crest {
+  width: 108px;
+  height: 108px;
   margin: 0 auto var(--space-lg);
-  background: var(--gradient-primary);
-  border-radius: var(--radius-lg);
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 7px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
+  border: 1.5px solid rgba(216, 178, 154, 0.55);
+  box-shadow: 0 12px 32px rgba(0, 245, 255, 0.14);
   position: relative;
 }
 
-.holding-card__icon::after {
-  content: '';
-  position: absolute;
-  inset: -4px;
-  border-radius: var(--radius-lg);
-  background: var(--gradient-primary);
-  opacity: 0.3;
-  filter: blur(12px);
-  z-index: -1;
+.holding-card__crest img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+.axis-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 8px 16px 8px 10px;
+  border-radius: 999px;
+  background: rgba(12, 16, 30, 0.78);
+  border: 1px solid rgba(179, 71, 255, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  transition: var(--transition-base);
+}
+
+.axis-hero-badge:hover {
+  border-color: rgba(0, 245, 255, 0.55);
+  box-shadow: 0 0 24px rgba(179, 71, 255, 0.22);
+  transform: translateY(-2px);
+}
+
+.axis-hero-badge__orb {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid rgba(179, 71, 255, 0.45);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.axis-hero-badge__orb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.axis-hero-badge__meta {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.25;
+}
+
+.axis-hero-badge__title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #e9d5ff;
+  text-transform: uppercase;
+}
+
+.axis-hero-badge__sub {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
 }
 
 .holding-card__name {
@@ -790,10 +866,10 @@ button {
 /* --- Company Cards --- */
 .companies-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--space-lg);
   width: 100%;
-  max-width: 1100px;
+  max-width: 1080px;
   padding-top: var(--space-xl);
 }
 
@@ -848,24 +924,37 @@ button {
 .company-card--30k::before { background: radial-gradient(circle at 50% 0%, rgba(255, 71, 87, 0.12), transparent 60%); }
 .company-card--30k:hover { border-color: rgba(255, 71, 87, 0.3); box-shadow: 0 0 30px rgba(255, 71, 87, 0.1); }
 
-.company-card__icon {
-  width: 48px;
-  height: 48px;
+.company-card__logo-frame {
+  width: 66px;
+  height: 66px;
   margin: 0 auto var(--space-md);
-  border-radius: var(--radius-md);
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 6px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.3rem;
-  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  transition: transform var(--transition-base);
 }
 
-.company-card--gph .company-card__icon { background: linear-gradient(135deg, rgba(0, 245, 255, 0.2), rgba(0, 245, 255, 0.05)); color: var(--color-neon-cyan); }
-.company-card--mys .company-card__icon { background: linear-gradient(135deg, rgba(179, 71, 255, 0.2), rgba(179, 71, 255, 0.05)); color: var(--color-neon-purple); }
-.company-card--lk .company-card__icon { background: linear-gradient(135deg, rgba(255, 0, 170, 0.2), rgba(255, 0, 170, 0.05)); color: var(--color-neon-magenta); }
-.company-card--mw .company-card__icon { background: linear-gradient(135deg, rgba(0, 255, 136, 0.2), rgba(0, 255, 136, 0.05)); color: var(--color-neon-green); }
-.company-card--qbs .company-card__icon { background: linear-gradient(135deg, rgba(255, 204, 0, 0.2), rgba(255, 204, 0, 0.05)); color: #ffcc00; }
-.company-card--30k .company-card__icon { background: linear-gradient(135deg, rgba(255, 71, 87, 0.2), rgba(255, 71, 87, 0.05)); color: #ff4757; }
+.company-card__logo-frame--30k {
+  padding: 0;
+  background: #c1b8c9;
+}
+
+.company-card__logo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.company-card:hover .company-card__logo-frame {
+  transform: scale(1.06);
+}
 
 .company-card__name {
   font-family: var(--font-display);
@@ -1364,6 +1453,47 @@ button {
   display: block;
   text-decoration: none;
   color: inherit;
+}
+
+.company-card.card-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.company-card.card-link .company-card__desc {
+  flex-grow: 1;
+}
+
+.company-card--gph:hover .card-cta {
+  background: rgba(0, 245, 255, 0.16);
+  border-color: rgba(0, 245, 255, 0.5);
+  color: #67e8f9;
+}
+.company-card--mys:hover .card-cta {
+  background: rgba(179, 71, 255, 0.18);
+  border-color: rgba(179, 71, 255, 0.52);
+  color: #e9d5ff;
+}
+.company-card--lk:hover .card-cta {
+  background: rgba(255, 0, 170, 0.18);
+  border-color: rgba(255, 0, 170, 0.52);
+  color: #f9a8d4;
+}
+.company-card--mw:hover .card-cta {
+  background: rgba(255, 107, 53, 0.18);
+  border-color: rgba(255, 107, 53, 0.52);
+  color: #fdba74;
+}
+.company-card--qbs:hover .card-cta {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(245, 158, 11, 0.52);
+  color: #fde68a;
+}
+.company-card--30k:hover .card-cta {
+  background: rgba(56, 189, 248, 0.18);
+  border-color: rgba(56, 189, 248, 0.52);
+  color: #bae6fd;
 }
 
 .product-card.card-link {

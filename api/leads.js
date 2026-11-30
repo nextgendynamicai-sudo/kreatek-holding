@@ -299,7 +299,20 @@ const SUBDOMAIN_META = {
   kds: { slug: "KreatekDevelopingSystems", label: "Kreatek Developing Systems", category: "Ingeniería de Software & IA" },
   yc: { slug: "YC", label: "Yuliacreative (/YC)", category: "Agencia Creativa & Marketing" },
   yuliacreative: { slug: "YC", label: "Yuliacreative (/YC)", category: "Agencia Creativa & Marketing" },
-  creativeyulia: { slug: "YC", label: "Yuliacreative (/YC)", category: "Agencia Creativa & Marketing" }
+  creativeyulia: { slug: "YC", label: "Yuliacreative (/YC)", category: "Agencia Creativa & Marketing" },
+  growthpartnerhouse: { slug: "GrowthPartnerHouse", label: "Growth Partner House", category: "Aceleración B2B & RevShare" },
+  growthpartner: { slug: "GrowthPartnerHouse", label: "Growth Partner House", category: "Aceleración B2B & RevShare" },
+  makeyourself: { slug: "MakeYourSelf", label: "Make Your Self", category: "Educación & Transformación" },
+  mys: { slug: "MakeYourSelf", label: "Make Your Self", category: "Educación & Transformación" },
+  latamknow: { slug: "LatamKnow", label: "Latam Know (UGC)", category: "Red de Creadores UGC" },
+  "latam-know": { slug: "LatamKnow", label: "Latam Know (UGC)", category: "Red de Creadores UGC" },
+  movaworks: { slug: "MovaWorks", label: "Mova Works", category: "Talento Comercial & UGC" },
+  mova: { slug: "MovaWorks", label: "Mova Works", category: "Talento Comercial & UGC" },
+  quantumbusinesssystems: { slug: "QuantumBusinessSystems", label: "Quantum Business Systems", category: "Ingeniería de Negocios & BI" },
+  quantum: { slug: "QuantumBusinessSystems", label: "Quantum Business Systems", category: "Ingeniería de Negocios & BI" },
+  "30kenglishplus": { slug: "30kEnglishPlus", label: "30k English Plus", category: "Educación & Idiomas" },
+  "30kenglish": { slug: "30kEnglishPlus", label: "30k English Plus", category: "Educación & Idiomas" },
+  "30k": { slug: "30kEnglishPlus", label: "30k English Plus", category: "Educación & Idiomas" }
 };
 
 function normalizeSubdomain(rawSlug, rawLabel, rawCategory) {

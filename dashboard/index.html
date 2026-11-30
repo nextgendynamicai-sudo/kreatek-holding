@@ -1050,6 +1050,12 @@
             <label for="invite-subdomain" style="display:block;font-size:11px;color:var(--text-soft);margin-bottom:4px;">Subdominio que verá el cliente *</label>
             <select id="invite-subdomain" class="select-ctrl" required>
               <option value="YC">Yuliacreative (/YC)</option>
+              <option value="GrowthPartnerHouse">Growth Partner House (/GrowthPartnerHouse)</option>
+              <option value="MakeYourSelf">Make Your Self (/MakeYourSelf)</option>
+              <option value="LatamKnow">Latam Know (/LatamKnow)</option>
+              <option value="MovaWorks">Mova Works (/MovaWorks)</option>
+              <option value="QuantumBusinessSystems">Quantum Business Systems (/QuantumBusinessSystems)</option>
+              <option value="30kEnglishPlus">30k English Plus (/30kEnglishPlus)</option>
               <option value="KreatekDevelopingSystems">Kreatek Developing Systems (/KreatekDevelopingSystems)</option>
               <option value="nexgendynamicAI">NextGen Dynamics AI (/nexgendynamicAI)</option>
               <option value="doctoramm">Dra. Mariagni Mendoza (/doctoramm)</option>
@@ -1149,6 +1155,12 @@
 
       const SUBDOMAIN_THEMES = {
         "YC": { color: "#E53B79", bg: "rgba(229, 59, 121, 0.16)", border: "rgba(229, 59, 121, 0.42)", label: "Yuliacreative (/YC)" },
+        "GrowthPartnerHouse": { color: "#10b981", bg: "rgba(16, 185, 129, 0.14)", border: "rgba(16, 185, 129, 0.4)", label: "Growth Partner House" },
+        "MakeYourSelf": { color: "#a855f7", bg: "rgba(168, 85, 247, 0.16)", border: "rgba(168, 85, 247, 0.4)", label: "Make Your Self" },
+        "LatamKnow": { color: "#bef264", bg: "rgba(190, 242, 100, 0.14)", border: "rgba(190, 242, 100, 0.38)", label: "Latam Know (UGC)" },
+        "MovaWorks": { color: "#ff5400", bg: "rgba(255, 84, 0, 0.16)", border: "rgba(255, 84, 0, 0.42)", label: "Mova Works" },
+        "QuantumBusinessSystems": { color: "#f59e0b", bg: "rgba(245, 158, 11, 0.15)", border: "rgba(245, 158, 11, 0.42)", label: "Quantum Business" },
+        "30kEnglishPlus": { color: "#009fe3", bg: "rgba(0, 159, 227, 0.15)", border: "rgba(0, 159, 227, 0.42)", label: "30k English Plus" },
         "KreatekDevelopingSystems": { color: "#2563EB", bg: "rgba(37, 99, 235, 0.14)", border: "rgba(37, 99, 235, 0.42)", label: "Kreatek Dev Systems" },
         "nexgendynamicAI": { color: "#00C2FF", bg: "rgba(0, 194, 255, 0.14)", border: "rgba(0, 194, 255, 0.38)", label: "NextGen Dynamics AI" },
         "QuickDrop": { color: "#ef4444", bg: "rgba(239, 68, 68, 0.15)", border: "rgba(239, 68, 68, 0.38)", label: "QuickDrop Agency" },
@@ -1158,7 +1170,7 @@
         "kreatek-holding": { color: "#00e5ff", bg: "rgba(0, 229, 255, 0.13)", border: "rgba(0, 229, 255, 0.38)", label: "Kreatek Holding" }
       };
 
-      const KNOWN_SUBDOMAINS = ["YC", "KreatekDevelopingSystems", "nexgendynamicAI", "QuickDrop", "doctoramm", "pasareladepago", "kreatek-holding", "propuestapizza"];
+      const KNOWN_SUBDOMAINS = ["GrowthPartnerHouse", "MakeYourSelf", "LatamKnow", "MovaWorks", "QuantumBusinessSystems", "30kEnglishPlus", "KreatekDevelopingSystems", "nexgendynamicAI", "QuickDrop", "YC", "doctoramm", "pasareladepago", "kreatek-holding", "propuestapizza"];
 
       let activeKey = sessionStorage.getItem(SESSION_KEY) || "";
       let allLeads = [];
