@@ -1349,6 +1349,94 @@ button {
   color: var(--color-neon-cyan);
 }
 
+/* --- Clickable Division Cards & Ecosystem Links --- */
+.marquee__link {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition-fast);
+}
+
+.marquee__link:hover {
+  color: var(--color-neon-cyan);
+}
+
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-card.card-link {
+  display: flex;
+}
+
+.card-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: var(--space-md);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: var(--transition-fast);
+}
+
+.executor-card--nex:hover .card-cta {
+  background: rgba(77, 124, 255, 0.2);
+  border-color: rgba(77, 124, 255, 0.55);
+  color: #93c5fd;
+}
+
+.executor-card--sp:hover .card-cta {
+  background: rgba(220, 20, 60, 0.2);
+  border-color: rgba(220, 20, 60, 0.55);
+  color: #fda4af;
+}
+
+.executor-card--qd:hover .card-cta {
+  background: rgba(255, 107, 53, 0.2);
+  border-color: rgba(255, 107, 53, 0.55);
+  color: #fdba74;
+}
+
+.dev-card:hover .card-cta--purple {
+  background: rgba(179, 71, 255, 0.2);
+  border-color: rgba(179, 71, 255, 0.55);
+  color: #e9d5ff;
+}
+
+.product-card:hover .card-cta--magenta {
+  background: rgba(255, 0, 170, 0.2);
+  border-color: rgba(255, 0, 170, 0.5);
+  color: #f9a8d4;
+}
+
+.products-cta-wrap {
+  margin-top: var(--space-xl);
+  display: flex;
+  justify-content: center;
+}
+
+.dna-inline-link {
+  color: var(--color-neon-cyan);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 245, 255, 0.35);
+  transition: opacity var(--transition-fast), border-color var(--transition-fast);
+}
+
+.dna-inline-link:hover {
+  border-bottom-color: var(--color-neon-cyan);
+  opacity: 0.88;
+}
+
 .footer__copy {
   font-size: 0.7rem;
   color: var(--color-text-muted);
