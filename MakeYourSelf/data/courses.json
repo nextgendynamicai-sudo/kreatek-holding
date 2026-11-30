@@ -1,0 +1,271 @@
+{
+  "totalLibraryCount": 1040,
+  "liveWeeklyCount": 2,
+  "plans": [
+    {
+      "id": "digital",
+      "name": "Plan Digital",
+      "priceUsd": 3,
+      "badge": "Acceso Total",
+      "highlight": false,
+      "summary": "Todo el catálogo grabado y clases semanales en vivo desde tu teléfono o PC."
+    },
+    {
+      "id": "fisico",
+      "name": "Plan Físico",
+      "priceUsd": 5,
+      "badge": "Recomendado · Kit Físico",
+      "highlight": true,
+      "summary": "Plan Digital completo + cuaderno operativo impreso, kit de seguimiento y credencial física."
+    }
+  ],
+  "categories": [
+    { "id": "Negocios", "label": "Negocios", "count": 240 },
+    { "id": "Tecnología / IA", "label": "Tecnología / IA", "count": 260 },
+    { "id": "Marketing", "label": "Marketing", "count": 210 },
+    { "id": "Habilidades Blandas", "label": "Habilidades Blandas", "count": 180 },
+    { "id": "Finanzas", "label": "Finanzas", "count": 150 }
+  ],
+  "liveClasses": [
+    {
+      "id": "live-tue",
+      "day": "Martes",
+      "time": "19:00 VET / 18:00 EST",
+      "title": "Sistemas de IA Aplicada para Solopreneurs y Ventas Digitales",
+      "mentor": "Dirección de Tecnología Kreatek",
+      "focus": "Automatización, flujos con agentes y captación en tiempo real",
+      "seats": "Sin límite · Replay incluido"
+    },
+    {
+      "id": "live-thu",
+      "day": "Jueves",
+      "time": "19:00 VET / 18:00 EST",
+      "title": "Mentalidad Operativa, Cierre Comercial y Control Financiero",
+      "mentor": "Estrategia Operativa Make Yourself",
+      "focus": "Resolución de casos reales de alumnos, hábitos y caja",
+      "seats": "Q&A en directo + Grabación 4K"
+    }
+  ],
+  "courses": [
+    {
+      "id": "neg-01",
+      "title": "Arquitectura de Negocios Digitales Rentables desde Cero",
+      "subtitle": "Valida tu primera oferta sin quemar capital antes de tener clientes.",
+      "category": "Negocios",
+      "level": "Inicial",
+      "duration": "3h 20m",
+      "lessons": 14,
+      "tag": "TOP RUTA",
+      "modules": ["Identificación de demanda real", "Estructura de oferta irresistible", "Validación rápida en 72 horas"]
+    },
+    {
+      "id": "neg-02",
+      "title": "Operación Solopreneur 100% Automatizada",
+      "subtitle": "Sistemas de cobranza, onboarding y entrega sin equipo pesado.",
+      "category": "Negocios",
+      "level": "Intermedio",
+      "duration": "2h 45m",
+      "lessons": 11,
+      "tag": "SISTEMAS",
+      "modules": ["Mapeo de fricción operativa", "Flujos automáticos de bienvenida", "Tablero diario de métricas clave"]
+    },
+    {
+      "id": "neg-03",
+      "title": "Ventas Consultivas y Cierre por WhatsApp",
+      "subtitle": "Guiones directos para convertir conversaciones frías en órdenes pagadas.",
+      "category": "Negocios",
+      "level": "Práctico",
+      "duration": "2h 10m",
+      "lessons": 9,
+      "tag": "VENTAS",
+      "modules": ["Preguntas de calificación rápida", "Manejo objetivo de objeciones", "Seguimiento sin hostigar"]
+    },
+    {
+      "id": "neg-04",
+      "title": "Estandarización de Servicios para Escalar sin Ti",
+      "subtitle": "Convierte tu conocimiento técnico en entregables repetibles.",
+      "category": "Negocios",
+      "level": "Avanzado",
+      "duration": "3h 05m",
+      "lessons": 12,
+      "tag": "ESCALA",
+      "modules": ["Documentación en SOP accionables", "Control de calidad en entregas", "Métricas de margen por hora"]
+    },
+    {
+      "id": "ia-01",
+      "title": "Prompt Engineering Profesional e IA Generativa Práctica",
+      "subtitle": "Multiplica tu velocidad de trabajo redactando, analizando y produciendo activos.",
+      "category": "Tecnología / IA",
+      "level": "Inicial",
+      "duration": "2h 50m",
+      "lessons": 12,
+      "tag": "MÁS VISTO",
+      "modules": ["Anatomía de instrucciones precisas", "Flujos de investigación y síntesis", "Creación de asistentes operativos"]
+    },
+    {
+      "id": "ia-02",
+      "title": "Automatizaciones No-Code y Webhooks en Acción",
+      "subtitle": "Conecta formularios, pagos, hojas de cálculo y notificaciones al instante.",
+      "category": "Tecnología / IA",
+      "level": "Intermedio",
+      "duration": "3h 40m",
+      "lessons": 15,
+      "tag": "AUTOMATIZACIÓN",
+      "modules": ["Fundamentos de APIs y JSON", "Recepción segura de webhooks", "Activación automática de cuentas"]
+    },
+    {
+      "id": "ia-03",
+      "title": "Creación Rápida de Landing Pages de Alta Conversión",
+      "subtitle": "Estructura bloques hero, prueba social y formularios orientados a móvil 9:16.",
+      "category": "Tecnología / IA",
+      "level": "Práctico",
+      "duration": "2h 30m",
+      "lessons": 10,
+      "tag": "WEB",
+      "modules": ["Jerarquía visual mobile-first", "Copywriting técnico orientado a acción", "Medición de eventos y velocidad"]
+    },
+    {
+      "id": "ia-04",
+      "title": "Productividad Digital para Trabajo Remoto Global",
+      "subtitle": "Herramientas colaborativas, gestión asincrónica y flujo de entregas.",
+      "category": "Tecnología / IA",
+      "level": "Inicial",
+      "duration": "1h 55m",
+      "lessons": 8,
+      "tag": "REMOTO",
+      "modules": ["Stack minimalista de trabajo", "Documentación asíncrona clara", "Higiene digital y seguridad"]
+    },
+    {
+      "id": "mkt-01",
+      "title": "Contenido Corto 9:16 que Retiene y Vende en Reels y TikTok",
+      "subtitle": "Ganchos visuales en los primeros 3 segundos y edición dinámica sin rodeos.",
+      "category": "Marketing",
+      "level": "Práctico",
+      "duration": "2h 25m",
+      "lessons": 11,
+      "tag": "TRÁFICO",
+      "modules": ["Estructuras de gancho visual", "Ritmo de corte y subtítulos claros", "Llamado a la acción hacia registro"]
+    },
+    {
+      "id": "mkt-02",
+      "title": "Pauta Inteligente en Meta Ads con Presupuesto Ajustado",
+      "subtitle": "Estructura de campañas de prueba, lectura de CTR y optimización de CPA.",
+      "category": "Marketing",
+      "level": "Intermedio",
+      "duration": "3h 15m",
+      "lessons": 13,
+      "tag": "ADS",
+      "modules": ["Lectura real de métricas de campaña", "Testeo creativo semanal", "Retargeting limpio de visitantes"]
+    },
+    {
+      "id": "mkt-03",
+      "title": "Embudos por Telegram y Comunidades que Convierten",
+      "subtitle": "Convierte audiencias frías en suscriptores recurrentes de bajo costo.",
+      "category": "Marketing",
+      "level": "Práctico",
+      "duration": "1h 50m",
+      "lessons": 8,
+      "tag": "COMUNIDAD",
+      "modules": ["Arquitectura de canal vs grupo", "Secuencias de bienvenida", "Eventos en vivo de conversión"]
+    },
+    {
+      "id": "mkt-04",
+      "title": "Copywriting Directo para Ofertas de Alto Volumen",
+      "subtitle": "Redacción clara sin clichés para páginas de venta, correos y anuncios.",
+      "category": "Marketing",
+      "level": "Inicial",
+      "duration": "2h 15m",
+      "lessons": 9,
+      "tag": "COPY",
+      "modules": ["Titulares basados en beneficio concreto", "Eliminación de relleno corporativo", "Prueba social creíble"]
+    },
+    {
+      "id": "hab-01",
+      "title": "Disciplina Operativa: Ejecución Diaria Sin Procrastinación",
+      "subtitle": "Sistemas de bloques de foco profundo y control semanal de resultados.",
+      "category": "Habilidades Blandas",
+      "level": "Todos",
+      "duration": "2h 05m",
+      "lessons": 9,
+      "tag": "CORE",
+      "modules": ["Auditoría de fugas de atención", "Bloques de 90 minutos de ejecución", "Revisión objetiva dominical"]
+    },
+    {
+      "id": "hab-02",
+      "title": "Comunicación Asertiva y Liderazgo en Equipos Jóvenes",
+      "subtitle": "Cómo dar instrucciones claras, negociar acuerdos y sostener estándares.",
+      "category": "Habilidades Blandas",
+      "level": "Intermedio",
+      "duration": "2h 30m",
+      "lessons": 10,
+      "tag": "LIDERAZGO",
+      "modules": ["Feedback objetivo basado en hechos", "Negociación de plazos y alcance", "Cultura de responsabilidad"]
+    },
+    {
+      "id": "hab-03",
+      "title": "Oratoria Digital Frente a Cámara y Presentaciones",
+      "subtitle": "Domina tu dicción, postura y ritmo para clases en vivo o ventas B2B.",
+      "category": "Habilidades Blandas",
+      "level": "Práctico",
+      "duration": "1h 45m",
+      "lessons": 7,
+      "tag": "COMUNICACIÓN",
+      "modules": ["Estructura de apertura en 15 segundos", "Control de muletillas y ritmo", "Manejo de preguntas en directo"]
+    },
+    {
+      "id": "hab-04",
+      "title": "Gestión del Estrés y Toma de Decisiones Bajo Presión",
+      "subtitle": "Marcos prácticos para decidir con claridad cuando todo urge.",
+      "category": "Habilidades Blandas",
+      "level": "Todos",
+      "duration": "1h 55m",
+      "lessons": 8,
+      "tag": "MINDSET",
+      "modules": ["Matriz de impacto vs urgencia", "Regulación física rápida", "Planes de contingencia"]
+    },
+    {
+      "id": "fin-01",
+      "title": "Finanzas Personales en Entornos de Alta Volatilidad",
+      "subtitle": "Presupuesto en divisas, fondo de maniobra y control de gastos hormiga.",
+      "category": "Finanzas",
+      "level": "Inicial",
+      "duration": "2h 20m",
+      "lessons": 10,
+      "tag": "ESENCIAL",
+      "modules": ["Mapa real de ingresos y fugas", "Reglas de liquidez y reserva", "Separación de caja personal y negocio"]
+    },
+    {
+      "id": "fin-02",
+      "title": "Economía de Suscripciones y Flujo de Caja Predecible",
+      "subtitle": "Cómo calcular retención, margen neto mensual y punto de equilibrio.",
+      "category": "Finanzas",
+      "level": "Intermedio",
+      "duration": "2h 40m",
+      "lessons": 11,
+      "tag": "MÉTRICAS",
+      "modules": ["MRR, churn y valor de vida", "Control de comisiones de pasarela", "Reinversión disciplinada"]
+    },
+    {
+      "id": "fin-03",
+      "title": "Gestión Práctica de Pagos Digitales: Stripe, PayPal y USDT",
+      "subtitle": "Buenas prácticas operativas para cobrar en múltiples monedas sin bloqueos.",
+      "category": "Finanzas",
+      "level": "Práctico",
+      "duration": "2h 00m",
+      "lessons": 8,
+      "tag": "PAGOS",
+      "modules": ["Conciliación de Binance Pay y banca local", "Prevención de contracargos", "Orden contable básico"]
+    },
+    {
+      "id": "fin-04",
+      "title": "Estrategia de Ahorro e Inversión Progresiva desde Ingresos Bajos",
+      "subtitle": "Construcción gradual de activos productivos con disciplina mensual.",
+      "category": "Finanzas",
+      "level": "Inicial",
+      "duration": "2h 15m",
+      "lessons": 9,
+      "tag": "CAPITAL",
+      "modules": ["Escala de prioridades de capital", "Interés compuesto y riesgo real", "Evaluación de oportunidades"]
+    }
+  ]
+}
