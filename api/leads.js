@@ -291,7 +291,10 @@ const SUBDOMAIN_META = {
   doctoramm: { slug: "doctoramm", label: "Dra. Mariagni Mendoza", category: "Salud & Cirugía Plástica" },
   pasareladepago: { slug: "pasareladepago", label: "Pasarela de Pagos", category: "Pagos & Finanzas" },
   propuestapizza: { slug: "propuestapizza", label: "Propuesta Pizzería", category: "Propuestas & Pedidos" },
-  "kreatek-holding": { slug: "kreatek-holding", label: "Kreatek Holding", category: "Holding & Acciones" }
+  "kreatek-holding": { slug: "kreatek-holding", label: "Kreatek Holding", category: "Holding & Acciones" },
+  nexgendynamicai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" },
+  nextgendynamicai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" },
+  nextgendynamicsai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" }
 };
 
 function normalizeSubdomain(rawSlug, rawLabel, rawCategory) {

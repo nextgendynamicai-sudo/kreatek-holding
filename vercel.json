@@ -40,6 +40,16 @@
     { "source": "/crm", "destination": "/crm" },
     { "source": "/crm/", "destination": "/crm" },
     { "source": "/CRM", "destination": "/crm" },
-    { "source": "/CRM/", "destination": "/crm" }
+    { "source": "/CRM/", "destination": "/crm" },
+    { "source": "/nexgendynamicAI", "destination": "/nexgendynamicAI" },
+    { "source": "/nexgendynamicAI/", "destination": "/nexgendynamicAI" },
+    { "source": "/nexgendynamicai", "destination": "/nexgendynamicAI" },
+    { "source": "/nexgendynamicai/", "destination": "/nexgendynamicAI" },
+    { "source": "/nextgendynamicAI", "destination": "/nexgendynamicAI" },
+    { "source": "/nextgendynamicAI/", "destination": "/nexgendynamicAI" },
+    { "source": "/nextgendynamicai", "destination": "/nexgendynamicAI" },
+    { "source": "/nextgendynamicai/", "destination": "/nexgendynamicAI" },
+    { "source": "/nextgendynamicsai", "destination": "/nexgendynamicAI" },
+    { "source": "/nextgendynamicsai/", "destination": "/nexgendynamicAI" }
   ]
 }

@@ -1049,6 +1049,7 @@
           <div>
             <label for="invite-subdomain" style="display:block;font-size:11px;color:var(--text-soft);margin-bottom:4px;">Subdominio que verá el cliente *</label>
             <select id="invite-subdomain" class="select-ctrl" required>
+              <option value="nexgendynamicAI">NextGen Dynamics AI (/nexgendynamicAI)</option>
               <option value="doctoramm">Dra. Mariagni Mendoza (/doctoramm)</option>
               <option value="QuickDrop">QuickDrop Agency (/QuickDrop)</option>
               <option value="pasareladepago">Pasarela de Pagos (/pasareladepago)</option>
@@ -1145,6 +1146,7 @@
       const INACTIVITY_LIMIT_MS = 30 * 60 * 1000;
 
       const SUBDOMAIN_THEMES = {
+        "nexgendynamicAI": { color: "#00C2FF", bg: "rgba(0, 194, 255, 0.14)", border: "rgba(0, 194, 255, 0.38)", label: "NextGen Dynamics AI" },
         "QuickDrop": { color: "#ef4444", bg: "rgba(239, 68, 68, 0.15)", border: "rgba(239, 68, 68, 0.38)", label: "QuickDrop Agency" },
         "doctoramm": { color: "#c084fc", bg: "rgba(168, 85, 247, 0.16)", border: "rgba(168, 85, 247, 0.4)", label: "Dra. Mariagni (/doctoramm)" },
         "pasareladepago": { color: "#fbbf24", bg: "rgba(245, 158, 11, 0.15)", border: "rgba(245, 158, 11, 0.4)", label: "Pasarela de Pagos" },
@@ -1152,7 +1154,7 @@
         "kreatek-holding": { color: "#00e5ff", bg: "rgba(0, 229, 255, 0.13)", border: "rgba(0, 229, 255, 0.38)", label: "Kreatek Holding" }
       };
 
-      const KNOWN_SUBDOMAINS = ["QuickDrop", "doctoramm", "pasareladepago", "kreatek-holding", "propuestapizza"];
+      const KNOWN_SUBDOMAINS = ["nexgendynamicAI", "QuickDrop", "doctoramm", "pasareladepago", "kreatek-holding", "propuestapizza"];
 
       let activeKey = sessionStorage.getItem(SESSION_KEY) || "";
       let allLeads = [];
