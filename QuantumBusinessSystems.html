@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#060A17" />
-  <title>Quantum Business Systems | Ingeniería Sistémica y Modelos Replicables</title>
-  <meta name="description" content="Quantum Business Systems (KREATEK Holding). Ingeniería estratégica para convertir negocios dependientes del dueño en operaciones replicables, automatizadas y rentables." />
+  <meta name="theme-color" content="#050914" />
+  <title>Quantum Business Systems | Ingeniería Empresarial Llave en Mano (Coalición NextGen AI)</title>
+  <meta name="description" content="Quantum Business Systems (KREATEK Holding). Ingeniería empresarial para diseñar, estructurar y validar modelos rentables en coalición directa con NextGen Dynamics AI." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://kreatek.lat/QuantumBusinessSystems" />
 
@@ -13,13 +13,13 @@
   <meta property="og:site_name" content="Quantum Business Systems — KREATEK Holding" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kreatek.lat/QuantumBusinessSystems" />
-  <meta property="og:title" content="Quantum Business Systems | Arquitectura de Modelos Escalables" />
-  <meta property="og:description" content="Funnels automatizados, tableros BI de rentabilidad por canal y eliminación de cuellos de botella operativos." />
+  <meta property="og:title" content="Quantum Business Systems | Modelos Escalables en Coalición con NextGen Dynamics AI" />
+  <meta property="og:description" content="Arquitectura comercial + infraestructura de IA llave en mano para transformar negocios dependientes del dueño en sistemas replicables." />
   <meta property="og:image" content="https://kreatek.lat/QuantumBusinessSystems/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Quantum Business Systems | KREATEK Holding" />
+  <meta name="twitter:title" content="Quantum Business Systems × NextGen Dynamics AI" />
   <meta name="twitter:image" content="https://kreatek.lat/QuantumBusinessSystems/og-image.png" />
 
   <link rel="icon" type="image/png" href="/QuantumBusinessSystems/assets/logo.png" />
@@ -56,10 +56,10 @@
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
     img { display: block; max-width: 100%; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 18px; }
 
-    /* Grid Pattern */
     .q-grid-bg {
       background-image:
         linear-gradient(to right, rgba(6, 182, 212, 0.05) 1px, transparent 1px),
@@ -67,185 +67,123 @@
       background-size: 44px 44px;
     }
 
-    /* Header */
     .header {
       position: sticky;
       top: 0;
-      z-index: 50;
-      background: rgba(5, 9, 20, 0.9);
+      z-index: 60;
+      background: rgba(5, 9, 20, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line-dark);
     }
-    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 14px; }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand-logo {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: #FFFFFF;
-      padding: 4px;
-      border: 1px solid rgba(245, 158, 11, 0.45);
-      flex-shrink: 0;
-    }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+    .brand-logo { width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; padding: 4px; border: 1px solid rgba(245, 158, 11, 0.45); flex-shrink: 0; }
     .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
-    .brand-txt strong { display: block; font-family: var(--font-display); font-size: 1rem; letter-spacing: -0.02em; }
-    .brand-txt span { display: block; font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
-    .nav-links { display: none; gap: 28px; font-size: 0.88rem; font-weight: 600; color: #94A3B8; }
+    .brand-txt strong { display: block; font-family: var(--font-display); font-size: 0.98rem; letter-spacing: -0.02em; line-height: 1.15; }
+    .brand-txt span { display: block; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+    .nav-links { display: none; gap: 24px; font-size: 0.88rem; font-weight: 600; color: #94A3B8; }
     .nav-links a:hover { color: var(--cyan); }
-    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 22px;
+      padding: 12px 20px;
       border-radius: 12px;
       font-weight: 700;
-      font-size: 0.9rem;
-      border: none;
-      cursor: pointer;
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      transition: transform 0.16s ease;
+      white-space: nowrap;
     }
-    .btn-gold {
-      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
-      color: #050914;
-      box-shadow: 0 12px 28px rgba(245, 158, 11, 0.25);
-    }
+    .btn-gold { background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%); color: #050914; box-shadow: 0 12px 28px rgba(245, 158, 11, 0.25); }
     .btn-gold:hover { transform: translateY(-1px); }
-    .btn-cyan-outline {
-      background: rgba(6, 182, 212, 0.08);
-      border: 1px solid rgba(6, 182, 212, 0.35);
-      color: #67E8F9;
-    }
+    .btn-cyan-outline { background: rgba(6, 182, 212, 0.08); border-color: rgba(6, 182, 212, 0.35); color: #67E8F9; }
     .btn-cyan-outline:hover { border-color: var(--cyan); background: rgba(6, 182, 212, 0.16); }
-    .nav-back {
-      display: none;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 8px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--line-dark);
-      color: #CBD5E1;
-    }
-    .nav-back:hover { border-color: var(--cyan); color: #FFFFFF; }
+    .nav-back { display: none; font-family: var(--font-mono); font-size: 0.72rem; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line-dark); color: #CBD5E1; }
 
     /* Hero */
     .hero {
-      padding: 60px 0 76px;
+      padding: 50px 0 70px;
       background:
-        radial-gradient(circle at 82% 18%, rgba(245, 158, 11, 0.13) 0%, transparent 44%),
-        radial-gradient(circle at 18% 82%, rgba(6, 182, 212, 0.13) 0%, transparent 48%),
+        radial-gradient(circle at 82% 18%, rgba(245, 158, 11, 0.14) 0%, transparent 44%),
+        radial-gradient(circle at 18% 82%, rgba(6, 182, 212, 0.14) 0%, transparent 48%),
         var(--bg-quantum);
       border-bottom: 1px solid var(--line-dark);
     }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 38px; align-items: center; }
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--cyan);
       background: rgba(6, 182, 212, 0.1);
-      border: 1px solid rgba(6, 182, 212, 0.3);
-      padding: 6px 14px;
+      border: 1px solid rgba(6, 182, 212, 0.32);
+      padding: 6px 13px;
       border-radius: 999px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2.15rem, 4.7vw, 3.55rem);
-      font-weight: 700;
-      line-height: 1.07;
-      letter-spacing: -0.025em;
-      margin-bottom: 18px;
-    }
+    .hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 4.7vw, 3.5rem); font-weight: 700; line-height: 1.07; letter-spacing: -0.025em; margin-bottom: 16px; }
     .hero h1 span { color: var(--gold); }
-    .hero p { font-size: 1.06rem; color: #CBD5E1; max-width: 600px; margin-bottom: 26px; }
-    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
-    .hero-kpis {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      border-top: 1px solid var(--line-dark);
-      padding-top: 20px;
-      max-width: 560px;
-    }
-    .k-num { font-family: var(--font-mono); font-size: clamp(1.05rem, 2.2vw, 1.45rem); font-weight: 700; color: #FFFFFF; }
-    .k-lbl { font-size: 0.78rem; color: #94A3B8; }
+    .hero p { font-size: 1.04rem; color: #CBD5E1; max-width: 610px; margin-bottom: 24px; }
+    .hero-ctas { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+    .hero-ctas .btn { width: 100%; padding: 14px 20px; }
+    .hero-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 1px solid var(--line-dark); padding-top: 18px; max-width: 560px; }
+    .k-num { font-family: var(--font-mono); font-size: clamp(1rem, 2.1vw, 1.38rem); font-weight: 700; color: #FFFFFF; }
+    .k-lbl { font-size: 0.75rem; color: #94A3B8; }
 
     .core-card {
       background: var(--bg-panel);
-      border: 1px solid rgba(245, 158, 11, 0.32);
+      border: 1px solid rgba(245, 158, 11, 0.34);
       border-radius: 26px;
-      padding: 28px;
+      padding: 24px;
       box-shadow: 0 28px 65px rgba(0, 0, 0, 0.45);
     }
-    .logo-stage {
-      background: #FFFFFF;
-      border-radius: 18px;
-      padding: 20px;
-      margin: 18px 0 20px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      border: 1px solid rgba(245, 158, 11, 0.4);
-    }
-    .logo-stage img { width: 200px; height: 200px; object-fit: contain; }
-    .spec-list { display: grid; gap: 10px; font-size: 0.88rem; color: #CBD5E1; }
+    .logo-stage { background: #FFFFFF; border-radius: 18px; padding: 18px; margin: 16px 0 20px; display: flex; justify-content: center; align-items: center; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .logo-stage img { width: 195px; height: 195px; object-fit: contain; }
+    .spec-list { display: grid; gap: 10px; font-size: 0.87rem; color: #CBD5E1; }
     .spec-item { display: flex; gap: 10px; align-items: flex-start; }
     .node-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); margin-top: 7px; flex-shrink: 0; }
 
-    /* Sections */
-    .section { padding: 72px 0; }
+    .section { padding: 66px 0; }
     .section-light { background: var(--bg-light); color: var(--navy); }
-    .section-head { max-width: 700px; margin-bottom: 40px; }
-    .kicker {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--cyan);
-      display: block;
-      margin-bottom: 10px;
-    }
+    .section-head { max-width: 720px; margin-bottom: 34px; }
+    .kicker { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); display: block; margin-bottom: 8px; }
     .section-light .kicker { color: var(--gold-deep); }
-    .title {
-      font-family: var(--font-display);
-      font-size: clamp(1.8rem, 3.5vw, 2.55rem);
-      font-weight: 700;
-      line-height: 1.12;
-      margin-bottom: 12px;
-    }
+    .title { font-family: var(--font-display); font-size: clamp(1.7rem, 3.5vw, 2.5rem); font-weight: 700; line-height: 1.12; margin-bottom: 10px; }
 
-    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    .sys-card {
-      background: var(--white);
-      border: 1px solid var(--line-light);
-      border-radius: 20px;
-      padding: 26px;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-    .sys-card:hover { transform: translateY(-4px); border-color: var(--gold-deep); }
-    .sys-card h3 { font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px; }
-    .sys-card p { font-size: 0.92rem; color: var(--slate); }
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .sys-card { background: var(--white); border: 1px solid var(--line-light); border-radius: 20px; padding: 24px; transition: transform 0.18s ease, border-color 0.18s ease; }
+    .sys-card:hover { transform: translateY(-3px); border-color: var(--gold-deep); }
+    .sys-card h3 { font-family: var(--font-display); font-size: 1.12rem; margin-bottom: 8px; }
+    .sys-card p { font-size: 0.9rem; color: var(--slate); }
 
-    /* Replicability Audit */
-    .audit-shell {
-      background: var(--bg-panel);
-      border: 1px solid var(--line-dark);
+    /* Coalition Box */
+    .coalition-box {
+      background: linear-gradient(135deg, #09132E 0%, #0E1C44 100%);
+      border: 1px solid rgba(0, 194, 255, 0.38);
       border-radius: 26px;
       padding: 28px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
+      color: #FFFFFF;
     }
-    .chk-list { display: grid; gap: 12px; }
+    .coalition-col {
+      background: rgba(5, 9, 20, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    /* Audit */
+    .audit-shell { background: var(--bg-panel); border: 1px solid var(--line-dark); border-radius: 24px; padding: 26px; display: grid; grid-template-columns: 1fr; gap: 26px; }
+    .chk-list { display: grid; gap: 10px; }
     .chk-row {
       display: flex;
       align-items: center;
@@ -256,97 +194,43 @@
       padding: 13px 16px;
       border-radius: 14px;
       cursor: pointer;
-      transition: border-color 0.15s ease, background 0.15s ease;
     }
-    .chk-row.checked {
-      border-color: var(--cyan);
-      background: rgba(6, 182, 212, 0.1);
-    }
-    .chk-row span { font-size: 0.9rem; font-weight: 500; }
-    .chk-box {
-      width: 22px;
-      height: 22px;
-      border-radius: 6px;
-      border: 1.5px solid #64748B;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.8rem;
-      flex-shrink: 0;
-    }
-    .chk-row.checked .chk-box {
-      background: var(--cyan);
-      border-color: var(--cyan);
-      color: #050914;
-    }
-    .score-panel {
-      background: rgba(5, 9, 20, 0.85);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      border-radius: 20px;
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-    }
-    .score-num {
-      font-family: var(--font-mono);
-      font-size: 3rem;
-      font-weight: 700;
-      color: var(--gold);
-      line-height: 1;
-    }
+    .chk-row.checked { border-color: var(--cyan); background: rgba(6, 182, 212, 0.1); }
+    .chk-row span { font-size: 0.89rem; font-weight: 500; }
+    .chk-box { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid #64748B; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.8rem; flex-shrink: 0; }
+    .chk-row.checked .chk-box { background: var(--cyan); border-color: var(--cyan); color: #050914; }
+    .score-panel { background: rgba(5, 9, 20, 0.88); border: 1px solid rgba(245, 158, 11, 0.38); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+    .score-num { font-family: var(--font-mono); font-size: 2.9rem; font-weight: 700; color: var(--gold); line-height: 1; }
 
     /* Form */
-    .form-wrap {
-      background: var(--white);
-      color: var(--navy);
-      border: 1px solid var(--line-light);
-      border-radius: 26px;
-      padding: 28px;
-      max-width: 780px;
-      margin: 0 auto;
-    }
-    .form-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 16px; }
-    .fg label {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      margin-bottom: 6px;
-    }
-    .ctrl {
-      width: 100%;
-      height: 46px;
-      border-radius: 12px;
-      border: 1px solid #CBD5E1;
-      background: #F8FAFC;
-      padding: 0 14px;
-      font-family: inherit;
-      font-size: 0.94rem;
-      color: var(--navy);
-    }
+    .form-wrap { background: var(--white); color: var(--navy); border: 1px solid var(--line-light); border-radius: 24px; padding: 26px; max-width: 780px; margin: 0 auto; }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 14px; }
+    .fg label { display: block; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
+    .ctrl { width: 100%; height: 46px; border-radius: 12px; border: 1px solid #CBD5E1; background: #F8FAFC; padding: 0 14px; font-family: inherit; font-size: 0.94rem; color: var(--navy); }
     textarea.ctrl { height: auto; min-height: 92px; padding: 12px 14px; resize: vertical; }
     .ctrl:focus { outline: none; border-color: var(--cyan); background: #FFFFFF; box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.16); }
     .status-msg { margin-top: 12px; text-align: center; font-weight: 700; font-size: 0.9rem; min-height: 22px; }
 
-    .footer { background: #03060E; color: #94A3B8; padding: 44px 0; border-top: 1px solid var(--line-dark); }
+    .footer { background: #03060E; color: #94A3B8; padding: 42px 0; border-top: 1px solid var(--line-dark); }
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.85rem; }
     .footer-links a:hover { color: var(--gold); }
 
+    @media (min-width: 640px) {
+      .hero-ctas { flex-direction: row; }
+      .hero-ctas .btn { width: auto; }
+    }
     @media (min-width: 768px) {
       .nav-links { display: flex; }
       .nav-back { display: inline-flex; }
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
       .grid-3 { grid-template-columns: repeat(3, 1fr); }
       .form-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-inner { flex-direction: row; align-items: center; }
     }
     @media (min-width: 1024px) {
-      .hero-grid { grid-template-columns: 1.25fr 0.9fr; gap: 52px; }
-      .audit-shell { grid-template-columns: 1.2fr 0.85fr; padding: 36px; }
+      .hero-grid { grid-template-columns: 1.25fr 0.9fr; gap: 48px; }
+      .audit-shell { grid-template-columns: 1.2fr 0.85fr; padding: 34px; }
     }
   </style>
 </head>
@@ -359,19 +243,20 @@
         </div>
         <div class="brand-txt">
           <strong>Quantum Business Systems</strong>
-          <span>KDS-05 · ARCHITECTURAL BI</span>
+          <span>INGENIERÍA × NEXTGEN AI</span>
         </div>
       </a>
 
-      <nav class="nav-links">
-        <a href="#arquitectura">Sistemas</a>
-        <a href="#diagnostico">Índice de Escala</a>
-        <a href="#solicitud">Implementar</a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#arquitectura">Diseño &amp; Validación</a>
+        <a href="#coalicion">Coalición NextGen AI</a>
+        <a href="#diagnostico">Índice Escala</a>
+        <a href="#solicitud">Solicitar</a>
       </nav>
 
       <div class="nav-actions">
         <a href="/" class="nav-back">← Holding</a>
-        <a href="#solicitud" class="btn btn-gold" style="padding: 10px 16px; font-size: 0.84rem;">Sistematizar Negocio</a>
+        <a href="#solicitud" class="btn btn-gold" style="padding: 9px 15px; font-size: 0.82rem;">Llave en Mano</a>
       </div>
     </div>
   </header>
@@ -380,46 +265,46 @@
     <section class="hero q-grid-bg">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Ingeniería de Modelos Rentables · KREATEK Nivel 02</div>
-          <h1>Convierte tu negocio dependiente del dueño en una <span>operación replicable</span>.</h1>
+          <div class="eyebrow">Ingeniería Empresarial · En Coalición Directa con NextGen Dynamics AI</div>
+          <h1>Diseñamos y validamos negocios escalables <span>llave en mano</span>.</h1>
           <p>
-            <strong>Quantum Business Systems</strong> aplica ingeniería estratégica para diseñar, validar y escalar modelos de negocio de alta rentabilidad: automatizamos embudos de adquisición, desplegamos tableros ejecutivos BI por canal y eliminamos cuellos de botella administrativos.
+            <strong>Quantum Business Systems</strong> es la unidad de ingeniería empresarial de KREATEK encargada de estructurar y validar modelos de negocio de alta rentabilidad, trabajando en <strong>coalición directa con NextGen Dynamics AI</strong> para integrar arquitectura comercial con infraestructura de inteligencia artificial.
           </p>
           <div class="hero-ctas">
-            <a href="#diagnostico" class="btn btn-gold">Medir Índice de Replicabilidad →</a>
-            <a href="#arquitectura" class="btn btn-cyan-outline">Ver Arquitectura Sistémica</a>
+            <a href="#coalicion" class="btn btn-gold">Ver Coalición Quantum × NextGen AI →</a>
+            <a href="#diagnostico" class="btn btn-cyan-outline">Medir Replicabilidad (0–100%)</a>
           </div>
           <div class="hero-kpis">
             <div>
-              <div class="k-num">Funnels + CRM</div>
-              <div class="k-lbl">Seguimiento autónomo</div>
+              <div class="k-num">Llave en Mano</div>
+              <div class="k-lbl">Negocio + IA listos</div>
             </div>
             <div>
-              <div class="k-num">BI en Vivo</div>
-              <div class="k-lbl">Rentabilidad por canal</div>
+              <div class="k-num">BI + Funnels</div>
+              <div class="k-lbl">Márgenes auditables</div>
             </div>
             <div>
-              <div class="k-num">SOP 100%</div>
-              <div class="k-lbl">Cero dependencia única</div>
+              <div class="k-num">KDS-05</div>
+              <div class="k-lbl">Operación replicable</div>
             </div>
           </div>
         </div>
 
         <aside class="core-card">
-          <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--line-dark);">
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--line-dark);">
             <div>
-              <span style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; display: block;">Sello Propietario</span>
+              <span style="font-family: var(--font-mono); font-size: 0.66rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; display: block;">Ingeniería de Negocios</span>
               <strong>Quantum Business Systems</strong>
             </div>
-            <span style="font-family: var(--font-mono); font-size: 0.68rem; padding: 4px 10px; border-radius: 999px; background: rgba(6, 182, 212, 0.16); color: #67E8F9; border: 1px solid rgba(6, 182, 212, 0.4);">EN PRODUCCIÓN</span>
+            <span style="font-family: var(--font-mono); font-size: 0.66rem; padding: 4px 10px; border-radius: 999px; background: rgba(6, 182, 212, 0.16); color: #67E8F9; border: 1px solid rgba(6, 182, 212, 0.4);">NEXTGEN ALLY</span>
           </div>
           <div class="logo-stage">
             <img src="/QuantumBusinessSystems/assets/logo.png" alt="Logo oficial Quantum Business Systems" />
           </div>
           <div class="spec-list">
-            <div class="spec-item"><span class="node-dot"></span><span><strong>Validación Económica:</strong> Unit economics claros antes de escalar pauta o equipos.</span></div>
-            <div class="spec-item"><span class="node-dot"></span><span><strong>Funnels &amp; Automatización:</strong> Captación y seguimiento continuo sin intervención manual constante.</span></div>
-            <div class="spec-item"><span class="node-dot"></span><span><strong>Desacoplamiento del Fundador:</strong> Procesos documentados replicables en nuevas sucursales o mercados.</span></div>
+            <div class="spec-item"><span class="node-dot"></span><span><strong>Estructura y Validación:</strong> Diseño financiero y unit economics antes de escalar pauta o capital.</span></div>
+            <div class="spec-item"><span class="node-dot"></span><span><strong>Coalición NextGen Dynamics AI:</strong> Entrega unificada de arquitectura comercial + automatización e IA aplicada.</span></div>
+            <div class="spec-item"><span class="node-dot"></span><span><strong>Cero Dependencia Única:</strong> Convertimos operaciones artesanales en sistemas replicables.</span></div>
           </div>
         </aside>
       </div>
@@ -428,43 +313,71 @@
     <section id="arquitectura" class="section section-light">
       <div class="container">
         <div class="section-head">
-          <span class="kicker">// Tres Capas de Ingeniería Sistémica (KDS-05)</span>
-          <h2 class="title">De autoempleo saturado a activo empresarial medible</h2>
-          <p style="color: var(--slate);">Cuando el dueño debe aprobar cada venta y resolver cada tarea, la empresa no puede crecer. Reemplazamos improvisación por sistema.</p>
+          <span class="kicker">// Ingeniería Empresarial KDS-05</span>
+          <h2 class="title">De idea o comercio dependiente del dueño a modelo validado y escalable</h2>
+          <p style="color: var(--slate);">Diseñamos la estructura económica, operativa y de adquisición para que el negocio sostenga volumen sin romperse administrativamente.</p>
         </div>
 
         <div class="grid-3">
           <article class="sys-card">
-            <span class="kicker" style="margin-bottom: 8px;">CAPA 01 · ADQUISICIÓN</span>
-            <h3>Embudos Automatizados</h3>
-            <p>Flujos determinísticos de entrada, calificación automática de prospectos, recordatorios y pipeline CRM conectado a WhatsApp y correo.</p>
+            <span class="kicker" style="margin-bottom: 8px;">FASE 01 · DISEÑO &amp; VALIDACIÓN</span>
+            <h3>Arquitectura Económica Real</h3>
+            <p>Modelamos ticket, margen neto, costos de adquisición y oferta central para validar viabilidad financiera antes de acelerar gasto.</p>
           </article>
           <article class="sys-card">
-            <span class="kicker" style="margin-bottom: 8px;">CAPA 02 · TELEMETRÍA</span>
-            <h3>Tableros BI por Canal</h3>
-            <p>Visibilidad ejecutiva de margen neto, CAC, retorno y tasa de cierre por cada fuente de tráfico y vendedor en tiempo real.</p>
+            <span class="kicker" style="margin-bottom: 8px;">FASE 02 · SISTEMATIZACIÓN BI</span>
+            <h3>Embudos y Tableros por Canal</h3>
+            <p>Integramos flujos automáticos de captación y seguimiento junto a métricas ejecutivas de rentabilidad en tiempo real.</p>
           </article>
           <article class="sys-card">
-            <span class="kicker" style="margin-bottom: 8px;">CAPA 03 · ESCALABILIDAD</span>
-            <h3>Cero Cuellos de Botella</h3>
-            <p>Depuración de tareas administrativas repetitivas y estandarización de entregas para operar con alta rentabilidad y bajo desgaste.</p>
+            <span class="kicker" style="margin-bottom: 8px;">FASE 03 · ESCALABILIDAD</span>
+            <h3>Operación Replicable</h3>
+            <p>Eliminamos cuellos de botella administrativos para multiplicar puntos de atención, sucursales o líneas digitales sin colapsar.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="diagnostico" class="section q-grid-bg">
+    <section id="coalicion" class="section q-grid-bg" style="padding-top: 24px;">
+      <div class="container">
+        <div class="coalition-box">
+          <div style="margin-bottom: 24px;">
+            <span class="kicker">// Solución Empresarial Llave en Mano</span>
+            <h2 class="title" style="color: #FFFFFF;">Coalición Quantum Business Systems × NextGen Dynamics AI</h2>
+            <p style="color: #CBD5E1; font-size: 0.96rem; max-width: 780px;">
+              Unimos las dos mitades que normalmente las empresas contratan por separado y desconectadas: <strong>ingeniería comercial y validación de modelo</strong> junto con <strong>infraestructura de inteligencia artificial y activos visuales 8K</strong>.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <div class="coalition-col">
+              <span class="kicker" style="color: var(--gold);">QUANTUM · ARQUITECTURA COMERCIAL</span>
+              <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">Modelo de Negocio, BI y Embudos</h3>
+              <p style="font-size: 0.88rem; color: #CBD5E1;">Validación del modelo de ingresos, ingeniería de precios, embudos de adquisición/cierre y tableros ejecutivos por canal.</p>
+            </div>
+            <div class="coalition-col">
+              <span class="kicker">NEXTGEN DYNAMICS AI · MOTOR IA &amp; 8K</span>
+              <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">Infraestructura IA y Activos Visuales 8K</h3>
+              <p style="font-size: 0.88rem; color: #CBD5E1; margin-bottom: 12px;">Automatización comercial inteligente, agentes conversacionales y producción visual en estándar 8K RAW para elevar percepción desde el día uno.</p>
+              <a href="/nexgendynamicAI" style="color: var(--cyan); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Ver NextGen Dynamics AI ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagnostico" class="section q-grid-bg" style="padding-top: 10px;">
       <div class="container">
         <div class="section-head">
           <span class="kicker">// Autodiagnóstico Interactivo</span>
-          <h2 class="title">¿Qué tan replicable es tu negocio hoy?</h2>
-          <p style="color: #94A3B8;">Marca las capacidades que ya funcionan hoy de forma automática en tu empresa sin intervención diaria tuya:</p>
+          <h2 class="title">Mide la replicabilidad actual de tu negocio</h2>
+          <p style="color: #94A3B8;">Marca los elementos que ya funcionan hoy de manera estructurada sin depender de ti hora por hora:</p>
         </div>
 
         <div class="audit-shell">
           <div class="chk-list" id="qbs-checks">
             <div class="chk-row" data-weight="20">
-              <span>1. Los leads entran a un CRM con seguimiento automático 24/7</span>
+              <span>1. Los leads entran a un embudo/CRM con seguimiento automático</span>
               <div class="chk-box"></div>
             </div>
             <div class="chk-row" data-weight="20">
@@ -472,28 +385,28 @@
               <div class="chk-box"></div>
             </div>
             <div class="chk-row" data-weight="20">
-              <span>3. Tu proceso de venta cierra clientes sin depender 100% del dueño</span>
+              <span>3. Tu proceso comercial cierra ventas sin depender 100% del dueño</span>
               <div class="chk-box"></div>
             </div>
             <div class="chk-row" data-weight="20">
-              <span>4. La entrega del servicio / producto sigue manuales replicables</span>
+              <span>4. La operación sigue manuales claros y métricas replicables</span>
               <div class="chk-box"></div>
             </div>
             <div class="chk-row" data-weight="20">
-              <span>5. Tu administración y cobranza operan sin cuellos de botella</span>
+              <span>5. Tu cobranza y administración operan sin cuellos de botella</span>
               <div class="chk-box"></div>
             </div>
           </div>
 
           <div class="score-panel">
             <div>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--cyan); text-transform: uppercase; letter-spacing: 0.1em;">Índice de Replicabilidad</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--cyan); text-transform: uppercase;">Índice de Replicabilidad</span>
               <div class="score-num" id="qbs-score">0%</div>
               <p id="qbs-verdict" style="margin-top: 10px; font-weight: 700; color: #FDE68A;">Dependencia Crítica del Fundador</p>
-              <p id="qbs-advice" style="margin-top: 6px; font-size: 0.88rem; color: #CBD5E1;">Tu empresa depende directamente de tu tiempo para operar y vender. Requiere arquitectura KDS-05 de embudos y control BI prioritario.</p>
+              <p id="qbs-advice" style="margin-top: 6px; font-size: 0.87rem; color: #CBD5E1;">Tu operación requiere arquitectura empresarial KDS-05 e infraestructura automatizada junto a NextGen Dynamics AI.</p>
             </div>
             <button type="button" id="qbs-apply-score" class="btn btn-gold" style="width: 100%;">
-              Solicitar Arquitectura con Este Diagnóstico →
+              Solicitar Solución con Este Diagnóstico →
             </button>
           </div>
         </div>
@@ -503,8 +416,8 @@
     <section id="solicitud" class="section section-light">
       <div class="container">
         <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
-          <span class="kicker">// Solicitar Diseño de Arquitectura</span>
-          <h2 class="title">Construye un modelo escalable con Quantum Business Systems</h2>
+          <span class="kicker">// Solicitud Empresarial</span>
+          <h2 class="title">Estructura tu solución llave en mano con Quantum</h2>
         </div>
 
         <div class="form-wrap">
@@ -515,8 +428,8 @@
                 <input id="qbs-name" class="ctrl" type="text" required placeholder="Tu nombre" />
               </div>
               <div class="fg">
-                <label for="qbs-company">Empresa *</label>
-                <input id="qbs-company" class="ctrl" type="text" required placeholder="Nombre de tu compañía" />
+                <label for="qbs-company">Empresa o Proyecto *</label>
+                <input id="qbs-company" class="ctrl" type="text" required placeholder="Nombre comercial" />
               </div>
             </div>
             <div class="form-grid">
@@ -531,12 +444,11 @@
             </div>
             <div class="form-grid">
               <div class="fg">
-                <label for="qbs-focus">Sistema Requerido *</label>
+                <label for="qbs-focus">Solución Solicitada *</label>
                 <select id="qbs-focus" class="ctrl" required>
-                  <option value="Sistematización Integral (Funnels + BI + Ops)">Sistematización Integral (Funnels + BI + Ops)</option>
-                  <option value="Tablero BI & Unit Economics">Tablero BI &amp; Rentabilidad por Canal</option>
-                  <option value="Automatización de Embudos y Cierre">Automatización de Embudos y CRM</option>
-                  <option value="Diseño & Validación de Nuevo Modelo">Diseño &amp; Validación de Nuevo Modelo</option>
+                  <option value="Solución Llave en Mano (Quantum × NextGen AI)">Solución Llave en Mano (Quantum × NextGen AI)</option>
+                  <option value="Diseño y Validación de Modelo de Negocio">Diseño y Validación de Modelo Rentable</option>
+                  <option value="Tablero BI y Sistematización de Embudos">Tablero BI y Embudos Replicables</option>
                 </select>
               </div>
               <div class="fg">
@@ -544,11 +456,11 @@
                 <input id="qbs-diag" class="ctrl" type="text" readonly value="0% — Dependencia Crítica del Fundador" />
               </div>
             </div>
-            <div class="fg" style="margin-bottom: 18px;">
-              <label for="qbs-notes">Describe el cuello de botella actual de tu operación</label>
-              <textarea id="qbs-notes" class="ctrl" placeholder="¿Qué proceso hoy frena tu capacidad de atender más clientes o abrir nuevos canales?"></textarea>
+            <div class="fg" style="margin-bottom: 16px;">
+              <label for="qbs-notes">Describe el modelo o cuello de botella a resolver</label>
+              <textarea id="qbs-notes" class="ctrl" placeholder="¿Quieres estructurar un negocio nuevo desde cero o sistematizar una empresa existente junto a NextGen AI?"></textarea>
             </div>
-            <button id="qbs-submit" type="submit" class="btn btn-gold" style="width: 100%; padding: 15px 24px; font-size: 1rem;">
+            <button id="qbs-submit" type="submit" class="btn btn-gold" style="width: 100%; padding: 15px 24px; font-size: 0.98rem;">
               Enviar Solicitud a Quantum Business Systems →
             </button>
             <p id="qbs-status" class="status-msg"></p>
@@ -562,14 +474,13 @@
     <div class="container footer-inner">
       <div>
         <strong style="color: #FFFFFF; font-family: var(--font-display);">Quantum Business Systems</strong>
-        <p style="font-size: 0.82rem; margin-top: 4px;">División de Ingeniería de Negocios de <a href="/" style="color: var(--gold);">KREATEK Holding</a></p>
+        <p style="font-size: 0.82rem; margin-top: 4px;">Coalición con NextGen AI · <a href="/" style="color: var(--gold);">KREATEK Holding (kreatek.lat)</a></p>
       </div>
       <div class="footer-links">
         <a href="/">Holding</a>
+        <a href="/nexgendynamicAI">NextGen Dynamics AI</a>
         <a href="/GrowthPartnerHouse">Growth Partner House</a>
         <a href="/KreatekDevelopingSystems">Developing Systems</a>
-        <a href="/nexgendynamicAI">NextGen AI</a>
-        <a href="/QuickDrop">QuickDrop</a>
       </div>
     </div>
   </footer>
@@ -581,19 +492,17 @@
 
       function recalc() {
         let score = 0;
-        rows.forEach(r => {
-          if (r.classList.contains('checked')) score += Number(r.dataset.weight || 20);
-        });
+        rows.forEach(r => { if (r.classList.contains('checked')) score += Number(r.dataset.weight || 20); });
         document.getElementById('qbs-score').textContent = score + '%';
 
         let verdict = 'Dependencia Crítica del Fundador';
-        let advice = 'Tu empresa depende directamente de tu tiempo para operar y vender. Requiere arquitectura de embudos, procesos y tablero BI prioritario.';
+        let advice = 'Tu operación requiere arquitectura empresarial KDS-05 e infraestructura automatizada junto a NextGen Dynamics AI.';
         if (score >= 80) {
           verdict = 'Base Lista para Escala Exponencial';
-          advice = 'Ya cuentas con cimientos sólidos. Quantum optimiza márgenes, BI multi-canal y despliegue replicable para multiplicar volumen.';
+          advice = 'Tienes cimientos sólidos. Quantum × NextGen AI optimizan BI multi-canal y expansión llave en mano.';
         } else if (score >= 40) {
-          verdict = 'Sistematización Parcial con Fugas Operativas';
-          advice = 'Tienes piezas funcionales aisladas, pero persisten cuellos de botella entre captación, cierre y control financiero.';
+          verdict = 'Sistematización Parcial con Fugas';
+          advice = 'Existen piezas aisladas pero persisten cuellos de botella entre adquisición, cierre y control financiero.';
         }
 
         currentSummary = `${score}% — ${verdict}`;
@@ -621,7 +530,7 @@
         const btn = document.getElementById('qbs-submit');
         btn.disabled = true;
         statusEl.style.color = '#0A1024';
-        statusEl.textContent = 'Transmitiendo diagnóstico a Quantum Business Systems...';
+        statusEl.textContent = 'Transmitiendo solicitud a Quantum Business Systems...';
 
         try {
           const res = await fetch('/api/leads', {
@@ -632,7 +541,7 @@
               action: 'submit',
               subdominio: 'QuantumBusinessSystems',
               subdominioLabel: 'Quantum Business Systems',
-              categoria: 'Ingeniería de Negocios & BI',
+              categoria: 'Ingeniería Empresarial × NextGen AI',
               nombre: `${document.getElementById('qbs-name').value.trim()} (${document.getElementById('qbs-company').value.trim()})`,
               whatsapp: document.getElementById('qbs-wa').value.trim(),
               email: document.getElementById('qbs-email').value.trim(),
@@ -640,7 +549,7 @@
               detalles: {
                 Empresa: document.getElementById('qbs-company').value.trim(),
                 Indice_Replicabilidad: currentSummary,
-                Cuello_Botella: document.getElementById('qbs-notes').value.trim() || 'Sin detalle escrito'
+                Notas: document.getElementById('qbs-notes').value.trim() || 'Sin detalles'
               },
               origenUrl: window.location.href
             })
@@ -648,12 +557,12 @@
           const data = await res.json().catch(() => ({ ok: false }));
           if (!res.ok || !data.ok) throw new Error('Error');
           statusEl.style.color = '#047857';
-          statusEl.textContent = 'Diagnóstico recibido correctamente. Te contactaremos para revisar tu arquitectura.';
+          statusEl.textContent = 'Diagnóstico recibido. Quantum × NextGen Dynamics AI te contactarán pronto.';
           form.reset();
           recalc();
         } catch (_) {
           statusEl.style.color = '#DC2626';
-          statusEl.textContent = 'No se pudo enviar en este momento. Intenta de nuevo.';
+          statusEl.textContent = 'No se pudo enviar en este momento. Intenta nuevamente.';
         } finally {
           btn.disabled = false;
         }
