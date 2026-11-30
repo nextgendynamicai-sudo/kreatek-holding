@@ -294,7 +294,9 @@ const SUBDOMAIN_META = {
   "kreatek-holding": { slug: "kreatek-holding", label: "Kreatek Holding", category: "Holding & Acciones" },
   nexgendynamicai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" },
   nextgendynamicai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" },
-  nextgendynamicsai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" }
+  nextgendynamicsai: { slug: "nexgendynamicAI", label: "NextGen Dynamics AI", category: "Ingeniería Visual 8K & IA" },
+  kreatekdevelopingsystems: { slug: "KreatekDevelopingSystems", label: "Kreatek Developing Systems", category: "Ingeniería de Software & IA" },
+  kds: { slug: "KreatekDevelopingSystems", label: "Kreatek Developing Systems", category: "Ingeniería de Software & IA" }
 };
 
 function normalizeSubdomain(rawSlug, rawLabel, rawCategory) {

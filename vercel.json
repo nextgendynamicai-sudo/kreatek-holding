@@ -50,6 +50,12 @@
     { "source": "/nextgendynamicai", "destination": "/nexgendynamicAI" },
     { "source": "/nextgendynamicai/", "destination": "/nexgendynamicAI" },
     { "source": "/nextgendynamicsai", "destination": "/nexgendynamicAI" },
-    { "source": "/nextgendynamicsai/", "destination": "/nexgendynamicAI" }
+    { "source": "/nextgendynamicsai/", "destination": "/nexgendynamicAI" },
+    { "source": "/KreatekDevelopingSystems", "destination": "/KreatekDevelopingSystems" },
+    { "source": "/KreatekDevelopingSystems/", "destination": "/KreatekDevelopingSystems" },
+    { "source": "/kreatekdevelopingsystems", "destination": "/KreatekDevelopingSystems" },
+    { "source": "/kreatekdevelopingsystems/", "destination": "/KreatekDevelopingSystems" },
+    { "source": "/kds", "destination": "/KreatekDevelopingSystems" },
+    { "source": "/kds/", "destination": "/KreatekDevelopingSystems" }
   ]
 }
