@@ -206,7 +206,7 @@
     }
     .search-input:focus { outline: none; border-color: var(--cyan); }
 
-    .courses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 18px; }
     .course-card {
       background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
       display: flex; flex-direction: column; justify-content: space-between; transition: border-color 0.2s, transform 0.2s;
