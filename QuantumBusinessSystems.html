@@ -5,26 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Quantum Business Systems | Ingeniería de Modelos de Negocio — Kreatek Holding</title>
   <meta name="description" content="Quantum Business Systems: ingeniería empresarial para diseñar, estructurar y validar modelos de negocio escalables en coalición llave en mano con NextGen Dynamics AI." />
-  <meta name="theme-color" content="#060A13" />
+  <meta name="theme-color" content="#080A0F" />
   <link rel="icon" type="image/png" href="/QuantumBusinessSystems/assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --void: #060A13;
-      --panel: #0D1424;
-      --panel-2: #121C31;
-      --paper: #F7F9FC;
-      --ink: #FFFFFF;
-      --muted: #94A3B8;
-      --cyan: #0EA5E9;
-      --cyan-glow: rgba(14, 165, 233, 0.16);
-      --amber: #D9A441;
-      --border: rgba(148, 163, 184, 0.18);
-      --border-strong: rgba(14, 165, 233, 0.42);
-      --radius-lg: 20px;
+      --void: #080A0F;
+      --panel: #10131C;
+      --panel-2: #151A27;
+      --paper: #F7F8FA;
+      --ink: #F8FAFC;
+      --muted: #9BA3B4;
+      --gold: #E2B45A;
+      --gold-bright: #F3D184;
+      --gold-glow: rgba(226, 180, 90, 0.14);
+      --cobalt: #38BDF8;
+      --border: rgba(226, 180, 90, 0.18);
+      --border-soft: rgba(255, 255, 255, 0.09);
+      --radius-lg: 22px;
       --radius-md: 14px;
+      --shadow-dark: 0 32px 72px -24px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.07);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -37,6 +39,7 @@
       line-height: 1.58;
       overflow-x: hidden;
       padding-bottom: 72px;
+      -webkit-font-smoothing: antialiased;
     }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
 
@@ -44,39 +47,54 @@
     .font-mono { font-family: 'JetBrains Mono', monospace; }
     .tabular { font-variant-numeric: tabular-nums; }
 
-    .bg-blueprint {
-      background-image:
-        linear-gradient(to right, rgba(14, 165, 233, 0.06) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(14, 165, 233, 0.06) 1px, transparent 1px);
-      background-size: 40px 40px;
+    /* Custom Precision Sovereign Gold Sliders */
+    input[type="range"] {
+      -webkit-appearance: none; appearance: none;
+      width: 100%; height: 6px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1); outline: none; cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none;
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--gold); border: 3px solid #080A0F;
+      box-shadow: 0 2px 10px rgba(226, 180, 90, 0.5);
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--gold); border: 3px solid #080A0F; cursor: pointer;
     }
 
-    .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+    .bg-blueprint {
+      background-image:
+        linear-gradient(to right, rgba(226, 180, 90, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 180, 90, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
     @media (min-width: 768px) { .container { padding: 0 32px; } }
 
     /* Header */
     .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 60;
-      background: rgba(6, 10, 19, 0.9);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(8, 10, 15, 0.9); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-soft);
     }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 16px; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 14px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF; }
     .brand-mark {
-      width: 46px; height: 46px; border-radius: 11px; background: #FFFFFF;
-      padding: 4px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      width: 44px; height: 44px; border-radius: 11px; background: #FFFFFF; padding: 4px;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      box-shadow: 0 0 20px rgba(226, 180, 90, 0.22);
     }
     .brand-mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .brand-copy strong { display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.96rem; line-height: 1.1; }
-    .brand-copy span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--amber); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 3px; }
+    .brand-copy span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--gold); font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; margin-top: 2px; }
 
     .nav-links { display: none; gap: 26px; align-items: center; }
     @media (min-width: 960px) { .nav-links { display: flex; } }
-    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.875rem; font-weight: 600; transition: color 0.18s; }
-    .nav-links a:hover { color: var(--cyan); }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.86rem; font-weight: 600; transition: color 0.18s; }
+    .nav-links a:hover { color: var(--gold-bright); }
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -85,147 +103,127 @@
       transition: transform 0.16s, background 0.18s, box-shadow 0.18s, border-color 0.18s;
     }
     .btn:active { transform: scale(0.98); }
-    .btn-cyan { background: var(--cyan); color: #04101D; box-shadow: 0 12px 28px -10px rgba(14, 165, 233, 0.55); }
-    .btn-cyan:hover { background: #38BDF8; }
-    .btn-amber { background: var(--amber); color: #0B0F1A; }
-    .btn-amber:hover { background: #E5B455; }
-    .btn-ghost { background: rgba(255,255,255,0.04); color: #FFFFFF; border-color: var(--border); }
-    .btn-ghost:hover { border-color: var(--cyan); }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 100%);
+      color: #090B10; font-weight: 700;
+      box-shadow: 0 12px 28px -10px rgba(226, 180, 90, 0.45);
+    }
+    .btn-gold:hover { filter: brightness(1.07); transform: translateY(-1px); }
+    .btn-ghost { background: rgba(255,255,255,0.04); color: #FFFFFF; border-color: rgba(255,255,255,0.14); }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold-bright); }
 
     .nav-desktop-cta { display: none; }
     @media (min-width: 640px) { .nav-desktop-cta { display: inline-flex; } }
     .mobile-menu-btn {
       display: inline-flex; align-items: center; justify-content: center;
-      width: 44px; height: 44px; border-radius: 11px; border: 1px solid var(--border);
+      width: 44px; height: 44px; border-radius: 11px; border: 1px solid var(--border-soft);
       background: var(--panel); color: #FFFFFF; cursor: pointer;
     }
     @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
-    .mobile-drawer { display: none; background: var(--panel); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
+    .mobile-drawer { display: none; background: var(--panel); border-bottom: 1px solid var(--border-soft); padding: 12px 20px 20px; }
     .mobile-drawer.is-open { display: block; }
-    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: #FFFFFF; font-weight: 600; }
+    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid var(--border-soft); text-decoration: none; color: #FFFFFF; font-weight: 600; }
 
     /* Hero */
     .hero {
-      padding: 46px 0 68px;
-      border-bottom: 1px solid var(--border);
+      padding: 40px 0 60px;
+      border-bottom: 1px solid var(--border-soft);
       background:
-        radial-gradient(circle at 82% 20%, rgba(14, 165, 233, 0.16), transparent 40%),
-        radial-gradient(circle at 12% 80%, rgba(217, 164, 65, 0.08), transparent 36%),
+        radial-gradient(circle at 82% 20%, rgba(226, 180, 90, 0.13), transparent 40%),
+        radial-gradient(circle at 12% 80%, rgba(56, 189, 248, 0.08), transparent 36%),
         var(--void);
     }
-    @media (min-width: 960px) { .hero { padding: 68px 0 88px; } }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; }
-    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.08fr 0.92fr; gap: 50px; } }
+    @media (min-width: 960px) { .hero { padding: 58px 0 78px; } }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 38px; align-items: center; }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.06fr 0.94fr; gap: 48px; } }
 
     .sys-pill {
-      display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px; border-radius: 999px;
-      background: rgba(14, 165, 233, 0.1); border: 1px solid rgba(14, 165, 233, 0.3);
-      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 600; color: #7DD3FC;
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: var(--gold-glow); border: 1px solid var(--border);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; font-weight: 700; color: var(--gold-bright);
     }
     h1.hero-title {
       font-family: 'Space Grotesk', sans-serif; font-weight: 700;
-      font-size: clamp(2.2rem, 4.7vw, 3.7rem); line-height: 1.05; letter-spacing: -0.03em; margin: 18px 0 20px;
+      font-size: clamp(2rem, 3.85vw, 3.35rem); line-height: 1.06; letter-spacing: -0.03em; margin: 18px 0 18px;
     }
-    h1.hero-title span { color: var(--cyan); }
-    .hero-lead { color: #CBD5E1; font-size: clamp(1rem, 1.35vw, 1.12rem); max-width: 58ch; margin: 0 0 26px; }
-    .hero-actions { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
+    h1.hero-title span { color: var(--gold-bright); }
+    .hero-lead { color: #CBD5E1; font-size: clamp(0.96rem, 1.3vw, 1.08rem); max-width: 56ch; margin: 0 0 24px; }
+    .hero-actions { display: flex; flex-direction: column; gap: 11px; margin-bottom: 26px; }
     @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: wrap; } }
     .hero-actions .btn { padding: 14px 24px; }
 
-    .hero-pillars {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
-      padding-top: 22px; border-top: 1px solid var(--border);
-    }
-    .hp-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: clamp(1rem, 1.9vw, 1.35rem); color: var(--amber); }
-    .hp-lbl { font-size: 0.76rem; color: var(--muted); margin-top: 4px; }
+    .hero-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 20px; border-top: 1px solid var(--border-soft); }
+    .hp-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: clamp(1rem, 1.85vw, 1.35rem); color: var(--gold-bright); }
+    .hp-lbl { font-size: 0.74rem; color: var(--muted); margin-top: 4px; line-height: 1.35; }
 
-    /* Interactive Blueprint Console */
+    /* Interactive Sovereign Blueprint Console */
     .console-card {
-      background: var(--panel);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-lg);
-      padding: 22px;
-      box-shadow: 0 28px 65px -24px rgba(14, 165, 233, 0.25);
+      background: linear-gradient(165deg, #131723 0%, var(--panel) 100%);
+      border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px;
+      box-shadow: var(--shadow-dark);
     }
-    .console-head {
-      display: flex; justify-content: space-between; align-items: center; gap: 10px;
-      padding-bottom: 14px; border-bottom: 1px solid var(--border);
-    }
-    .layer-stack { display: flex; flex-direction: column; gap: 8px; margin: 16px 0; }
+    .console-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid var(--border-soft); }
+    .layer-stack { display: flex; flex-direction: column; gap: 8px; margin: 16px 0; position: relative; }
     .layer-btn {
       width: 100%; text-align: left; padding: 12px 14px; border-radius: 12px;
-      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border-soft);
       color: #CBD5E1; cursor: pointer; display: flex; justify-content: space-between; align-items: center;
-      font-family: inherit; transition: border-color 0.2s, background 0.2s;
+      font-family: inherit; font-weight: 600; font-size: 0.85rem; transition: border-color 0.2s, background 0.2s;
     }
-    .layer-btn.is-active {
-      background: var(--cyan-glow); border-color: var(--cyan); color: #FFFFFF;
-    }
+    .layer-btn.is-active { background: var(--gold-glow); border-color: var(--gold); color: #FFFFFF; }
+    .layer-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; padding: 2px 8px; border-radius: 6px; background: rgba(255,255,255,0.06); color: var(--gold-bright); }
     .layer-detail {
-      background: #070B14;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      font-size: 0.86rem;
-      color: #E2E8F0;
+      background: #07090E; border: 1px solid var(--border-soft); border-radius: 14px;
+      padding: 16px; font-size: 0.85rem; color: #E2E8F0; line-height: 1.5;
     }
 
     /* Sections */
-    section.band { padding: 68px 0; border-bottom: 1px solid var(--border); }
-    @media (min-width: 960px) { section.band { padding: 88px 0; } }
+    section.band { padding: 66px 0; border-bottom: 1px solid var(--border-soft); }
+    @media (min-width: 960px) { section.band { padding: 86px 0; } }
     .band-light { background: var(--paper); color: #0B1220; border-bottom-color: #E2E8F0; }
     .band-panel { background: var(--panel); }
 
-    .sec-head { max-width: 750px; margin-bottom: 40px; }
-    .sec-kicker {
-      display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: 0.12em; color: var(--cyan); margin-bottom: 8px;
-    }
-    .band-light .sec-kicker { color: #0369A1; }
-    h2.sec-title {
-      font-family: 'Space Grotesk', sans-serif; font-weight: 700;
-      font-size: clamp(1.9rem, 3.8vw, 2.9rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px;
-    }
-    .sec-desc { color: var(--muted); margin: 0; font-size: 1rem; }
+    .sec-head { max-width: 750px; margin-bottom: 38px; }
+    .sec-kicker { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-bright); margin-bottom: 8px; }
+    .band-light .sec-kicker { color: #9A6E1D; }
+    h2.sec-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.9rem, 3.7vw, 2.85rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px; }
+    .sec-desc { color: var(--muted); margin: 0; font-size: 0.98rem; }
     .band-light .sec-desc { color: #475569; }
 
     /* Trap vs System */
     .trap-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
     @media (min-width: 900px) { .trap-grid { grid-template-columns: 1fr 1fr; gap: 26px; } }
-    .trap-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: var(--radius-lg); padding: 28px; }
-    .trap-card.is-quantum { background: #0B1220; color: #FFFFFF; border-color: var(--cyan); }
+    .trap-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: var(--radius-lg); padding: 28px; box-shadow: 0 16px 40px -20px rgba(0,0,0,0.08); }
+    .trap-card.is-quantum {
+      background: linear-gradient(160deg, #121622 0%, #090C13 100%);
+      color: #FFFFFF; border-color: var(--gold); box-shadow: var(--shadow-dark);
+    }
     .trap-list { list-style: none; padding: 0; margin: 18px 0 0; }
-    .trap-list li { display: flex; gap: 10px; padding: 10px 0; border-top: 1px solid #E2E8F0; font-size: 0.92rem; }
-    .trap-card.is-quantum .trap-list li { border-top-color: rgba(255,255,255,0.12); color: #CBD5E1; }
+    .trap-list li { display: flex; gap: 10px; align-items: flex-start; padding: 11px 0; border-top: 1px solid #E2E8F0; font-size: 0.91rem; }
+    .trap-card.is-quantum .trap-list li { border-top-color: rgba(255,255,255,0.1); color: #CBD5E1; }
 
     /* Coalition Box */
     .coalition-box {
-      background: linear-gradient(135deg, #0E1729 0%, #09101E 100%);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-lg);
-      padding: 28px;
+      background: linear-gradient(135deg, #131826 0%, #0A0D15 100%);
+      border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px;
       display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center;
+      box-shadow: var(--shadow-dark);
     }
-    @media (min-width: 900px) { .coalition-box { grid-template-columns: 1.3fr 0.7fr; padding: 38px; } }
+    @media (min-width: 900px) { .coalition-box { grid-template-columns: 1.32fr 0.68fr; padding: 38px; } }
 
     /* Replicability Audit */
     .audit-shell {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 26px;
-      display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center;
+      background: var(--void); border: 1px solid var(--border-soft); border-radius: var(--radius-lg);
+      padding: 26px; display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center;
+      box-shadow: var(--shadow-dark);
     }
-    @media (min-width: 960px) { .audit-shell { grid-template-columns: 1.15fr 0.85fr; padding: 36px; gap: 40px; } }
-    .slider-row { margin-bottom: 16px; }
-    .slider-top { display: flex; justify-content: space-between; font-size: 0.86rem; font-weight: 700; margin-bottom: 6px; }
-    .slider-top span { font-family: 'JetBrains Mono', monospace; color: var(--cyan); }
-    .slider-row input[type="range"] { width: 100%; accent-color: var(--cyan); }
+    @media (min-width: 960px) { .audit-shell { grid-template-columns: 1.12fr 0.88fr; padding: 36px; gap: 40px; } }
+    .slider-row { margin-bottom: 18px; }
+    .slider-top { display: flex; justify-content: space-between; font-size: 0.86rem; font-weight: 700; margin-bottom: 8px; }
+    .slider-top span { font-family: 'JetBrains Mono', monospace; color: var(--gold-bright); }
 
-    .gauge-box {
-      background: #070B14; border: 1px solid var(--border-strong); border-radius: 16px; padding: 24px; text-align: center;
-    }
-    .gauge-svg { width: 150px; height: 150px; display: block; margin: 0 auto 12px; }
+    .gauge-box { background: #10141E; border: 1px solid var(--border); border-radius: 16px; padding: 24px; text-align: center; }
+    .gauge-svg { width: 156px; height: 156px; display: block; margin: 0 auto 12px; }
 
     /* Form */
     .intake-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
@@ -241,25 +239,25 @@
       width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid #CBD5E1; background: #F8FAFC;
       color: #0B1220; font-family: inherit; font-size: 0.92rem;
     }
-    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--cyan); background: #FFFFFF; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--gold); background: #FFFFFF; box-shadow: 0 0 0 3px rgba(226, 180, 90, 0.22); }
     .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-weight: 600; font-size: 0.88rem; }
     .feedback.ok { display: block; background: #DCFCE7; color: #166534; }
     .feedback.err { display: block; background: #FEE2E2; color: #991B1B; }
 
-    footer { background: #04070D; color: var(--muted); padding: 36px 0; }
+    footer { background: #05060A; color: var(--muted); padding: 36px 0; }
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
     @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
     .kreatek-seal {
-      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px;
-      border-radius: 10px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 10px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border-soft);
       text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600;
     }
     .kreatek-seal img { width: 24px; height: 24px; border-radius: 6px; object-fit: cover; }
 
     .mobile-sticky {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
-      background: rgba(6, 10, 19, 0.96); backdrop-filter: blur(10px);
-      border-top: 1px solid rgba(14, 165, 233, 0.45);
+      background: rgba(8, 10, 15, 0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(226, 180, 90, 0.45);
       padding: 10px 16px; display: flex; align-items: center; justify-content: space-between;
     }
     @media (min-width: 768px) { .mobile-sticky { display: none; } }
@@ -290,7 +288,7 @@
       </nav>
 
       <div style="display: flex; align-items: center; gap: 10px;">
-        <a href="#arquitectar" class="btn btn-cyan nav-desktop-cta">Estructurar Modelo</a>
+        <a href="#arquitectar" class="btn btn-gold nav-desktop-cta">Estructurar Modelo</a>
         <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Menú">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
@@ -300,7 +298,7 @@
       <a href="#trampa">La Trampa del Fundador</a>
       <a href="#coalicion">Coalición Quantum × NextGen AI</a>
       <a href="#auditoria">Diagnóstico de Replicabilidad</a>
-      <a href="#arquitectar" style="color: var(--cyan);">Solicitar Ingeniería →</a>
+      <a href="#arquitectar" style="color: var(--gold-bright);">Solicitar Ingeniería →</a>
     </div>
   </header>
 
@@ -314,20 +312,23 @@
             No escales el caos. Diseña un modelo <span>rentable, validado y replicable</span>.
           </h1>
           <p class="hero-lead">
-            <strong>Quantum Business Systems</strong> es la unidad de ingeniería empresarial de Kreatek Holding encargada de diseñar, estructurar y validar modelos de negocio de alta rentabilidad, operando en coalición directa con <strong>NextGen Dynamics AI</strong> para entregar sistemas llave en mano.
+            <strong>Quantum Business Systems</strong> diseña, estructura y valida modelos de negocio de alta rentabilidad dentro de Kreatek Holding, operando en coalición directa con <strong>NextGen Dynamics AI</strong> para entregar sistemas empresariales llave en mano.
           </p>
           <div class="hero-actions">
-            <a href="#auditoria" class="btn btn-cyan">Medir Replicabilidad (0–100%)</a>
+            <a href="#auditoria" class="btn btn-gold">
+              <span>Medir Replicabilidad (0–100%)</span>
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+            </a>
             <a href="#coalicion" class="btn btn-ghost">Ver Coalición NextGen AI</a>
           </div>
           <div class="hero-pillars tabular">
             <div>
               <div class="hp-val">Unit Econ.</div>
-              <div class="hp-lbl">Validación matemática de margen y caja antes de escalar</div>
+              <div class="hp-lbl">Validación de margen y caja antes de escalar</div>
             </div>
             <div>
               <div class="hp-val">Llave en Mano</div>
-              <div class="hp-lbl">Arquitectura de negocio + despliegue de IA operativa</div>
+              <div class="hp-lbl">Arquitectura comercial + despliegue de IA</div>
             </div>
             <div>
               <div class="hp-val">Sinergia AI</div>
@@ -339,19 +340,19 @@
         <!-- STACK INTERACTIVO HERO -->
         <aside class="console-card" aria-label="Mapa interactivo de ingeniería empresarial">
           <div class="console-head">
-            <span class="font-mono" style="font-size: 0.72rem; color: var(--amber); font-weight: 700;">BLUEPRINT // 4 CAPAS CUÁNTICAS</span>
-            <span class="font-mono" style="font-size: 0.68rem; color: var(--cyan);">LLAVE EN MANO</span>
+            <span class="font-mono" style="font-size: 0.7rem; color: var(--gold-bright); font-weight: 700;">BLUEPRINT // 4 CAPAS DE INGENIERÍA</span>
+            <span class="font-mono" style="font-size: 0.66rem; color: var(--cobalt);">SYSTEMS ENGINE</span>
           </div>
 
           <div class="layer-stack">
-            <button type="button" class="layer-btn is-active" data-layer="0"><span>01 · Diseño de Modelo &amp; Unit Economics</span><span class="font-mono" style="font-size:0.74rem;">QBS</span></button>
-            <button type="button" class="layer-btn" data-layer="1"><span>02 · Estandarización Operativa (SOPs)</span><span class="font-mono" style="font-size:0.74rem;">QBS</span></button>
-            <button type="button" class="layer-btn" data-layer="2"><span>03 · Automatización &amp; Activos IA 8K</span><span class="font-mono" style="font-size:0.74rem;">NEXTGEN AI</span></button>
-            <button type="button" class="layer-btn" data-layer="3"><span>04 · Entrega Validada Llave en Mano</span><span class="font-mono" style="font-size:0.74rem;">COALICIÓN</span></button>
+            <button type="button" class="layer-btn is-active" data-layer="0"><span>01 · Diseño de Modelo &amp; Unit Economics</span><span class="layer-tag">QBS</span></button>
+            <button type="button" class="layer-btn" data-layer="1"><span>02 · Estandarización Operativa (SOPs)</span><span class="layer-tag">QBS</span></button>
+            <button type="button" class="layer-btn" data-layer="2"><span>03 · Automatización &amp; Activos IA 8K</span><span class="layer-tag">NEXTGEN AI</span></button>
+            <button type="button" class="layer-btn" data-layer="3"><span>04 · Entrega Validada Llave en Mano</span><span class="layer-tag">COALICIÓN</span></button>
           </div>
 
           <div class="layer-detail" id="layerDetailBox">
-            <strong style="color: var(--cyan); display: block; margin-bottom: 4px;">Capa 01 · Validación Económica</strong>
+            <strong style="color: var(--gold-bright); display: block; margin-bottom: 4px;">Capa 01 · Validación Económica</strong>
             Diseñamos estructura de precios, márgenes y costos de adquisición antes de construir activos pesados para evitar negocios que facturan pero no dejan utilidad.
           </div>
         </aside>
@@ -364,27 +365,27 @@
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Sesgo de Supervivencia Operativa</span>
           <h2 class="sec-title">Por qué aumentar ventas colapsa empresas que no fueron diseñadas como sistema</h2>
-          <p class="sec-desc">Vender más sobre procesos artesanales solo multiplica horas de estrés del fundador y fugas silenciosas de capital.</p>
+          <p class="sec-desc">Vender más sobre procesos artesanales solo multiplica horas de estrés del fundador y fugas silenciosas de liquidez.</p>
         </div>
 
         <div class="trap-grid">
           <div class="trap-card" data-reveal>
-            <span class="font-mono" style="font-size: 0.72rem; font-weight: 700; color: #B42318;">AUTOEMPLEO FRÁGIL</span>
-            <h3 style="margin: 8px 0; font-size: 1.25rem;">El dueño es el cuello de botella</h3>
+            <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: #B42318;">AUTOEMPLEO FRÁGIL</span>
+            <h3 style="margin: 8px 0; font-size: 1.24rem;">El dueño es el cuello de botella</h3>
             <ul class="trap-list">
-              <li><span>✕</span><span>Precios fijados por intuición o imitando a la competencia sin conocer margen neto real.</span></li>
-              <li><span>✕</span><span>Cada venta nueva exige atención manual del fundador para cotizar, producir y cobrar.</span></li>
-              <li><span>✕</span><span>Herramientas aisladas sin arquitectura comercial ni inteligencia artificial integrada.</span></li>
+              <li><svg width="17" height="17" fill="none" stroke="#B42318" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg><span>Precios fijados por intuición sin conocer el margen neto real por cliente.</span></li>
+              <li><svg width="17" height="17" fill="none" stroke="#B42318" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg><span>Cada venta nueva exige presencia manual del fundador para cotizar y entregar.</span></li>
+              <li><svg width="17" height="17" fill="none" stroke="#B42318" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg><span>Herramientas dispersas sin arquitectura comercial ni IA integrada.</span></li>
             </ul>
           </div>
 
           <div class="trap-card is-quantum" data-reveal>
-            <span class="font-mono" style="font-size: 0.72rem; font-weight: 700; color: var(--amber);">SISTEMA QUANTUM REPLICABLE</span>
-            <h3 style="margin: 8px 0; font-size: 1.25rem;">Modelo estructurado listo para escalar</h3>
+            <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: var(--gold-bright);">SISTEMA QUANTUM REPLICABLE</span>
+            <h3 style="margin: 8px 0; font-size: 1.24rem;">Modelo estructurado listo para escalar</h3>
             <ul class="trap-list">
-              <li><span>✓</span><span>Arquitectura de oferta, embudo y ticket validada financieramente desde el plano base.</span></li>
-              <li><span>✓</span><span>Procesos documentados para delegar operación comercial sin perder calidad de entrega.</span></li>
-              <li><span>✓</span><span>Coalición directa con NextGen Dynamics AI para dotar al negocio de infraestructura inteligente.</span></li>
+              <li><svg width="17" height="17" fill="none" stroke="#F3D184" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Arquitectura de oferta, embudo y ticket validada financieramente desde el plano base.</span></li>
+              <li><svg width="17" height="17" fill="none" stroke="#F3D184" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Procesos documentados para delegar operación comercial sin perder calidad de entrega.</span></li>
+              <li><svg width="17" height="17" fill="none" stroke="#F3D184" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Coalición directa con NextGen Dynamics AI para dotar al negocio de infraestructura inteligente.</span></li>
             </ul>
           </div>
         </div>
@@ -396,15 +397,15 @@
       <div class="container">
         <div class="coalition-box" data-reveal>
           <div>
-            <span class="sec-kicker" style="color: var(--amber);">Coalición Operativa Documentada</span>
+            <span class="sec-kicker">Coalición Operativa Documentada</span>
             <h2 class="sec-title" style="margin-bottom: 14px;">Quantum Business Systems × NextGen Dynamics AI</h2>
             <p class="sec-desc" style="color: #E2E8F0;">
               Ningún diseño en papel sobrevive sin ejecución técnica, y ninguna IA genera caja sin arquitectura comercial sólida. Por eso operamos en coalición directa con <strong>NextGen Dynamics AI</strong> entregando sistemas empresariales llave en mano.
             </p>
           </div>
           <div style="display: flex; flex-direction: column; gap: 12px;">
-            <a href="/nexgendynamicAI" class="btn btn-cyan" style="width: 100%;">Conocer NextGen Dynamics AI →</a>
-            <a href="#arquitectar" class="btn btn-amber" style="width: 100%;">Solicitar Solución Llave en Mano</a>
+            <a href="/nexgendynamicAI" class="btn btn-ghost" style="width: 100%; border-color: rgba(56,189,248,0.4);">Conocer NextGen Dynamics AI →</a>
+            <a href="#arquitectar" class="btn btn-gold" style="width: 100%;">Solicitar Solución Llave en Mano</a>
           </div>
         </div>
       </div>
@@ -433,7 +434,7 @@
               <div class="slider-top"><label for="qSop">3. Documentación de ventas y entrega (SOPs)</label><span id="vSop">40%</span></div>
               <input id="qSop" type="range" min="0" max="100" step="10" value="40" />
             </div>
-            <div class="slider-row">
+            <div class="slider-row" style="margin-bottom: 0;">
               <div class="slider-top"><label for="qAi">4. Integración de infraestructura IA / Automatización</label><span id="vAi">30%</span></div>
               <input id="qAi" type="range" min="0" max="100" step="10" value="30" />
             </div>
@@ -441,15 +442,15 @@
 
           <div class="gauge-box tabular">
             <svg class="gauge-svg" viewBox="0 0 120 120" aria-hidden="true">
-              <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="10" />
-              <circle id="gaugeRing" cx="60" cy="60" r="50" fill="none" stroke="#0EA5E9" stroke-width="10"
+              <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="10" />
+              <circle id="gaugeRing" cx="60" cy="60" r="50" fill="none" stroke="#E2B45A" stroke-width="10"
                       stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="194"
                       transform="rotate(-90 60 60)" style="transition: stroke-dashoffset 0.35s ease, stroke 0.35s ease;" />
               <text id="gaugeText" x="60" y="65" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono" font-weight="700" font-size="22">38%</text>
             </svg>
-            <strong id="gaugeState" style="display: block; font-size: 1.15rem; color: var(--amber); margin-bottom: 6px;">Arquitectura Parcial — Cuello Operativo</strong>
+            <strong id="gaugeState" style="display: block; font-size: 1.12rem; color: var(--gold-bright); margin-bottom: 6px;">Arquitectura Parcial — Cuello Operativo</strong>
             <p id="gaugeAdvice" style="margin: 0 0 16px; font-size: 0.85rem; color: var(--muted);">Tu mayor prioridad es liberar tiempo directivo sistematizando oferta e incorporando automatización junto a NextGen Dynamics AI.</p>
-            <button type="button" id="attachAuditBtn" class="btn btn-cyan" style="width: 100%;">Adjuntar Índice a Mi Solicitud</button>
+            <button type="button" id="attachAuditBtn" class="btn btn-gold" style="width: 100%;">Adjuntar Índice a Mi Solicitud</button>
           </div>
         </div>
       </div>
@@ -473,23 +474,11 @@
               <option value="Reestructuración de Rentabilidad y SOPs">Reestructuración de Rentabilidad y Escalabilidad</option>
             </select>
           </div>
-          <div class="field">
-            <label for="qbsNombre">Nombre Completo *</label>
-            <input id="qbsNombre" type="text" required placeholder="Ej. Andrés Salcedo" />
-          </div>
-          <div class="field">
-            <label for="qbsWhatsapp">WhatsApp *</label>
-            <input id="qbsWhatsapp" type="tel" required placeholder="+58 / +1 / ..." />
-          </div>
-          <div class="field">
-            <label for="qbsEmail">Correo Electrónico</label>
-            <input id="qbsEmail" type="email" placeholder="tu@empresa.com" />
-          </div>
-          <div class="field">
-            <label for="qbsNotas">Contexto del modelo o cuello de botella</label>
-            <textarea id="qbsNotas" rows="3" placeholder="Describe brevemente tu industria, ingresos o meta de validación..."></textarea>
-          </div>
-          <button type="submit" id="qbsSubmit" class="btn btn-cyan" style="width: 100%; padding: 15px;">Enviar Diagnóstico a Quantum</button>
+          <div class="field"><label for="qbsNombre">Nombre Completo *</label><input id="qbsNombre" type="text" required placeholder="Ej. Andrés Salcedo" /></div>
+          <div class="field"><label for="qbsWhatsapp">WhatsApp *</label><input id="qbsWhatsapp" type="tel" required placeholder="+58 / +1 / ..." /></div>
+          <div class="field"><label for="qbsEmail">Correo Electrónico</label><input id="qbsEmail" type="email" placeholder="tu@empresa.com" /></div>
+          <div class="field"><label for="qbsNotas">Contexto del modelo o cuello de botella</label><textarea id="qbsNotas" rows="3" placeholder="Describe brevemente tu industria, ingresos o meta de validación..."></textarea></div>
+          <button type="submit" id="qbsSubmit" class="btn btn-gold" style="width: 100%; padding: 15px;">Enviar Diagnóstico a Quantum</button>
           <div id="qbsFeedback" class="feedback" role="status" aria-live="polite"></div>
         </form>
       </div>
@@ -511,10 +500,10 @@
 
   <div class="mobile-sticky">
     <div style="color: #FFFFFF; font-size: 0.78rem; line-height: 1.2;">
-      <strong style="color: var(--cyan); font-family: 'JetBrains Mono', monospace; display: block;">Quantum Systems</strong>
+      <strong style="color: var(--gold-bright); font-family: 'JetBrains Mono', monospace; display: block;">Quantum Systems</strong>
       <span>Coalición NextGen AI</span>
     </div>
-    <a href="#arquitectar" class="btn btn-cyan" style="padding: 9px 15px; font-size: 0.82rem;">Estructurar</a>
+    <a href="#arquitectar" class="btn btn-gold" style="padding: 9px 15px; font-size: 0.82rem;">Estructurar</a>
   </div>
 
   <script>
@@ -526,7 +515,6 @@
         drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open')));
       }
 
-      // Hero Stack Selector
       const layers = [
         {
           title: 'Capa 01 · Validación Económica',
@@ -551,11 +539,10 @@
           document.querySelectorAll('.layer-btn').forEach(b => b.classList.remove('is-active'));
           btn.classList.add('is-active');
           const d = layers[Number(btn.dataset.layer)] || layers[0];
-          detailBox.innerHTML = `<strong style="color: var(--cyan); display: block; margin-bottom: 4px;">${d.title}</strong>${d.body}`;
+          detailBox.innerHTML = `<strong style="color: var(--gold-bright); display: block; margin-bottom: 4px;">${d.title}</strong>${d.body}`;
         });
       });
 
-      // Replicability Audit Gauge
       const qUnit = document.getElementById('qUnit');
       const qIndep = document.getElementById('qIndep');
       const qSop = document.getElementById('qSop');
@@ -584,8 +571,8 @@
           gState.textContent = 'Dependencia Crítica del Fundador';
           gAdvice.textContent = 'Escalar ahora ampliaría fricción. Requiere reingeniería de oferta, SOPs base e infraestructura NextGen AI.';
         } else if (currentScore < 75) {
-          ring.style.stroke = '#D9A441';
-          gState.style.color = '#D9A441';
+          ring.style.stroke = '#E2B45A';
+          gState.style.color = '#F3D184';
           gState.textContent = 'Arquitectura Parcial — Lista para Ordenar';
           gAdvice.textContent = 'Existen cimientos válidos. La prioridad es cerrar brechas de automatización y validar expansión llave en mano.';
         } else {
@@ -606,7 +593,6 @@
         document.getElementById('arquitectar').scrollIntoView({ behavior: 'smooth' });
       });
 
-      // Form Submission
       const form = document.getElementById('qbsForm');
       const fb = document.getElementById('qbsFeedback');
       const submit = document.getElementById('qbsSubmit');
@@ -637,10 +623,7 @@
               subdominio: 'QuantumBusinessSystems',
               subdominioLabel: 'Quantum Business Systems',
               categoria: 'Ingeniería Empresarial & Modelos',
-              nombre,
-              whatsapp,
-              email,
-              interes: scope,
+              nombre, whatsapp, email, interes: scope,
               detalles: {
                 Arquitectura: scope,
                 Autodiagnostico_Quantum: auditAttach || `Índice ${currentScore}%`,

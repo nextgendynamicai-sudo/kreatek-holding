@@ -5,37 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>30k English Plus | Ecosistema de Inmersión Alta Frecuencia Nivel C1 — Kreatek</title>
   <meta name="description" content="30k English Plus: ecosistema de inmersión y dominio del inglés de alta frecuencia hasta nivel C1 para líderes y profesionales dentro de la vertical educativa de Kreatek." />
-  <meta name="theme-color" content="#060A18" />
+  <meta name="theme-color" content="#141842" />
   <link rel="icon" type="image/jpeg" href="/30kEnglishPlus/assets/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Lexend:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy: #060A18;
-      --indigo-dark: #0D142E;
-      --indigo-card: #121C40;
-      --sky: #0EA5E9;
+      --platinum: #F4F6FC;
+      --paper: #FFFFFF;
+      --royal: #141842;
+      --royal-deep: #0B0E29;
+      --indigo: #4338CA;
+      --sky: #0284C7;
       --sky-bright: #38BDF8;
-      --violet: #A78BFA;
-      --ink: #F8FAFC;
+      --lavender: #A78BFA;
+      --ink: #0F1436;
+      --ink-soft: #475073;
       --muted: #94A3B8;
-      --paper: #F7F9FC;
-      --border: rgba(167, 139, 250, 0.22);
-      --radius-lg: 20px;
+      --border: #DEE3F3;
+      --radius-lg: 22px;
       --radius-md: 14px;
+      --shadow-light: 0 22px 54px -20px rgba(20, 24, 66, 0.14), 0 4px 12px -4px rgba(20, 24, 66, 0.04);
+      --shadow-royal: 0 32px 72px -24px rgba(11, 14, 41, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      background: var(--navy);
+      background: var(--platinum);
       color: var(--ink);
       font-family: 'Plus Jakarta Sans', sans-serif;
       line-height: 1.56;
       overflow-x: hidden;
       padding-bottom: 72px;
+      -webkit-font-smoothing: antialiased;
     }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
 
@@ -43,182 +48,202 @@
     .font-mono { font-family: 'JetBrains Mono', monospace; }
     .tabular { font-variant-numeric: tabular-nums; }
 
-    .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+    /* Custom Precision Indigo Sliders */
+    input[type="range"] {
+      -webkit-appearance: none; appearance: none;
+      width: 100%; height: 6px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14); outline: none; cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none;
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--sky-bright); border: 3px solid var(--royal-deep);
+      box-shadow: 0 2px 10px rgba(56, 189, 248, 0.5);
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--sky-bright); border: 3px solid var(--royal-deep); cursor: pointer;
+    }
+
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
     @media (min-width: 768px) { .container { padding: 0 32px; } }
 
     /* Header */
     .site-header {
       position: sticky; top: 0; z-index: 60;
-      background: rgba(6, 10, 24, 0.92);
-      backdrop-filter: blur(14px);
+      background: rgba(244, 246, 252, 0.9); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 14px; }
-    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
     .brand-squircle {
       width: 44px; height: 44px; border-radius: 12px; overflow: hidden;
-      border: 1.5px solid rgba(167, 139, 250, 0.5);
-      box-shadow: 0 6px 20px rgba(14, 165, 233, 0.25);
-      flex-shrink: 0;
+      border: 1px solid rgba(67, 56, 202, 0.25);
+      box-shadow: 0 6px 18px rgba(67, 56, 202, 0.18); flex-shrink: 0;
     }
     .brand-squircle img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .brand-copy strong { display: block; font-family: 'Lexend', sans-serif; font-size: 0.96rem; line-height: 1.1; }
-    .brand-copy span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--sky-bright); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
+    .brand-copy span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--indigo); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; font-weight: 700; }
 
     .nav-links { display: none; gap: 26px; align-items: center; }
     @media (min-width: 960px) { .nav-links { display: flex; } }
-    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.875rem; font-weight: 600; transition: color 0.18s; }
-    .nav-links a:hover { color: var(--sky-bright); }
+    .nav-links a { text-decoration: none; color: var(--ink-soft); font-size: 0.86rem; font-weight: 600; transition: color 0.18s; }
+    .nav-links a:hover { color: var(--indigo); }
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       font-family: 'Lexend', sans-serif; font-weight: 700; font-size: 0.88rem;
       border-radius: 12px; padding: 12px 20px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
-      transition: transform 0.16s, filter 0.18s, border-color 0.18s;
+      transition: transform 0.16s, filter 0.18s, border-color 0.18s, background 0.18s;
     }
     .btn:active { transform: scale(0.98); }
-    .btn-sky { background: linear-gradient(135deg, var(--sky) 0%, #6366F1 100%); color: #FFFFFF; box-shadow: 0 12px 28px -10px rgba(14, 165, 233, 0.55); }
-    .btn-sky:hover { filter: brightness(1.1); }
-    .btn-ghost { background: rgba(255,255,255,0.05); color: #FFFFFF; border-color: var(--border); }
-    .btn-ghost:hover { border-color: var(--sky-bright); }
+    .btn-royal {
+      background: linear-gradient(135deg, var(--indigo) 0%, var(--royal) 100%);
+      color: #FFFFFF; box-shadow: 0 12px 28px -10px rgba(67, 56, 202, 0.45);
+    }
+    .btn-royal:hover { filter: brightness(1.1); transform: translateY(-1px); }
+    .btn-sky {
+      background: linear-gradient(135deg, var(--sky-bright) 0%, #3B82F6 100%);
+      color: #05091E; font-weight: 800;
+      box-shadow: 0 12px 28px -10px rgba(56, 189, 248, 0.45);
+    }
+    .btn-sky:hover { filter: brightness(1.08); }
+    .btn-outline { background: var(--paper); color: var(--ink); border-color: var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+    .btn-outline:hover { border-color: var(--indigo); color: var(--indigo); }
 
     .nav-desktop-cta { display: none; }
     @media (min-width: 640px) { .nav-desktop-cta { display: inline-flex; } }
     .mobile-menu-btn {
       display: inline-flex; align-items: center; justify-content: center;
       width: 44px; height: 44px; border-radius: 11px; border: 1px solid var(--border);
-      background: var(--indigo-dark); color: #FFFFFF; cursor: pointer;
+      background: var(--paper); color: var(--ink); cursor: pointer;
     }
     @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
-    .mobile-drawer { display: none; background: var(--indigo-dark); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
+    .mobile-drawer { display: none; background: var(--paper); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
     .mobile-drawer.is-open { display: block; }
-    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid rgba(255,255,255,0.08); text-decoration: none; color: #FFFFFF; font-weight: 600; }
+    .mobile-drawer a { display: block; padding: 12px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
 
-    /* Hero */
+    /* Hero Platinum Editorial + Deep Royal Card */
     .hero {
-      padding: 42px 0 66px;
+      padding: 36px 0 56px;
       border-bottom: 1px solid var(--border);
       background:
-        radial-gradient(circle at 82% 20%, rgba(167, 139, 250, 0.16), transparent 40%),
-        radial-gradient(circle at 12% 76%, rgba(14, 165, 233, 0.15), transparent 40%),
-        var(--navy);
+        radial-gradient(circle at 84% 18%, rgba(167, 139, 250, 0.16), transparent 36%),
+        radial-gradient(circle at 12% 78%, rgba(2, 132, 199, 0.08), transparent 40%),
+        var(--platinum);
     }
-    @media (min-width: 960px) { .hero { padding: 66px 0 88px; } }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 38px; align-items: center; }
-    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.06fr 0.94fr; gap: 50px; } }
+    @media (min-width: 960px) { .hero { padding: 54px 0 74px; } }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.06fr 0.94fr; gap: 46px; } }
 
     .hero-pill {
       display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
-      background: rgba(167, 139, 250, 0.12); border: 1px solid rgba(167, 139, 250, 0.35);
-      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; color: #DDD6FE;
+      background: var(--paper); border: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(20, 24, 66, 0.04);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; font-weight: 700; color: var(--indigo);
     }
     h1.hero-title {
       font-family: 'Lexend', sans-serif; font-weight: 800;
-      font-size: clamp(2.2rem, 4.7vw, 3.7rem); line-height: 1.06; letter-spacing: -0.03em; margin: 18px 0 18px;
+      font-size: clamp(1.95rem, 3.6vw, 3.1rem);
+      line-height: 1.08; letter-spacing: -0.03em; margin: 16px 0 18px; color: var(--ink);
     }
     h1.hero-title span {
-      background: linear-gradient(90deg, var(--sky-bright), var(--violet));
+      background: linear-gradient(90deg, var(--indigo), var(--sky));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero-lead { color: #CBD5E1; font-size: clamp(1rem, 1.35vw, 1.12rem); max-width: 58ch; margin: 0 0 24px; }
-    .hero-actions { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+    .hero-lead { color: var(--ink-soft); font-size: clamp(0.96rem, 1.3vw, 1.08rem); max-width: 56ch; margin: 0 0 22px; }
+    .hero-actions { display: flex; flex-direction: column; gap: 11px; margin-bottom: 24px; }
     @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: wrap; } }
-    .hero-actions .btn { padding: 14px 24px; }
+    .hero-actions .btn { padding: 14px 22px; }
 
-    .hero-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 22px; border-top: 1px solid var(--border); }
-    .sp-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: clamp(1.1rem, 2vw, 1.5rem); color: var(--sky-bright); }
-    .sp-lbl { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+    .hero-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .sp-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: clamp(1.08rem, 1.9vw, 1.45rem); color: var(--indigo); }
+    .sp-lbl { font-size: 0.74rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.35; }
 
-    /* Interactive Retention Curve Visualizer */
+    /* Interactive Retention Area Chart Card */
     .lab-card {
-      background: var(--indigo-dark);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 22px;
-      box-shadow: 0 28px 64px -22px rgba(14, 165, 233, 0.25);
+      background: linear-gradient(165deg, #181D4D 0%, var(--royal-deep) 100%);
+      color: #FFFFFF; border: 1px solid rgba(167, 139, 250, 0.35);
+      border-radius: var(--radius-lg); padding: 22px; box-shadow: var(--shadow-royal);
     }
-    .lab-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 16px; }
+    .lab-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 14px 0; background: rgba(0,0,0,0.28); padding: 4px; border-radius: 12px; }
     .lab-tab {
-      border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--muted);
-      padding: 10px; border-radius: 10px; font-family: inherit; font-weight: 700; font-size: 0.78rem; cursor: pointer;
+      border: none; background: transparent; color: #CBD5E1;
+      padding: 9px; border-radius: 8px; font-family: inherit; font-weight: 700; font-size: 0.77rem; cursor: pointer;
     }
-    .lab-tab.is-active { background: var(--sky); color: #051020; border-color: var(--sky); }
-    .curve-stage {
-      background: #070C1E; border: 1px solid rgba(56, 189, 248, 0.22); border-radius: 14px; padding: 14px;
-    }
+    .lab-tab.is-active { background: var(--sky-bright); color: var(--royal-deep); }
+    .curve-stage { background: rgba(7, 10, 30, 0.75); border: 1px solid rgba(56, 189, 248, 0.22); border-radius: 14px; padding: 14px; }
 
     /* Sections */
     section.band { padding: 66px 0; border-bottom: 1px solid var(--border); }
     @media (min-width: 960px) { section.band { padding: 86px 0; } }
-    .band-light { background: var(--paper); color: #0B1220; border-bottom-color: #E2E8F0; }
-    .band-indigo { background: var(--indigo-dark); }
+    .band-paper { background: var(--paper); }
+    .band-royal { background: var(--royal-deep); color: #FFFFFF; border-bottom-color: rgba(255,255,255,0.08); }
 
     .sec-head { max-width: 750px; margin-bottom: 38px; }
-    .sec-kicker {
-      display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: 0.12em; color: var(--sky-bright); margin-bottom: 8px;
-    }
-    .band-light .sec-kicker { color: #3730A3; }
-    h2.sec-title {
-      font-family: 'Lexend', sans-serif; font-weight: 700;
-      font-size: clamp(1.9rem, 3.8vw, 2.85rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px;
-    }
-    .sec-desc { color: var(--muted); margin: 0; font-size: 1rem; }
-    .band-light .sec-desc { color: #475569; }
+    .sec-kicker { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--indigo); margin-bottom: 8px; }
+    .band-royal .sec-kicker { color: var(--sky-bright); }
+    h2.sec-title { font-family: 'Lexend', sans-serif; font-weight: 700; font-size: clamp(1.9rem, 3.7vw, 2.85rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px; }
+    .sec-desc { color: var(--ink-soft); margin: 0; font-size: 0.98rem; }
+    .band-royal .sec-desc { color: #CBD5E1; }
 
     /* Evolution Cards */
     .evo-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
     @media (min-width: 860px) { .evo-grid { grid-template-columns: 1fr 1fr; } }
-    .evo-card { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: var(--radius-lg); padding: 28px; }
-    .evo-card.is-current { background: var(--indigo-dark); color: #FFFFFF; border-color: var(--sky); }
+    .evo-card { background: var(--platinum); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-light); }
+    .evo-card.is-current {
+      background: linear-gradient(160deg, #171D4E 0%, var(--royal-deep) 100%);
+      color: #FFFFFF; border-color: rgba(167, 139, 250, 0.45); box-shadow: var(--shadow-royal);
+    }
 
     /* Education Vertical Synergy */
     .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 18px; }
     .edu-card {
-      background: var(--indigo-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 24px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius-md); padding: 24px;
     }
 
     /* C1 Configurator */
     .cfg-shell {
-      background: var(--indigo-card); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      background: linear-gradient(160deg, #181E52 0%, var(--royal-deep) 100%);
+      color: #FFFFFF; border: 1px solid rgba(167, 139, 250, 0.35); border-radius: var(--radius-lg);
       padding: 26px; display: grid; grid-template-columns: 1fr; gap: 26px; align-items: center;
+      box-shadow: var(--shadow-royal);
     }
     @media (min-width: 900px) { .cfg-shell { grid-template-columns: 1.1fr 0.9fr; padding: 36px; gap: 38px; } }
-    .cfg-result {
-      background: #070C1E; border: 1px solid var(--sky); border-radius: 16px; padding: 24px;
-    }
+    .cfg-result { background: rgba(7, 10, 30, 0.78); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; padding: 24px; }
 
     /* Form */
     .intake-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
     @media (min-width: 900px) { .intake-grid { grid-template-columns: 0.9fr 1.1fr; gap: 44px; } }
     .form-box {
-      background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: var(--radius-lg); padding: 26px; color: #0B1220;
+      background: var(--platinum); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; color: var(--ink);
+      box-shadow: var(--shadow-light);
     }
     @media (min-width: 640px) { .form-box { padding: 34px; } }
     .field { margin-bottom: 14px; }
     .field label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
     .field input, .field select, .field textarea {
-      width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid #CBD5E1; background: #F8FAFC;
-      color: #0B1220; font-family: inherit; font-size: 0.92rem;
+      width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid #CBD5E1; background: var(--paper);
+      color: var(--ink); font-family: inherit; font-size: 0.92rem;
     }
-    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--sky); background: #FFFFFF; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--indigo); box-shadow: 0 0 0 3px rgba(67, 56, 202, 0.14); }
     .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-weight: 600; font-size: 0.88rem; }
     .feedback.ok { display: block; background: #DCFCE7; color: #166534; }
     .feedback.err { display: block; background: #FEE2E2; color: #991B1B; }
 
-    footer { background: #040712; color: var(--muted); padding: 36px 0; }
+    footer { background: var(--royal-deep); color: var(--muted); padding: 36px 0; }
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
     @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
     .kreatek-seal {
-      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px;
-      border-radius: 10px; background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 10px;
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
       text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600;
     }
     .kreatek-seal img { width: 24px; height: 24px; border-radius: 6px; object-fit: cover; }
 
     .mobile-sticky {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
-      background: rgba(6, 10, 24, 0.96); backdrop-filter: blur(10px);
+      background: rgba(11, 14, 41, 0.96); backdrop-filter: blur(10px);
       border-top: 1px solid rgba(56, 189, 248, 0.45);
       padding: 10px 16px; display: flex; align-items: center; justify-content: space-between;
     }
@@ -250,7 +275,7 @@
       </nav>
 
       <div style="display: flex; align-items: center; gap: 10px;">
-        <a href="#inscripcion" class="btn btn-sky nav-desktop-cta">Aplicar a Inmersión C1</a>
+        <a href="#inscripcion" class="btn btn-royal nav-desktop-cta">Aplicar a Inmersión C1</a>
         <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Menú">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
@@ -260,7 +285,7 @@
       <a href="#evolucion">De 1 clase semanal a Alta Frecuencia</a>
       <a href="#vertical">Vertical Educativa Kreatek</a>
       <a href="#configurador">Configurador Ruta C1</a>
-      <a href="#inscripcion" style="color: var(--sky-bright);">Solicitar Evaluación →</a>
+      <a href="#inscripcion" style="color: var(--indigo);">Solicitar Evaluación →</a>
     </div>
   </header>
 
@@ -271,23 +296,26 @@
         <div>
           <span class="hero-pill">● INMERSIÓN DE ALTA FRECUENCIA PARA LÍDERES &amp; PROFESIONALES</span>
           <h1 class="hero-title">
-            Aprender inglés con <span>una clase semanal</span> solo entrena el olvido. El dominio C1 exige alta frecuencia.
+            Una clase semanal entrena el olvido. El inglés <span>ejecutivo C1</span> exige alta frecuencia.
           </h1>
           <p class="hero-lead">
-            <strong>30k English Plus</strong> evolucionó desde su modelo fundacional masivo hacia un ecosistema de formación intensiva y alto impacto diseñado para que profesionales y líderes rompan la traducción mental y alcancen fluidez ejecutiva <strong>C1</strong>.
+            <strong>30k English Plus</strong> evolucionó desde su modelo fundacional masivo hacia un ecosistema de formación intensiva y alto impacto diseñado para que profesionales y líderes dominen fluidez ejecutiva <strong>C1</strong>.
           </p>
           <div class="hero-actions">
-            <a href="#inscripcion" class="btn btn-sky">Evaluar Ingreso Ejecutivo C1</a>
-            <a href="#configurador" class="btn btn-ghost">Configurar Cadencia de Estudio</a>
+            <a href="#inscripcion" class="btn btn-royal">
+              <span>Evaluar Ingreso Ejecutivo C1</span>
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+            </a>
+            <a href="#configurador" class="btn btn-outline">Configurar Cadencia de Estudio</a>
           </div>
           <div class="hero-specs tabular">
             <div>
               <div class="sp-val">Nivel C1</div>
-              <div class="sp-lbl">Objetivo de dominio ejecutivo y negociación real</div>
+              <div class="sp-lbl">Objetivo de dominio ejecutivo y negociación</div>
             </div>
             <div>
               <div class="sp-val">Alta Frec.</div>
-              <div class="sp-lbl">Supera el esquema lento de 1 sesión/semana</div>
+              <div class="sp-lbl">Supera el esquema de 1 sesión/semana</div>
             </div>
             <div>
               <div class="sp-val">Vertical Edu</div>
@@ -296,11 +324,11 @@
           </div>
         </div>
 
-        <!-- CURVA DE RETENCIÓN INTERACTIVA SVG -->
+        <!-- CURVA DE RETENCIÓN INTERACTIVA SVG CON ÁREA GRADIENTE -->
         <aside class="lab-card" aria-label="Comparador visual de retención semanal vs alta frecuencia">
           <div style="display: flex; justify-content: space-between; align-items: center;">
-            <span class="font-mono" style="font-size: 0.72rem; color: var(--violet); font-weight: 700;">NEURO-RETENCIÓN // IMPACTO DE FRECUENCIA</span>
-            <span class="font-mono" style="font-size: 0.68rem; color: var(--sky-bright);">META C1</span>
+            <span class="font-mono" style="font-size: 0.7rem; color: var(--lavender); font-weight: 700;">NEURO-RETENCIÓN // IMPACTO DE FRECUENCIA</span>
+            <span class="font-mono" style="font-size: 0.66rem; color: var(--sky-bright);">META C1</span>
           </div>
 
           <div class="lab-tabs">
@@ -309,45 +337,57 @@
           </div>
 
           <div class="curve-stage">
-            <svg viewBox="0 0 360 165" style="width: 100%; height: auto; display: block;" aria-hidden="true">
-              <line x1="25" y1="140" x2="345" y2="140" stroke="rgba(148,163,184,0.3)" stroke-width="1" />
-              <line x1="25" y1="20" x2="25" y2="140" stroke="rgba(148,163,184,0.3)" stroke-width="1" />
-              <text x="30" y="28" fill="#94A3B8" font-family="JetBrains Mono" font-size="9">Retención / Reflejo Hablado</text>
-              <text x="275" y="154" fill="#94A3B8" font-family="JetBrains Mono" font-size="9">Semanas → C1</text>
-              <path id="curvePath" d="M25,132 Q95,90 155,75 T265,42 T340,24" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" style="transition: all 0.45s ease;" />
-              <path id="curveRef" d="M25,134 L75,112 L90,126 L150,108 L175,123 L245,104 L335,118" fill="none" stroke="rgba(248,113,113,0.45)" stroke-width="1.8" stroke-dasharray="4 4" />
+            <svg viewBox="0 0 360 175" style="width: 100%; height: auto; display: block;" aria-hidden="true">
+              <defs>
+                <linearGradient id="engAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop id="gradStopTop" offset="0%" stop-color="#38BDF8" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.01" />
+                </linearGradient>
+              </defs>
+              <!-- Subtle grid -->
+              <line x1="25" y1="55" x2="345" y2="55" stroke="rgba(148,163,184,0.1)" stroke-dasharray="3 3" />
+              <line x1="25" y1="95" x2="345" y2="95" stroke="rgba(148,163,184,0.1)" stroke-dasharray="3 3" />
+              <line x1="25" y1="142" x2="345" y2="142" stroke="rgba(148,163,184,0.3)" stroke-width="1" />
+              <line x1="25" y1="20" x2="25" y2="142" stroke="rgba(148,163,184,0.3)" stroke-width="1" />
+              <text x="32" y="28" fill="#94A3B8" font-family="JetBrains Mono" font-size="9">Retención / Reflejo Hablado</text>
+              <text x="275" y="158" fill="#94A3B8" font-family="JetBrains Mono" font-size="9">Semanas → C1</text>
+
+              <path id="curveRef" d="M25,134 L75,112 L95,127 L150,108 L180,124 L245,104 L335,118" fill="none" stroke="rgba(248,113,113,0.45)" stroke-width="1.8" stroke-dasharray="4 4" />
+              <path id="curveArea" d="M25,132 Q95,90 155,75 T265,42 T340,24 L340,142 L25,142 Z" fill="url(#engAreaGrad)" />
+              <path id="curvePath" d="M25,132 Q95,90 155,75 T265,42 T340,24" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" />
+              <circle id="curveDot" cx="340" cy="24" r="5" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2" />
             </svg>
-            <p id="curveNote" style="margin: 10px 0 0; font-size: 0.84rem; color: #E2E8F0; line-height: 1.45;">
-              <strong style="color: var(--sky-bright);">Alta Frecuencia Inmersiva:</strong> Reduce la brecha de olvido entre sesiones mediante exposición diaria y práctica dirigida continua hacia el dominio C1.
+            <p id="curveNote" style="margin: 10px 0 0; font-size: 0.83rem; color: #E2E8F0; line-height: 1.48;">
+              <strong style="color: var(--sky-bright);">Alta Frecuencia Inmersiva:</strong> Reduce la brecha de olvido entre sesiones mediante exposición constante y práctica dirigida hacia el dominio C1.
             </p>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- EVOLUCIÓN ESTRATÉGICA DOCUMENTADA -->
-    <section id="evolucion" class="band band-light">
+    <!-- EVOLUCIÓN ESTRATÉGICA -->
+    <section id="evolucion" class="band band-paper">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Evolución Estratégica Documentada</span>
           <h2 class="sec-title">Por qué evolucionamos de un programa masivo semanal hacia inmersión de alto impacto</h2>
-          <p class="sec-desc">La transparencia metodológica es clave para profesionales ocupados que no pueden desperdiciar dos años en clases lentas.</p>
+          <p class="sec-desc">La transparencia metodológica es clave para profesionales que necesitan resultados reales sin perder años en esquemas lentos.</p>
         </div>
 
         <div class="evo-grid">
           <article class="evo-card" data-reveal>
-            <span class="font-mono" style="font-size: 0.74rem; color: #64748B; font-weight: 700;">ETAPA INICIAL · ORIGEN</span>
-            <h3 style="margin: 8px 0; font-size: 1.35rem; font-family: 'Lexend', sans-serif;">Modelo Masivo ($30 USD / 1 clase semanal)</h3>
-            <p style="margin: 0; color: #475569; font-size: 0.94rem;">
-              Concebido originalmente para alcanzar 1,000 estudiantes al año a $30 USD con una sesión semanal hasta nivel C1. Ese hito demostró que espaciar demasiado el contacto lingüístico frena la agilidad en entornos ejecutivos reales.
+            <span class="font-mono" style="font-size: 0.72rem; color: var(--ink-soft); font-weight: 700;">ETAPA INICIAL · ORIGEN</span>
+            <h3 style="margin: 8px 0; font-size: 1.32rem; font-family: 'Lexend', sans-serif;">Modelo Masivo ($30 USD / 1 clase semanal)</h3>
+            <p style="margin: 0; color: var(--ink-soft); font-size: 0.94rem;">
+              Concebido originalmente para formar a 1,000 personas al año a un costo de $30 USD con una clase semanal rumbo al nivel C1. Ese hito evidenció que espaciar tanto el contacto frena la soltura ejecutiva.
             </p>
           </article>
 
           <article class="evo-card is-current" data-reveal>
-            <span class="font-mono" style="font-size: 0.74rem; color: var(--sky-bright); font-weight: 700;">POSICIONAMIENTO ACTUAL · C1 EJECUTIVO</span>
-            <h3 style="margin: 8px 0; font-size: 1.35rem; font-family: 'Lexend', sans-serif;">Inmersión de Alta Frecuencia para Líderes</h3>
+            <span class="font-mono" style="font-size: 0.72rem; color: var(--sky-bright); font-weight: 700;">POSICIONAMIENTO ACTUAL · C1 EJECUTIVO</span>
+            <h3 style="margin: 8px 0; font-size: 1.32rem; font-family: 'Lexend', sans-serif;">Inmersión de Alta Frecuencia para Líderes</h3>
             <p style="margin: 0; color: #CBD5E1; font-size: 0.94rem;">
-              Sustituimos la sesión aislada semanal por un ecosistema intensivo de alta frecuencia y contacto constante orientado a profesionales, directivos y emprendedores que negocian y lideran en inglés.
+              Sustituimos la clase única semanal por un ecosistema intensivo de alta frecuencia orientado a líderes, emprendedores y profesionales que operan y negocian en inglés.
             </p>
           </article>
         </div>
@@ -355,7 +395,7 @@
     </section>
 
     <!-- VERTICAL EDUCATIVA KREATEK -->
-    <section id="vertical" class="band band-indigo">
+    <section id="vertical" class="band band-royal">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Pilar Educativo del Holding</span>
@@ -367,10 +407,10 @@
           <article class="edu-card" data-reveal>
             <span class="font-mono" style="font-size: 0.72rem; color: var(--sky-bright); font-weight: 700;">DOMINIO BILINGÜE C1</span>
             <h3 style="margin: 8px 0; font-size: 1.18rem;">30k English Plus</h3>
-            <p style="margin: 0; font-size: 0.88rem; color: var(--muted);">Inmersión intensiva de alta frecuencia diseñada para liderazgo profesional y fluidez sin bloqueos.</p>
+            <p style="margin: 0; font-size: 0.88rem; color: var(--muted);">Inmersión intensiva de alta frecuencia diseñada para liderazgo profesional y fluidez ejecutiva.</p>
           </article>
           <article class="edu-card" data-reveal>
-            <span class="font-mono" style="font-size: 0.72rem; color: var(--violet); font-weight: 700;">FORMACIÓN CONTINUA +1,000</span>
+            <span class="font-mono" style="font-size: 0.72rem; color: var(--lavender); font-weight: 700;">FORMACIÓN CONTINUA +1,000</span>
             <h3 style="margin: 8px 0; font-size: 1.18rem;">Make Yourself</h3>
             <p style="margin: 0 0 12px; font-size: 0.88rem; color: var(--muted);">Plataforma masiva de desarrollo personal y negocios desde $3/mes con 2 clases en vivo por semana.</p>
             <a href="/MakeYourSelf" style="color: var(--sky-bright); font-weight: 700; font-size: 0.84rem; text-decoration: none;">Explorar Make Yourself →</a>
@@ -378,7 +418,7 @@
           <article class="edu-card" data-reveal>
             <span class="font-mono" style="font-size: 0.72rem; color: #34D399; font-weight: 700;">INICIATIVA FORMATIVA</span>
             <h3 style="margin: 8px 0; font-size: 1.18rem;">Smart for One</h3>
-            <p style="margin: 0; font-size: 0.88rem; color: var(--muted);">Componente especializado de aprendizaje personalizado dentro de la vertical educativa de Kreatek.</p>
+            <p style="margin: 0; font-size: 0.88rem; color: var(--muted);">Componente especializado de aprendizaje dentro de la vertical educativa de Kreatek.</p>
           </article>
         </div>
       </div>
@@ -390,32 +430,32 @@
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Planificador de Frecuencia</span>
           <h2 class="sec-title">Calcula tu ritmo de inmersión hacia nivel C1</h2>
-          <p class="sec-desc">Selecciona tu nivel actual y disponibilidad para estimar frecuencia semanal recomendada.</p>
+          <p class="sec-desc">Selecciona tu nivel actual y dedicación semanal para proyectar tu bloque intensivo recomendado.</p>
         </div>
 
         <div class="cfg-shell" data-reveal>
           <div>
             <div style="margin-bottom: 18px;">
               <label for="engLevel" style="display: block; font-weight: 700; margin-bottom: 8px;">Nivel actual estimado</label>
-              <select id="engLevel" style="width: 100%; padding: 12px; border-radius: 10px; background: #070C1E; color: #FFFFFF; border: 1px solid var(--border); font-family: inherit;">
+              <select id="engLevel" style="width: 100%; padding: 12px; border-radius: 10px; background: rgba(7,10,30,0.85); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.2); font-family: inherit;">
                 <option value="A1/A2 — Bases y comprensión inicial">A1 / A2 — Fundamentos iniciales</option>
                 <option value="B1 — Entiendo lecturas pero me trabo al hablar" selected>B1 — Traba de fluidez al hablar</option>
                 <option value="B2 — Me comunico pero necesito nivel ejecutivo C1">B2 — Busco precisión directiva C1</option>
               </select>
             </div>
             <div>
-              <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 8px;">
+              <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 10px;">
                 <label for="engHours">Frecuencia de exposición semanal (horas)</label>
                 <span id="outEngHours" class="font-mono" style="color: var(--sky-bright);">7 horas / semana</span>
               </div>
-              <input id="engHours" type="range" min="3" max="14" value="7" style="width: 100%; accent-color: var(--sky);" />
+              <input id="engHours" type="range" min="3" max="14" value="7" />
             </div>
           </div>
 
           <div class="cfg-result tabular">
-            <span class="font-mono" style="font-size: 0.72rem; color: var(--violet); font-weight: 700;">RECOMENDACIÓN DE CADENCIA</span>
-            <div id="cfgTrackName" class="font-display" style="font-size: 1.45rem; font-weight: 700; margin: 10px 0 6px; color: #FFFFFF;">Sprint Alta Frecuencia B1 → C1</div>
-            <p id="cfgTrackNote" style="margin: 0 0 16px; font-size: 0.88rem; color: var(--muted);">7 h/semana reemplazan la inercia lenta de 1 sesión semanal mediante bloques cortos diarios orientados a liderazgo.</p>
+            <span class="font-mono" style="font-size: 0.7rem; color: var(--lavender); font-weight: 700;">RECOMENDACIÓN DE CADENCIA</span>
+            <div id="cfgTrackName" class="font-display" style="font-size: 1.4rem; font-weight: 700; margin: 10px 0 6px; color: #FFFFFF;">Sprint Alta Frecuencia B1 → C1</div>
+            <p id="cfgTrackNote" style="margin: 0 0 16px; font-size: 0.87rem; color: var(--muted);">7 h/semana reemplazan la inercia lenta de 1 sesión semanal mediante bloques frecuentes orientados a liderazgo.</p>
             <button type="button" id="attachCfgBtn" class="btn btn-sky" style="width: 100%;">Adjuntar Ruta a Mi Solicitud</button>
           </div>
         </div>
@@ -423,27 +463,18 @@
     </section>
 
     <!-- ADMISIÓN -->
-    <section id="inscripcion" class="band band-light">
+    <section id="inscripcion" class="band band-paper">
       <div class="container intake-grid">
         <div data-reveal>
           <span class="sec-kicker">Admisión 30k English Plus</span>
           <h2 class="sec-title">Solicita evaluación de ingreso para inmersión ejecutiva</h2>
-          <p class="sec-desc">Cuéntanos tu nivel actual y objetivo profesional para coordinar diagnóstico y hoja de ruta personalizada dentro de Kreatek.</p>
+          <p class="sec-desc">Cuéntanos tu nivel actual y objetivo profesional para coordinar diagnóstico y ruta personalizada dentro de Kreatek.</p>
         </div>
 
         <form id="engForm" class="form-box" novalidate data-reveal>
-          <div class="field">
-            <label for="engNombre">Nombre Completo *</label>
-            <input id="engNombre" type="text" required placeholder="Ej. Mariana Ortega" />
-          </div>
-          <div class="field">
-            <label for="engWhatsapp">WhatsApp *</label>
-            <input id="engWhatsapp" type="tel" required placeholder="+58 / +52 / +1 ..." />
-          </div>
-          <div class="field">
-            <label for="engEmail">Correo Electrónico</label>
-            <input id="engEmail" type="email" placeholder="nombre@empresa.com" />
-          </div>
+          <div class="field"><label for="engNombre">Nombre Completo *</label><input id="engNombre" type="text" required placeholder="Ej. Mariana Ortega" /></div>
+          <div class="field"><label for="engWhatsapp">WhatsApp *</label><input id="engWhatsapp" type="tel" required placeholder="+58 / +52 / +1 ..." /></div>
+          <div class="field"><label for="engEmail">Correo Electrónico</label><input id="engEmail" type="email" placeholder="nombre@empresa.com" /></div>
           <div class="field">
             <label for="engRole">Perfil Profesional / Objetivo</label>
             <select id="engRole">
@@ -452,11 +483,8 @@
               <option value="Emprendedor B2B">Emprendedor &amp; Ventas</option>
             </select>
           </div>
-          <div class="field">
-            <label for="engNotas">Meta principal o ruta configurada</label>
-            <textarea id="engNotas" rows="3" placeholder="Ej. Quiero superar el estancamiento B1 para reuniones ejecutivas..."></textarea>
-          </div>
-          <button type="submit" id="engSubmit" class="btn btn-sky" style="width: 100%; padding: 15px;">Solicitar Ingreso a 30k English Plus</button>
+          <div class="field"><label for="engNotas">Meta principal o ruta configurada</label><textarea id="engNotas" rows="3" placeholder="Ej. Quiero superar el estancamiento B1 para reuniones ejecutivas..."></textarea></div>
+          <button type="submit" id="engSubmit" class="btn btn-royal" style="width: 100%; padding: 15px;">Solicitar Ingreso a 30k English Plus</button>
           <div id="engFeedback" class="feedback" role="status" aria-live="polite"></div>
         </form>
       </div>
@@ -493,26 +521,34 @@
         drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open')));
       }
 
-      // Hero Retention Curve Switcher
       const curvePath = document.getElementById('curvePath');
+      const curveArea = document.getElementById('curveArea');
+      const curveDot = document.getElementById('curveDot');
+      const gradTop = document.getElementById('gradStopTop');
       const curveNote = document.getElementById('curveNote');
+
       document.querySelectorAll('.lab-tab').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.lab-tab').forEach(b => b.classList.remove('is-active'));
           btn.classList.add('is-active');
           if (btn.dataset.mode === 'weekly') {
-            curvePath.setAttribute('d', 'M25,134 L75,112 L90,126 L150,108 L175,123 L245,104 L335,118');
+            curvePath.setAttribute('d', 'M25,134 L75,112 L95,127 L150,108 L180,124 L245,104 L335,118');
+            curveArea.setAttribute('d', 'M25,134 L75,112 L95,127 L150,108 L180,124 L245,104 L335,118 L335,142 L25,142 Z');
             curvePath.setAttribute('stroke', '#F87171');
+            curveDot.setAttribute('cx', '335'); curveDot.setAttribute('cy', '118'); curveDot.setAttribute('fill', '#F87171');
+            gradTop.setAttribute('stop-color', '#F87171');
             curveNote.innerHTML = '<strong style="color:#FCA5A5;">Modelo Anterior (1 clase/semana · $30):</strong> Siete días sin práctica provocan caída pronunciada de retención antes de la siguiente clase, ralentizando el salto a C1.';
           } else {
             curvePath.setAttribute('d', 'M25,132 Q95,90 155,75 T265,42 T340,24');
+            curveArea.setAttribute('d', 'M25,132 Q95,90 155,75 T265,42 T340,24 L340,142 L25,142 Z');
             curvePath.setAttribute('stroke', '#38BDF8');
-            curveNote.innerHTML = '<strong style="color:#38BDF8;">Ecosistema Actual (Alta Frecuencia):</strong> Reduce la brecha de olvido entre sesiones mediante exposición diaria y práctica dirigida continua hacia el dominio C1.';
+            curveDot.setAttribute('cx', '340'); curveDot.setAttribute('cy', '24'); curveDot.setAttribute('fill', '#38BDF8');
+            gradTop.setAttribute('stop-color', '#38BDF8');
+            curveNote.innerHTML = '<strong style="color:#38BDF8;">Alta Frecuencia Inmersiva:</strong> Reduce la brecha de olvido entre sesiones mediante exposición constante y práctica dirigida hacia el dominio C1.';
           }
         });
       });
 
-      // Cadence Configurator
       const lvlEl = document.getElementById('engLevel');
       const hrsEl = document.getElementById('engHours');
       const outHrs = document.getElementById('outEngHours');
@@ -544,7 +580,6 @@
         document.getElementById('inscripcion').scrollIntoView({ behavior: 'smooth' });
       });
 
-      // Submit Form
       const form = document.getElementById('engForm');
       const fb = document.getElementById('engFeedback');
       const submit = document.getElementById('engSubmit');
@@ -575,10 +610,7 @@
               subdominio: '30kEnglishPlus',
               subdominioLabel: '30k English Plus',
               categoria: 'Vertical Educativa · Inglés C1',
-              nombre,
-              whatsapp,
-              email,
-              interes: role,
+              nombre, whatsapp, email, interes: role,
               detalles: { Perfil: role, Cadencia: cfgSummary, Notas: notas || 'Sin detalle adicional' },
               origenUrl: window.location.href
             })

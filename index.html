@@ -620,8 +620,18 @@
     <p class="footer__copy">© 2026 KREATEK HOLDING — ALL RIGHTS RESERVED</p>
   </footer>
 
-  <!-- Mobile Sticky Bar (Holding) -->
+  <!-- Mobile Sticky Bar & Desktop Hero Spacing Polish (Holding) -->
   <style id="holding-cro-style">
+    @media (min-width: 768px) {
+      .hero { padding-top: 76px; padding-bottom: 64px; }
+      .hero__subtitle { margin-bottom: 14px !important; }
+      .hero__axis-badge { margin: 12px auto 18px !important; }
+      .hero__scroll { bottom: 8px; gap: 4px; opacity: 0.65; pointer-events: none; }
+      .hero__scroll-line { height: 18px; }
+    }
+    @media (max-height: 950px) {
+      .hero__scroll { display: none !important; }
+    }
     .holding-mobile-bar {
       display: none;
     }

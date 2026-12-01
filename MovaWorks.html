@@ -9,21 +9,22 @@
   <link rel="icon" type="image/jpeg" href="/MovaWorks/assets/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --pearl: #FFFFFF;
-      --stone: #F7F6F3;
-      --onyx: #0B0B0E;
-      --charcoal: #18181D;
+      --stone: #F6F5F1;
+      --onyx: #0A0A0D;
+      --charcoal: #15151B;
       --ink: #111114;
-      --ink-soft: #52525B;
+      --ink-soft: #52525C;
       --orange: #FF5500;
       --orange-deep: #DC4900;
       --orange-soft: rgba(255, 85, 0, 0.1);
-      --border: #E5E4DF;
+      --border: #E6E4DE;
       --radius-lg: 22px;
-      --radius-md: 14px;
+      --shadow-editorial: 0 24px 60px -22px rgba(10, 10, 13, 0.14), 0 4px 12px -4px rgba(10, 10, 13, 0.04);
+      --shadow-onyx: 0 32px 72px -24px rgba(10, 10, 13, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -33,9 +34,10 @@
       background: var(--pearl);
       color: var(--ink);
       font-family: 'Plus Jakarta Sans', sans-serif;
-      line-height: 1.55;
+      line-height: 1.56;
       overflow-x: hidden;
       padding-bottom: 72px;
+      -webkit-font-smoothing: antialiased;
     }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
 
@@ -43,66 +45,46 @@
     .font-mono { font-family: 'JetBrains Mono', monospace; }
     .tabular { font-variant-numeric: tabular-nums; }
 
-    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+    .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 20px; }
     @media (min-width: 768px) { .container { padding: 0 32px; } }
 
     /* Header */
     .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 60;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(12px);
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
     }
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 74px;
-      gap: 16px;
-    }
-    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 14px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); min-width: 0; }
     .brand-mark {
-      height: 44px;
-      padding: 4px 10px;
-      border-radius: 10px;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      height: 44px; padding: 4px 10px; border-radius: 11px; background: #FFFFFF;
+      border: 1px solid var(--border); display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04); flex-shrink: 0;
     }
     .brand-mark img { height: 32px; width: auto; object-fit: contain; display: block; }
     .brand-text strong { display: block; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 0.96rem; line-height: 1.1; }
-    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
+    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
 
     .nav-links { display: none; gap: 26px; align-items: center; }
     @media (min-width: 960px) { .nav-links { display: flex; } }
-    .nav-links a { text-decoration: none; color: var(--ink-soft); font-weight: 600; font-size: 0.875rem; transition: color 0.18s; }
+    .nav-links a { text-decoration: none; color: var(--ink-soft); font-weight: 600; font-size: 0.86rem; transition: color 0.18s; }
     .nav-links a:hover { color: var(--orange); }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-family: 'Outfit', sans-serif;
-      font-weight: 700;
-      font-size: 0.9rem;
-      border-radius: 999px;
-      padding: 12px 22px;
-      border: 1px solid transparent;
-      cursor: pointer;
-      text-decoration: none;
-      transition: transform 0.16s, background 0.18s, box-shadow 0.18s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.88rem;
+      border-radius: 999px; padding: 12px 22px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
+      transition: transform 0.16s, background 0.18s, box-shadow 0.18s, border-color 0.18s;
     }
     .btn:active { transform: scale(0.98); }
-    .btn-orange { background: var(--orange); color: #FFFFFF; box-shadow: 0 12px 26px -10px rgba(255, 85, 0, 0.55); }
-    .btn-orange:hover { background: var(--orange-deep); }
+    .btn-orange {
+      background: linear-gradient(135deg, #FF6A1A 0%, var(--orange) 100%); color: #FFFFFF;
+      box-shadow: 0 12px 28px -10px rgba(255, 85, 0, 0.55), inset 0 1px 0 rgba(255,255,255,0.22);
+    }
+    .btn-orange:hover { background: var(--orange-deep); transform: translateY(-1px); }
     .btn-dark { background: var(--onyx); color: #FFFFFF; }
-    .btn-dark:hover { background: #222229; }
-    .btn-outline { background: transparent; color: var(--ink); border-color: #D4D4D8; }
+    .btn-dark:hover { background: #222229; transform: translateY(-1px); }
+    .btn-outline { background: var(--pearl); color: var(--ink); border-color: #D4D2CC; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
     .btn-outline:hover { border-color: var(--onyx); }
 
     .nav-desktop-cta { display: none; }
@@ -110,294 +92,178 @@
     .mobile-menu-btn {
       display: inline-flex; align-items: center; justify-content: center;
       width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border);
-      background: var(--pearl); cursor: pointer;
+      background: var(--pearl); color: var(--ink); cursor: pointer;
     }
     @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
     .mobile-drawer { display: none; background: var(--pearl); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
     .mobile-drawer.is-open { display: block; }
-    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
+    .mobile-drawer a { display: block; padding: 12px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
 
-    /* Hero Editorial Fashion Grid */
+    /* Hero Editorial Fashion */
     .hero {
-      padding: 42px 0 64px;
-      background: linear-gradient(180deg, var(--stone) 0%, var(--pearl) 100%);
+      padding: 38px 0 58px;
+      background:
+        radial-gradient(circle at 86% 18%, rgba(255, 85, 0, 0.08), transparent 36%),
+        linear-gradient(180deg, var(--stone) 0%, var(--pearl) 100%);
       border-bottom: 1px solid var(--border);
     }
-    @media (min-width: 960px) { .hero { padding: 64px 0 88px; } }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 38px;
-      align-items: center;
-    }
-    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 52px; } }
+    @media (min-width: 960px) { .hero { padding: 54px 0 74px; } }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.04fr 0.96fr; gap: 48px; } }
 
     .identity-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--ink);
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: var(--pearl); border: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
     }
     .identity-pill span.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
 
     h1.hero-title {
-      font-family: 'Outfit', sans-serif;
-      font-weight: 800;
-      font-size: clamp(2.3rem, 4.9vw, 3.9rem);
-      line-height: 1.03;
-      letter-spacing: -0.03em;
-      margin: 18px 0 20px;
+      font-family: 'Outfit', sans-serif; font-weight: 800;
+      font-size: clamp(2rem, 3.85vw, 3.35rem);
+      line-height: 1.05; letter-spacing: -0.03em; margin: 18px 0 18px;
     }
     h1.hero-title span { color: var(--orange); }
-    .hero-lead { font-size: clamp(1rem, 1.35vw, 1.12rem); color: var(--ink-soft); margin: 0 0 26px; max-width: 58ch; }
-    .hero-actions { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
+    .hero-lead { font-size: clamp(0.96rem, 1.3vw, 1.08rem); color: var(--ink-soft); margin: 0 0 24px; max-width: 56ch; }
+    .hero-actions { display: flex; flex-direction: column; gap: 11px; margin-bottom: 26px; }
     @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: wrap; } }
-    .hero-actions .btn { padding: 14px 26px; }
+    .hero-actions .btn { padding: 14px 24px; }
 
-    .hero-specs {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      padding-top: 22px;
-      border-top: 1px solid var(--border);
-    }
-    .spec-num { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.15rem, 2.2vw, 1.55rem); }
-    .spec-lbl { font-size: 0.76rem; color: var(--ink-soft); margin-top: 3px; }
+    .hero-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .spec-num { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.1rem, 2vw, 1.48rem); }
+    .spec-lbl { font-size: 0.74rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.35; }
 
-    /* Interactive Hero Fashion Lookbook Artifact */
+    /* Interactive Fashion Lookbook Artifact */
     .lookbook-widget {
-      background: var(--onyx);
-      color: #FFFFFF;
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      box-shadow: 0 28px 60px -24px rgba(11, 11, 14, 0.38);
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
+      background: linear-gradient(165deg, #131318 0%, var(--onyx) 100%);
+      color: #FFFFFF; border-radius: 24px; padding: 18px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: var(--shadow-onyx);
+      display: grid; grid-template-columns: 1fr; gap: 16px;
     }
-    @media (min-width: 540px) { .lookbook-widget { grid-template-columns: 1.05fr 0.95fr; padding: 20px; } }
+    @media (min-width: 540px) { .lookbook-widget { grid-template-columns: 1.08fr 0.92fr; padding: 20px; } }
     .lookbook-stage {
-      position: relative;
-      aspect-ratio: 3 / 4;
-      border-radius: 16px;
-      overflow: hidden;
-      background: #1A1A20;
+      position: relative; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; background: #1A1A22;
+      border: 1px solid rgba(255,255,255,0.1);
     }
-    .lookbook-stage img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: 50% 14%;
-      display: block;
-      transition: transform 0.45s ease;
-    }
+    .lookbook-stage img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; transition: transform 0.45s ease; }
     .lookbook-stage:hover img { transform: scale(1.03); }
     .lookbook-badge {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      background: rgba(11, 11, 14, 0.8);
-      backdrop-filter: blur(8px);
-      color: #FFFFFF;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.66rem;
-      font-weight: 700;
-      padding: 5px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 85, 0, 0.5);
+      position: absolute; top: 10px; left: 10px;
+      background: rgba(10, 10, 13, 0.84); backdrop-filter: blur(8px); color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 700;
+      padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(255, 85, 0, 0.55);
+    }
+    .exif-strip {
+      position: absolute; top: 10px; right: 10px;
+      background: rgba(10, 10, 13, 0.78); backdrop-filter: blur(8px); color: #D4D4D8;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; padding: 4px 8px; border-radius: 6px;
     }
     .lookbook-caption {
-      position: absolute;
-      inset: auto 10px 10px 10px;
-      background: rgba(11, 11, 14, 0.86);
-      backdrop-filter: blur(8px);
-      border-radius: 12px;
-      padding: 10px 12px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      position: absolute; inset: auto 10px 10px 10px;
+      background: rgba(10, 10, 13, 0.86); backdrop-filter: blur(10px);
+      border-radius: 12px; padding: 10px 12px; border: 1px solid rgba(255, 255, 255, 0.14);
     }
-    .lookbook-roster {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
-    }
+    .lookbook-roster { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
     .roster-btn {
-      width: 100%;
-      text-align: left;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: #D4D4D8;
-      border-radius: 11px;
-      padding: 9px 12px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 600;
-      transition: background 0.18s, border-color 0.18s;
+      width: 100%; text-align: left; background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09); color: #D4D4D8; border-radius: 11px;
+      padding: 9px 12px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+      font-family: inherit; font-size: 0.8rem; font-weight: 600; transition: background 0.18s, border-color 0.18s;
     }
     .roster-btn.is-active {
-      background: var(--orange);
-      border-color: var(--orange);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, #FF6A1A 0%, var(--orange) 100%);
+      border-color: var(--orange); color: #FFFFFF;
+      box-shadow: 0 8px 20px -8px rgba(255, 85, 0, 0.5);
     }
 
     /* Sections */
-    section.band { padding: 68px 0; border-bottom: 1px solid var(--border); }
-    @media (min-width: 960px) { section.band { padding: 88px 0; } }
+    section.band { padding: 66px 0; border-bottom: 1px solid var(--border); }
+    @media (min-width: 960px) { section.band { padding: 86px 0; } }
     .band-stone { background: var(--stone); }
     .band-dark { background: var(--onyx); color: #FFFFFF; border-bottom-color: rgba(255, 255, 255, 0.08); }
 
-    .sec-head { max-width: 760px; margin-bottom: 42px; }
-    .sec-kicker {
-      display: inline-block;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--orange);
-      margin-bottom: 8px;
-    }
-    h2.sec-title {
-      font-family: 'Outfit', sans-serif;
-      font-weight: 800;
-      font-size: clamp(1.95rem, 3.8vw, 2.95rem);
-      line-height: 1.07;
-      letter-spacing: -0.025em;
-      margin: 0 0 12px;
-    }
-    .sec-desc { color: var(--ink-soft); margin: 0; font-size: 1rem; }
+    .sec-head { max-width: 760px; margin-bottom: 38px; }
+    .sec-kicker { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--orange); margin-bottom: 8px; }
+    h2.sec-title { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.9rem, 3.7vw, 2.85rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px; }
+    .sec-desc { color: var(--ink-soft); margin: 0; font-size: 0.98rem; }
     .band-dark .sec-desc { color: #A1A1AA; }
 
     /* Full 8K Grid */
-    .models-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
-      gap: 20px;
-    }
+    .models-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 20px; }
     .model-card {
-      background: var(--pearl);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.22s, box-shadow 0.22s;
+      background: var(--pearl); border: 1px solid var(--border); border-radius: 18px; overflow: hidden;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-editorial); transition: transform 0.24s, box-shadow 0.24s;
     }
-    .model-card:hover { transform: translateY(-4px); box-shadow: 0 22px 44px -20px rgba(0,0,0,0.16); }
-    .model-photo {
-      aspect-ratio: 4 / 5;
-      background: #E5E4DF;
-      position: relative;
-      overflow: hidden;
-    }
-    .model-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; }
+    .model-card:hover { transform: translateY(-4px); box-shadow: 0 26px 52px -20px rgba(0,0,0,0.18); }
+    .model-photo { aspect-ratio: 4 / 5; background: #EAE8E2; position: relative; overflow: hidden; }
+    .model-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; transition: transform 0.5s ease; }
+    .model-card:hover .model-photo img { transform: scale(1.04); }
     .model-central-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: var(--orange);
-      color: #FFFFFF;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.64rem;
-      font-weight: 700;
-      padding: 4px 9px;
-      border-radius: 999px;
+      position: absolute; top: 10px; left: 10px; background: var(--orange); color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(255, 85, 0, 0.35);
     }
     .model-body { padding: 18px; }
-    .model-body h3 { margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-size: 1.15rem; font-weight: 800; }
+    .model-body h3 { margin: 0 0 5px; font-family: 'Outfit', sans-serif; font-size: 1.14rem; font-weight: 800; }
     .model-body p { margin: 0 0 14px; font-size: 0.85rem; color: var(--ink-soft); }
 
     /* IG Quick Reply Interactive Funnel */
-    .ig-shell {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: center;
-    }
+    .ig-shell { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
     @media (min-width: 960px) { .ig-shell { grid-template-columns: 1fr 1fr; gap: 40px; } }
     .ig-handles { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 20px; }
     @media (min-width: 520px) { .ig-handles { grid-template-columns: 1fr 1fr; } }
     .ig-btn {
-      text-align: left;
-      padding: 14px;
-      border-radius: 14px;
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.14);
-      color: #FFFFFF;
-      cursor: pointer;
-      font-family: inherit;
+      text-align: left; padding: 14px; border-radius: 14px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12);
+      color: #FFFFFF; cursor: pointer; font-family: inherit; transition: border-color 0.2s, background 0.2s;
     }
-    .ig-btn.is-active { background: var(--orange); border-color: var(--orange); }
-    .ig-btn strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.86rem; }
-    .ig-btn span { display: block; font-size: 0.74rem; opacity: 0.82; margin-top: 3px; }
+    .ig-btn.is-active { background: linear-gradient(135deg, #FF6A1A, var(--orange)); border-color: var(--orange); }
+    .ig-btn strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+    .ig-btn span { display: block; font-size: 0.74rem; opacity: 0.84; margin-top: 3px; }
 
     .dm-mock {
-      background: #141419;
-      border: 1px solid rgba(255,255,255,0.16);
-      border-radius: 20px;
-      padding: 20px;
+      background: #13131A; border: 1px solid rgba(255,255,255,0.14); border-radius: 22px; padding: 22px;
+      box-shadow: var(--shadow-onyx);
     }
     .dm-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 12px;
-      border-bottom: 1px solid rgba(255,255,255,0.1);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.76rem;
     }
-    .dm-bubble {
-      margin-top: 14px;
-      padding: 12px 14px;
-      border-radius: 14px;
-      font-size: 0.86rem;
-      line-height: 1.45;
+    .dm-bubble { margin-top: 14px; padding: 13px 15px; border-radius: 15px; font-size: 0.86rem; line-height: 1.48; }
+    .dm-in { background: rgba(255,255,255,0.07); color: #E4E4E7; max-width: 88%; border-bottom-left-radius: 4px; }
+    .dm-qr { background: rgba(255, 85, 0, 0.16); border: 1px solid rgba(255, 85, 0, 0.42); color: #FFFFFF; margin-left: auto; max-width: 92%; border-bottom-right-radius: 4px; }
+    .wa-route-chip {
+      margin-top: 14px; padding: 10px 14px; border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(52, 211, 153, 0.35);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #6EE7B7;
     }
-    .dm-in { background: rgba(255,255,255,0.08); color: #E4E4E7; max-width: 88%; }
-    .dm-qr { background: rgba(255, 85, 0, 0.18); border: 1px solid rgba(255, 85, 0, 0.45); color: #FFFFFF; margin-left: auto; max-width: 92%; }
 
     /* Dual Monetization */
     .monet-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
     @media (min-width: 900px) { .monet-grid { grid-template-columns: 1fr 1fr; } }
-    .monet-card {
-      background: var(--pearl);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 28px;
+    .monet-card { background: var(--stone); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-editorial); }
+    .ico-orange {
+      width: 40px; height: 40px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center;
+      background: var(--orange-soft); color: var(--orange); margin-bottom: 12px;
     }
 
     /* Form */
     .intake-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
     @media (min-width: 900px) { .intake-grid { grid-template-columns: 0.9fr 1.1fr; gap: 44px; } }
-    .form-box {
-      background: var(--pearl);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 26px;
-      box-shadow: 0 24px 50px -24px rgba(0,0,0,0.12);
-    }
+    .form-box { background: var(--pearl); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-editorial); }
     @media (min-width: 640px) { .form-box { padding: 34px; } }
     .field { margin-bottom: 14px; }
     .field label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
     .field input, .field select, .field textarea {
-      width: 100%; padding: 12px 14px; border-radius: 10px;
-      border: 1px solid #D4D4D8; background: var(--stone); color: var(--ink);
-      font-family: inherit; font-size: 0.92rem;
+      width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid #D4D4D8;
+      background: var(--stone); color: var(--ink); font-family: inherit; font-size: 0.92rem;
     }
-    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--orange); background: #FFFFFF; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--orange); background: #FFFFFF; box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.14); }
     .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; }
     .feedback.ok { display: block; background: #DCFCE7; color: #166534; }
     .feedback.err { display: block; background: #FEE2E2; color: #991B1B; }
@@ -406,15 +272,15 @@
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
     @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
     .kreatek-seal {
-      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px;
-      border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
       text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600;
     }
     .kreatek-seal img { width: 24px; height: 24px; border-radius: 6px; object-fit: cover; }
 
     .mobile-sticky {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
-      background: rgba(11, 11, 14, 0.96); backdrop-filter: blur(10px);
+      background: rgba(10, 10, 13, 0.96); backdrop-filter: blur(10px);
       border-top: 1px solid rgba(255, 85, 0, 0.45);
       padding: 10px 16px; display: flex; align-items: center; justify-content: space-between;
     }
@@ -455,7 +321,7 @@
 
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="#catalogo">Catálogo 8K (Maya y 6 Perfiles)</a>
-      <a href="#ig-motor">Sistema IG Quick-Reply -> WhatsApp</a>
+      <a href="#ig-motor">Sistema IG Quick-Reply -&gt; WhatsApp</a>
       <a href="#monetizacion">Paquetes UGC &amp; Promotoras Axis Nitro</a>
       <a href="#reservar" style="color: var(--orange);">Solicitar Campaña →</a>
     </div>
@@ -466,33 +332,36 @@
     <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="identity-pill"><span class="dot"></span> Muba Works (Matriz Kreatek) · Variante Operativa Mova Works</span>
+          <span class="identity-pill"><span class="dot"></span> Muba Works (Matriz Kreatek) · Variante Mova Works</span>
 
           <h1 class="hero-title">
-            Imagen corporativa en <span>8K RAW</span> y representación comercial con ética real.
+            Imagen corporativa en <span>estándar 8K RAW</span> y representación comercial con ética intacta.
           </h1>
 
           <p class="hero-lead">
-            <strong>Mova Works / Muba Works</strong> representa modelos digitales hiperrealistas sin suavizado artificial de piel y promotoras estrictamente <strong>no sexualizadas</strong>, elevando campañas de marca y la fuerza de ventas de las unidades de Kreatek.
+            <strong>Mova Works / Muba Works</strong> representa modelos digitales hiperrealistas sin suavizado artificial de piel y promotoras estrictamente <strong>no sexualizadas</strong>, elevando campañas de marca y la expansión de las unidades de Kreatek.
           </p>
 
           <div class="hero-actions">
-            <a href="#catalogo" class="btn btn-orange">Explorar Roster 8K (7 Modelos)</a>
+            <a href="#catalogo" class="btn btn-orange">
+              <span>Explorar Roster 8K (7 Modelos)</span>
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+            </a>
             <a href="#reservar" class="btn btn-outline">Cotizar Campaña o Activación</a>
           </div>
 
           <div class="hero-specs tabular">
             <div>
               <div class="spec-num">8K RAW</div>
-              <div class="spec-lbl">Poros reales y cero suavizado plástico de piel</div>
+              <div class="spec-lbl">Poros reales y cero suavizado plástico</div>
             </div>
             <div>
               <div class="spec-num">7 Modelos</div>
-              <div class="spec-lbl">Maya (activo central) + Sarah, Elena, Chloe, Isabella, Sophia, Olivia</div>
+              <div class="spec-lbl">Maya (central) + 6 perfiles editoriales</div>
             </div>
             <div>
               <div class="spec-num">100% Pro</div>
-              <div class="spec-lbl">Política estricta no sexualizada de marca</div>
+              <div class="spec-lbl">Política estricta no sexualizada</div>
             </div>
           </div>
         </div>
@@ -502,14 +371,15 @@
           <div class="lookbook-stage">
             <img id="heroModelImg" src="/nexgendynamicAI/assets/model-01-ejecutiva.webp" alt="Maya — Activo central Mova / Muba Works 8K RAW" />
             <span class="lookbook-badge" id="heroModelBadge">ACTIVO CENTRAL · 8K RAW</span>
+            <span class="exif-strip">RAW 8K · ZERO FILTER</span>
             <div class="lookbook-caption">
-              <strong id="heroModelName" style="display: block; font-family: 'Outfit', sans-serif; font-size: 1.05rem;">Maya · Embajadora Matriz</strong>
-              <span id="heroModelRole" style="display: block; font-size: 0.78rem; color: #D4D4D8;">Vocería B2B, campañas holding e imagen ejecutiva de alto nivel.</span>
+              <strong id="heroModelName" style="display: block; font-family: 'Outfit', sans-serif; font-size: 1.04rem;">Maya · Embajadora Matriz</strong>
+              <span id="heroModelRole" style="display: block; font-size: 0.77rem; color: #D4D4D8;">Vocería B2B, campañas holding e imagen ejecutiva de alto nivel.</span>
             </div>
           </div>
 
           <div class="lookbook-roster">
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em;">ROSTER OFICIAL // SELECCIONA PERFIL</div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em;">ROSTER OFICIAL // SELECCIONA PERFIL</div>
             <div style="display: flex; flex-direction: column; gap: 6px;">
               <button type="button" class="roster-btn is-active" data-idx="0"><span>01 · Maya</span><span>Central ★</span></button>
               <button type="button" class="roster-btn" data-idx="1"><span>02 · Sarah</span><span>Moda Editorial</span></button>
@@ -524,13 +394,13 @@
       </div>
     </section>
 
-    <!-- FULL 7 MODEL CATALOG -->
+    <!-- FULL 7 MODEL CATALOG (eager-loaded so every photo shows cleanly!) -->
     <section id="catalogo" class="band band-stone">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Catálogo Digital Verificado</span>
           <h2 class="sec-title">Estándar fotográfico 8K RAW sin piel plástica ni estética vulgar</h2>
-          <p class="sec-desc">Cada perfil mantiene textura dérmica orgánica y continuidad visual para posicionar tu marca con credibilidad frente a compradores reales.</p>
+          <p class="sec-desc">Cada perfil mantiene textura dérmica orgánica y continuidad visual para posicionar tu marca con credibilidad frente a compradores exigentes.</p>
         </div>
 
         <div class="models-grid" id="modelsGrid"></div>
@@ -555,7 +425,10 @@
 
         <aside class="dm-mock" data-reveal aria-label="Simulador Quick-Reply Instagram a WhatsApp">
           <div class="dm-head">
-            <span id="igMockHandle" style="color: var(--orange); font-weight: 700;">@sarittaugc · Instagram Direct</span>
+            <span style="display:inline-flex;align-items:center;gap:6px;color: var(--orange); font-weight: 700;">
+              <span id="igMockHandle">@sarittaugc · Instagram Direct</span>
+              <svg width="14" height="14" fill="#38BDF8" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </span>
             <span style="color: #34D399;">Quick-Reply Activo</span>
           </div>
           <div class="dm-bubble dm-in" id="igInMsg">
@@ -564,8 +437,9 @@
           <div class="dm-bubble dm-qr" id="igQrMsg">
             <strong>Respuesta Rápida Enviada:</strong> "¡Gracias por escribir! Trabajamos packs cerrados de $50 a $150 USD junto a Latam Know &amp; Mova/Muba Works. Toca aquí para enviarte catálogo y cotizar por WhatsApp →"
           </div>
-          <div style="margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #A1A1AA;">
-            Canalización directa sin fricción · Trazabilidad en holding Kreatek
+          <div class="wa-route-chip">
+            <span>ENRUTAMIENTO WHATSAPP DIRECTO</span>
+            <span>SIN FUGA DE LEADS →</span>
           </div>
         </aside>
       </div>
@@ -582,15 +456,21 @@
 
         <div class="monet-grid">
           <article class="monet-card" data-reveal>
-            <span class="font-mono" style="font-size: 0.74rem; color: var(--orange); font-weight: 700;">FRENTE 01 // SINERGIA LATAM KNOW</span>
-            <h3 style="margin: 10px 0; font-size: 1.35rem; font-family: 'Outfit', sans-serif;">Paquetes Imagen + UGC ($50 a $150 USD)</h3>
-            <p style="margin: 0 0 16px; color: var(--ink-soft); font-size: 0.94rem;">Comercialización conjunta de paquetes de imagen corporativa, modelos 8K y video creador de alto impacto con distribución multicanal junto a <a href="/LatamKnow" style="color: var(--orange); font-weight: 700;">Latam Know</a>.</p>
+            <div class="ico-orange">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            </div>
+            <span class="font-mono" style="font-size: 0.72rem; color: var(--orange); font-weight: 700;">FRENTE 01 // SINERGIA LATAM KNOW</span>
+            <h3 style="margin: 8px 0 10px; font-size: 1.32rem; font-family: 'Outfit', sans-serif;">Paquetes Imagen + UGC ($50 a $150 USD)</h3>
+            <p style="margin: 0; color: var(--ink-soft); font-size: 0.94rem;">Comercialización conjunta de paquetes de imagen corporativa, modelos 8K y video creador de alto impacto con distribución multicanal junto a <a href="/LatamKnow" style="color: var(--orange); font-weight: 700;">Latam Know</a>.</p>
           </article>
 
           <article class="monet-card" data-reveal>
-            <span class="font-mono" style="font-size: 0.74rem; color: var(--ink); font-weight: 700;">FRENTE 02 // ARQUITECTURA PLAN 15K</span>
-            <h3 style="margin: 10px 0; font-size: 1.35rem; font-family: 'Outfit', sans-serif;">Promotoras BTL &amp; Despliegue Axis Nitro</h3>
-            <p style="margin: 0 0 16px; color: var(--ink-soft); font-size: 0.94rem;">Frente diseñado dentro del Plan 15K para activar promotoras presenciales no sexualizadas comercializando suscripciones de <strong>Axis Nitro</strong> por volumen (fase actual bajo operación solopreneur del holding).</p>
+            <div class="ico-orange">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <span class="font-mono" style="font-size: 0.72rem; color: var(--ink); font-weight: 700;">FRENTE 02 // ARQUITECTURA PLAN 15K</span>
+            <h3 style="margin: 8px 0 10px; font-size: 1.32rem; font-family: 'Outfit', sans-serif;">Promotoras BTL &amp; Despliegue Axis Nitro</h3>
+            <p style="margin: 0; color: var(--ink-soft); font-size: 0.94rem;">Frente diseñado dentro del Plan 15K para activar promotoras presenciales no sexualizadas comercializando suscripciones de <strong>Axis Nitro</strong> por volumen (operado actualmente en fase solopreneur del holding).</p>
           </article>
         </div>
       </div>
@@ -615,22 +495,10 @@
               <option value="Activación Promotoras No Sexualizadas / BTL">Activación Promotoras No Sexualizadas</option>
             </select>
           </div>
-          <div class="field">
-            <label for="mwNombre">Nombre / Empresa *</label>
-            <input id="mwNombre" type="text" required placeholder="Tu nombre o empresa" />
-          </div>
-          <div class="field">
-            <label for="mwWhatsapp">WhatsApp Directo *</label>
-            <input id="mwWhatsapp" type="tel" required placeholder="+58 / +57 / +1 ..." />
-          </div>
-          <div class="field">
-            <label for="mwEmail">Correo Corporativo</label>
-            <input id="mwEmail" type="email" placeholder="nombre@tumarca.com" />
-          </div>
-          <div class="field">
-            <label for="mwNotas">Detalles de campaña o producto</label>
-            <textarea id="mwNotas" rows="3" placeholder="Indícanos industria, cantidad de piezas y fecha deseada..."></textarea>
-          </div>
+          <div class="field"><label for="mwNombre">Nombre / Empresa *</label><input id="mwNombre" type="text" required placeholder="Tu nombre o empresa" /></div>
+          <div class="field"><label for="mwWhatsapp">WhatsApp Directo *</label><input id="mwWhatsapp" type="tel" required placeholder="+58 / +57 / +1 ..." /></div>
+          <div class="field"><label for="mwEmail">Correo Corporativo</label><input id="mwEmail" type="email" placeholder="nombre@tumarca.com" /></div>
+          <div class="field"><label for="mwNotas">Detalles de campaña o producto</label><textarea id="mwNotas" rows="3" placeholder="Indícanos industria, cantidad de piezas y fecha deseada..."></textarea></div>
           <button type="submit" id="mwSubmit" class="btn btn-orange" style="width: 100%; padding: 15px;">Enviar Solicitud a Mova Works</button>
           <div id="mwFeedback" class="feedback" role="status" aria-live="polite"></div>
         </form>
@@ -678,7 +546,6 @@
         { name: 'Olivia', tag: 'COMERCIAL RETAIL · 8K RAW', role: 'Presentación de producto y campañas cotidianas versátiles en alianza UGC.', img: '/nexgendynamicAI/assets/model-02-lookbook.webp' }
       ];
 
-      // Hero interactive switcher
       const heroImg = document.getElementById('heroModelImg');
       const heroBadge = document.getElementById('heroModelBadge');
       const heroName = document.getElementById('heroModelName');
@@ -696,17 +563,16 @@
         });
       });
 
-      // Render Full Catalog Grid
       const grid = document.getElementById('modelsGrid');
       if (grid) {
         grid.innerHTML = roster.map(m => `
           <article class="model-card" data-reveal>
             <div class="model-photo">
-              <img src="${m.img}" alt="${m.name} — Modelo digital 8K RAW Mova Works" loading="lazy" />
+              <img src="${m.img}" alt="${m.name} — Modelo digital 8K RAW Mova Works" />
               ${m.name === 'Maya' ? '<span class="model-central-tag">ACTIVO CENTRAL</span>' : ''}
             </div>
             <div class="model-body">
-              <span class="font-mono" style="font-size:0.68rem; color:var(--orange); font-weight:700;">${m.tag}</span>
+              <span class="font-mono" style="font-size:0.66rem; color:var(--orange); font-weight:700;">${m.tag}</span>
               <h3>${m.name}</h3>
               <p>${m.role}</p>
               <button type="button" class="btn btn-dark pick-model-btn" data-pick="${m.name}" style="width:100%; padding:10px 14px; font-size:0.84rem;">Seleccionar a ${m.name}</button>
@@ -723,7 +589,6 @@
         });
       }
 
-      // IG Quick Reply Simulator
       const igFlows = {
         '@sarittaugc': {
           in: '"Hola, vimos tu reel. Queremos paquete de imagen + UGC para skincare manteniendo estética limpia."',
@@ -756,7 +621,6 @@
         });
       });
 
-      // Form Submission
       const form = document.getElementById('mwForm');
       const fb = document.getElementById('mwFeedback');
       const submit = document.getElementById('mwSubmit');
@@ -787,10 +651,7 @@
               subdominio: 'MovaWorks',
               subdominioLabel: 'Mova Works (Muba Works)',
               categoria: 'Modelos 8K & Imagen Corporativa',
-              nombre,
-              whatsapp,
-              email,
-              interes: modal,
+              nombre, whatsapp, email, interes: modal,
               detalles: { Modalidad: modal, Detalles: notas || 'Sin detalle adicional' },
               origenUrl: window.location.href
             })
