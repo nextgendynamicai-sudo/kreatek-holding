@@ -103,6 +103,50 @@
         }
     </style>
 
+    <style id="cro-polish">
+        .ng-trust-micro {
+            font-size: 0.78rem;
+            color: #64748b;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+            margin-top: 4px;
+        }
+        html.dark .ng-trust-micro { color: #94a3b8; }
+        .ng-mobile-bar { display: none; }
+        @media (max-width: 767px) {
+            body { padding-bottom: 68px; }
+            .ng-mobile-bar {
+                display: flex;
+                position: fixed;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 45;
+                background: rgba(15, 23, 42, 0.96);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border-top: 1px solid rgba(56, 189, 248, 0.35);
+                padding: 10px 16px;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+            }
+            .ng-mobile-bar__txt { color: #e2e8f0; font-size: 0.75rem; line-height: 1.2; }
+            .ng-mobile-bar__txt strong { display: block; color: #38bdf8; font-size: 0.82rem; }
+            .ng-mobile-bar__btn {
+                background: #0052CC;
+                color: #ffffff;
+                font-weight: 700;
+                font-size: 0.8rem;
+                padding: 9px 15px;
+                border-radius: 10px;
+                text-decoration: none;
+                white-space: nowrap;
+            }
+        }
+    </style>
+
     <script>
         try {
             if (localStorage.getItem('ng_theme') === 'dark') {
@@ -1130,8 +1174,12 @@
                             </div>
 
                             <button id="auditSubmitBtn" type="submit" class="w-full py-4 rounded-2xl bg-brand-royal hover:bg-brand-navy text-white font-semibold text-sm sm:text-base transition-colors shadow-lg shadow-brand-royal/20">
-                                Enviar Solicitud de Auditoría
+                                Enviar Solicitud de Auditoría Visual
                             </button>
+                            <p class="ng-trust-micro">
+                                <span>✓ Comparativa visual previa sin compromiso</span>
+                                <span>✓ En coalición llave en mano con <a href="/QuantumBusinessSystems" class="underline hover:text-brand-royal dark:hover:text-brand-cyan">Quantum Business Systems</a></span>
+                            </p>
 
                             <!-- Confirmación Inline (sin alert) -->
                             <div id="formFeedback" class="hidden p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-200 text-sm font-medium"></div>
@@ -1191,6 +1239,15 @@
                 </div>
             </div>
         </div>
+    </div>
+
+    <!-- Barra Móvil Thumb-Zone -->
+    <div class="ng-mobile-bar" aria-label="Acción rápida NextGen Dynamics AI">
+        <div class="ng-mobile-bar__txt">
+            <strong>NextGen Dynamics AI</strong>
+            <span>Activos 8K RAW · Despliegue 72h</span>
+        </div>
+        <a href="#contacto" class="ng-mobile-bar__btn">Solicitar Auditoría</a>
     </div>
 
     <!-- Toast de Notificación Discreto -->

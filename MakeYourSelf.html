@@ -2,1077 +2,708 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#040711" />
-  <title>Make Yourself | +1,000 Cursos y 2 Clases en Vivo por Semana desde $3/mes</title>
-  <meta name="description" content="Plataforma de formación continua 100% automatizada de Kreatek. Accede a más de 1,000 cursos grabados y 2 clases en vivo semanales en Negocios, IA, Marketing, Finanzas y Habilidades Blandas desde $3 USD/mes." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://kreatek.lat/MakeYourSelf" />
-
-  <meta property="og:locale" content="es_LA" />
-  <meta property="og:site_name" content="Make Yourself — Kreatek" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://kreatek.lat/MakeYourSelf" />
-  <meta property="og:title" content="Make Yourself | +1,000 Cursos y 2 Clases en Vivo desde $3/mes" />
-  <meta property="og:description" content="Formación continua de alto volumen en Negocios, Tecnología/IA, Marketing, Finanzas y Habilidades Blandas. Acceso inmediato 24/7." />
-  <meta property="og:image" content="https://kreatek.lat/MakeYourSelf/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Make Yourself | +1,000 Cursos desde $3 USD/mes" />
-  <meta name="twitter:image" content="https://kreatek.lat/MakeYourSelf/og-image.png" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Make Yourself | +1,000 Cursos y 2 Clases en Vivo desde $3 USD/mes — Kreatek</title>
+  <meta name="description" content="Plataforma de formación continua de alto volumen con +1,000 cursos grabados y 2 clases en vivo semanales desde $3 USD/mes (Plan Digital) o $5 USD/mes (Plan Físico). Una empresa de Kreatek." />
+  <meta name="theme-color" content="#050814" />
   <link rel="icon" type="image/png" href="/MakeYourSelf/assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #040711;
-      --bg-surface: #0A1022;
-      --bg-card: #0F172E;
-      --bg-elevated: #141E3A;
-      --cyan: #00E5FF;
-      --blue: #2563EB;
-      --blue-bright: #3B82F6;
-      --violet: #7C3AED;
-      --magenta: #EC4899;
-      --emerald: #10B981;
-      --text: #F8FAFC;
-      --text-soft: #94A3B8;
-      --text-muted: #64748B;
-      --border: rgba(148, 163, 184, 0.16);
-      --border-cyan: rgba(0, 229, 255, 0.34);
-      --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --font-sans: 'Inter', system-ui, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
+      --bg: #050814;
+      --surface: #0A1022;
+      --surface-2: #0F172F;
+      --ink: #F8FAFC;
+      --muted: #94A3B8;
+      --cyan: #06B6D4;
+      --cyan-bright: #22D3EE;
+      --blue: #3B82F6;
+      --border: rgba(56, 189, 248, 0.16);
+      --border-strong: rgba(34, 211, 238, 0.48);
+      --radius-lg: 20px;
+      --radius-md: 14px;
     }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; overflow-x: clip; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: var(--font-sans);
+      margin: 0;
       background: var(--bg);
-      color: var(--text);
-      line-height: 1.58;
-      overflow-x: clip;
-      -webkit-font-smoothing: antialiased;
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: 72px;
     }
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; cursor: pointer; }
-    img { display: block; max-width: 100%; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 18px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
 
-    .tech-grid {
-      background-image:
-        linear-gradient(to right, rgba(0, 229, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(0, 229, 255, 0.04) 1px, transparent 1px);
-      background-size: 40px 40px;
-    }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+    @media (min-width: 768px) { .container { padding: 0 32px; } }
 
     /* Sticky Navbar */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 60;
-      background: rgba(4, 7, 17, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+    .site-header {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(5, 8, 20, 0.9);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
-    .nav-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 72px;
-      gap: 12px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 14px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; color: #FFFFFF; }
     .brand-logo {
-      width: 42px;
-      height: 42px;
-      border-radius: 11px;
-      background: #FFFFFF;
-      padding: 3px;
-      border: 1px solid var(--border-cyan);
-      box-shadow: 0 0 16px rgba(0, 229, 255, 0.2);
-      flex-shrink: 0;
+      width: 44px; height: 44px; border-radius: 12px; background: #FFFFFF; padding: 4px;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      box-shadow: 0 0 18px rgba(6, 182, 212, 0.35);
     }
-    .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
-    .brand-text strong {
-      display: block;
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-    .brand-text span {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--cyan);
-    }
-    .nav-links {
-      display: none;
-      align-items: center;
-      gap: 24px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text-soft);
-    }
-    .nav-links a:hover { color: var(--cyan); }
-    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .brand-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .brand-copy strong { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 0.98rem; line-height: 1.1; }
+    .brand-copy span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--cyan-bright); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2px; }
+
+    .nav-links { display: none; gap: 24px; align-items: center; }
+    @media (min-width: 960px) { .nav-links { display: flex; } }
+    .nav-links a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 0.875rem; transition: color 0.18s; }
+    .nav-links a:hover { color: var(--cyan-bright); }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 20px;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      border: 1px solid transparent;
-      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-      white-space: nowrap;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 0.86rem;
+      border-radius: 12px; padding: 11px 18px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
+      transition: transform 0.16s, background 0.18s, box-shadow 0.18s, border-color 0.18s;
     }
     .btn:active { transform: scale(0.98); }
     .btn-cyan {
-      background: linear-gradient(135deg, var(--cyan) 0%, var(--blue-bright) 100%);
-      color: #030712;
-      box-shadow: 0 10px 26px rgba(0, 229, 255, 0.25);
+      background: linear-gradient(135deg, var(--cyan) 0%, var(--blue) 100%);
+      color: #03101E; font-weight: 800;
+      box-shadow: 0 12px 28px -10px rgba(6, 182, 212, 0.65);
     }
-    .btn-cyan:hover { transform: translateY(-1px); box-shadow: 0 14px 34px rgba(0, 229, 255, 0.36); }
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.04);
-      border-color: rgba(255, 255, 255, 0.16);
-      color: var(--text);
-    }
-    .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
+    .btn-cyan:hover { filter: brightness(1.1); }
+    .btn-ghost { background: rgba(255,255,255,0.04); color: #FFFFFF; border-color: var(--border); }
+    .btn-ghost:hover { border-color: var(--cyan); }
+
     .nav-login { display: none; }
-    .menu-btn {
-      display: inline-flex;
-      width: 42px;
-      height: 42px;
-      align-items: center;
-      justify-content: center;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg-card);
-      color: var(--text);
+    @media (min-width: 640px) { .nav-login { display: inline-flex; } }
+
+    .mobile-menu-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface); color: #FFFFFF; cursor: pointer;
     }
-    .mobile-drawer {
-      display: none;
-      flex-direction: column;
-      gap: 10px;
-      padding: 16px 18px 20px;
-      background: var(--bg-surface);
-      border-bottom: 1px solid var(--border);
-    }
-    .mobile-drawer.open { display: flex; }
-    .mobile-drawer a { padding: 10px 12px; border-radius: 10px; font-weight: 600; color: var(--text-soft); }
-    .mobile-drawer a:hover { background: var(--bg-card); color: var(--cyan); }
+    @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
+    .mobile-drawer { display: none; background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid rgba(255,255,255,0.08); text-decoration: none; color: #FFFFFF; font-weight: 600; }
 
     /* Hero */
     .hero {
-      padding: 42px 0 64px;
+      padding: 40px 0 64px;
+      border-bottom: 1px solid var(--border);
       background:
-        radial-gradient(circle at 82% 14%, rgba(0, 229, 255, 0.14) 0%, transparent 44%),
-        radial-gradient(circle at 14% 78%, rgba(37, 99, 235, 0.18) 0%, transparent 48%),
+        radial-gradient(circle at 80% 18%, rgba(6, 182, 212, 0.18), transparent 40%),
+        radial-gradient(circle at 12% 72%, rgba(59, 130, 246, 0.14), transparent 42%),
         var(--bg);
-      border-bottom: 1px solid var(--border);
     }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
-    .tech-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--cyan);
-      background: rgba(0, 229, 255, 0.08);
-      border: 1px solid var(--border-cyan);
-      padding: 6px 13px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-    .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 10px var(--emerald); }
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4.6vw, 3.45rem);
-      font-weight: 800;
-      line-height: 1.07;
-      letter-spacing: -0.03em;
-      margin-bottom: 16px;
-    }
-    .accent-cyan {
-      background: linear-gradient(120deg, #00E5FF 0%, #60A5FA 55%, #C084FC 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-    .hero-sub {
-      font-size: 1.03rem;
-      color: var(--text-soft);
-      max-width: 590px;
-      margin-bottom: 24px;
-    }
-    .hero-ctas { display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; }
-    .hero-ctas .btn { width: 100%; padding: 14px 22px; }
-    .hero-kpis {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      max-width: 560px;
-    }
-    .kpi-mono {
-      font-family: var(--font-mono);
-      font-size: clamp(1.1rem, 2.4vw, 1.48rem);
-      font-weight: 800;
-      color: #FFFFFF;
-    }
-    .kpi-lbl { font-size: 0.75rem; color: var(--text-soft); margin-top: 2px; }
+    @media (min-width: 960px) { .hero { padding: 64px 0 88px; } }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 38px; align-items: center; }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.08fr 0.92fr; gap: 48px; } }
 
-    /* Hero Platform Preview Card */
-    .preview-shell {
-      background: linear-gradient(180deg, rgba(15, 23, 46, 0.96) 0%, rgba(9, 14, 30, 0.98) 100%);
-      border: 1px solid rgba(0, 229, 255, 0.28);
-      border-radius: 24px;
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: rgba(6, 182, 212, 0.12); border: 1px solid rgba(34, 211, 238, 0.35);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; color: var(--cyan-bright);
+    }
+    h1.hero-title {
+      font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+      font-size: clamp(2.25rem, 4.9vw, 3.8rem); line-height: 1.05; letter-spacing: -0.03em; margin: 18px 0 18px;
+    }
+    h1.hero-title span {
+      background: linear-gradient(90deg, var(--cyan-bright), #60A5FA);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-lead { color: #CBD5E1; font-size: clamp(1rem, 1.35vw, 1.12rem); max-width: 58ch; margin: 0 0 24px; }
+    .hero-cta-row { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+    @media (min-width: 560px) { .hero-cta-row { flex-direction: row; flex-wrap: wrap; } }
+    .hero-cta-row .btn { padding: 14px 24px; font-size: 0.94rem; }
+
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 22px; border-top: 1px solid var(--border); }
+    .stat-num { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: clamp(1.15rem, 2.2vw, 1.65rem); color: var(--cyan-bright); }
+    .stat-lbl { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+
+    /* Interactive Platform Terminal */
+    .terminal {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
       padding: 20px;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 28px 64px -20px rgba(6, 182, 212, 0.25);
     }
-    .preview-topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-      gap: 10px;
+    .terminal-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 14px; border-bottom: 1px solid var(--border);
     }
-    .preview-badge {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(16, 185, 129, 0.4);
-      color: #6EE7B7;
-    }
-    .preview-screen {
+    .countdown-box {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.14), rgba(59, 130, 246, 0.14));
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      border-radius: 14px;
+      padding: 14px 16px;
       margin: 16px 0;
-      border-radius: 16px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 16px;
-      display: grid;
-      gap: 14px;
     }
-    .preview-brand-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px;
+    .term-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 14px; }
+    .term-tab {
+      border: 1px solid var(--border); background: rgba(255,255,255,0.03); color: var(--muted);
+      padding: 9px; border-radius: 10px; font-family: inherit; font-weight: 700; font-size: 0.78rem; cursor: pointer;
     }
-    .preview-brand-logo {
-      width: 54px;
-      height: 54px;
-      border-radius: 11px;
-      background: #FFFFFF;
-      padding: 5px;
-      flex-shrink: 0;
+    .term-tab.is-active { background: var(--cyan); color: #04101E; border-color: var(--cyan); }
+    .term-list { display: flex; flex-direction: column; gap: 8px; }
+    .term-item {
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 11px; padding: 11px 13px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 0.84rem;
     }
-    .preview-brand-logo img { width: 100%; height: 100%; object-fit: contain; }
-    .countdown-pill {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      background: rgba(37, 99, 235, 0.16);
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 0.78rem;
-    }
-    .countdown-mono { font-family: var(--font-mono); color: var(--cyan); font-weight: 700; }
-    .mini-courses { display: grid; gap: 8px; }
-    .mini-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      border-radius: 10px;
-      padding: 9px 11px;
-      font-size: 0.8rem;
-    }
-    .mini-tag { font-family: var(--font-mono); font-size: 0.66rem; color: var(--cyan); white-space: nowrap; }
 
     /* Sections */
-    .section { padding: 64px 0; border-bottom: 1px solid var(--border); }
-    .section-alt { background: var(--bg-surface); }
-    .section-head { max-width: 720px; margin-bottom: 34px; }
-    .kicker {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--cyan);
-      display: block;
-      margin-bottom: 8px;
-    }
-    .section-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.65rem, 3.4vw, 2.5rem);
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      margin-bottom: 10px;
-    }
-    .section-sub { color: var(--text-soft); font-size: 0.98rem; }
+    section.band { padding: 66px 0; border-bottom: 1px solid var(--border); }
+    @media (min-width: 960px) { section.band { padding: 86px 0; } }
+    .band-alt { background: var(--surface); }
 
-    /* Benefits 4-grid */
-    .grid-4 { display: grid; grid-template-columns: 1fr; gap: 16px; }
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px;
-      transition: transform 0.18s ease, border-color 0.18s ease;
+    .sec-head { max-width: 740px; margin-bottom: 38px; }
+    .sec-kicker {
+      display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.12em; color: var(--cyan-bright); margin-bottom: 8px;
     }
-    .card:hover { transform: translateY(-3px); border-color: var(--border-cyan); }
-    .card-code {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 700;
-      color: var(--cyan);
-      background: rgba(0, 229, 255, 0.1);
-      padding: 4px 9px;
-      border-radius: 7px;
-      display: inline-block;
-      margin-bottom: 12px;
+    h2.sec-title {
+      font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+      font-size: clamp(1.9rem, 3.8vw, 2.85rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px;
     }
-    .card h3 { font-family: var(--font-display); font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
-    .card p { font-size: 0.88rem; color: var(--text-soft); }
+    .sec-desc { color: var(--muted); margin: 0; font-size: 1rem; }
+
+    /* Value Grid */
+    .val-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .val-card {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 24px;
+    }
+    .val-card h3 { margin: 10px 0 8px; font-size: 1.05rem; }
+    .val-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
 
     /* Catalog Explorer */
-    .explorer-controls {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-      margin-bottom: 24px;
+    .catalog-controls {
+      display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px;
     }
-    .search-wrap { position: relative; max-width: 440px; width: 100%; }
+    @media (min-width: 768px) { .catalog-controls { flex-direction: row; align-items: center; justify-content: space-between; } }
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .cat-pill {
+      border: 1px solid var(--border); background: var(--surface-2); color: #CBD5E1;
+      padding: 8px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; cursor: pointer;
+    }
+    .cat-pill.is-active { background: var(--cyan); color: #04101E; border-color: var(--cyan); }
     .search-input {
-      width: 100%;
-      height: 46px;
-      border-radius: 12px;
-      border: 1px solid rgba(148, 163, 184, 0.25);
-      background: var(--bg-card);
-      color: var(--text);
-      padding: 0 16px;
-      font-size: 0.92rem;
+      width: 100%; max-width: 320px; padding: 11px 14px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--bg); color: #FFFFFF; font-family: inherit;
     }
-    .search-input:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.14); }
-    .cat-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-    .cat-tab {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 13px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg-card);
-      color: var(--text-soft);
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-    .cat-tab .cnt { font-family: var(--font-mono); font-size: 0.72rem; opacity: 0.8; }
-    .cat-tab.active {
-      background: rgba(0, 229, 255, 0.14);
-      border-color: var(--cyan);
-      color: #FFFFFF;
-    }
+    .search-input:focus { outline: none; border-color: var(--cyan); }
 
-    .course-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
     .course-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-      transition: transform 0.18s ease, border-color 0.18s ease;
+      background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
+      display: flex; flex-direction: column; justify-content: space-between; transition: border-color 0.2s, transform 0.2s;
     }
-    .course-card:hover { transform: translateY(-3px); border-color: var(--border-cyan); }
-    .course-meta-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .cat-badge {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 6px;
-      background: rgba(37, 99, 235, 0.2);
-      color: #93C5FD;
-    }
-    .tag-mono { font-family: var(--font-mono); font-size: 0.68rem; color: var(--cyan); font-weight: 700; }
-    .course-card h3 { font-family: var(--font-display); font-size: 1.02rem; line-height: 1.28; margin-bottom: 6px; }
-    .course-card p { font-size: 0.86rem; color: var(--text-soft); }
-    .course-foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-soft);
-    }
+    .course-card:hover { border-color: var(--cyan); transform: translateY(-2px); }
 
     /* Live Classes */
-    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .live-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 820px) { .live-grid { grid-template-columns: 1fr 1fr; } }
     .live-card {
-      background: linear-gradient(145deg, var(--bg-card) 0%, #091229 100%);
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      border-radius: 20px;
-      padding: 24px;
-    }
-    .live-day {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #6EE7B7;
-      background: rgba(16, 185, 129, 0.14);
-      padding: 5px 10px;
-      border-radius: 999px;
-      margin-bottom: 12px;
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px;
     }
 
     /* Pricing */
-    .pricing-grid { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 960px; margin: 0 auto; }
+    .pricing-grid { display: grid; grid-template-columns: 1fr; gap: 22px; max-width: 920px; margin: 0 auto; }
+    @media (min-width: 820px) { .pricing-grid { grid-template-columns: 1fr 1fr; } }
     .plan-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 30px;
+      display: flex; flex-direction: column; justify-content: space-between;
     }
-    .plan-card.featured {
-      background: linear-gradient(170deg, #101A3B 0%, #090E20 100%);
-      border: 1.5px solid var(--cyan);
-      box-shadow: 0 24px 60px rgba(0, 229, 255, 0.14);
+    .plan-card.is-upsell {
+      background: linear-gradient(160deg, #0D1936 0%, #071024 100%);
+      border: 2px solid var(--cyan-bright);
+      box-shadow: 0 24px 60px -24px rgba(6, 182, 212, 0.45);
     }
-    .price-row { display: flex; align-items: baseline; gap: 6px; margin: 14px 0; }
-    .price-num { font-family: var(--font-mono); font-size: 2.8rem; font-weight: 800; color: #FFFFFF; line-height: 1; }
-    .price-unit { font-family: var(--font-mono); font-size: 0.85rem; color: var(--cyan); }
-    .plan-features { list-style: none; display: grid; gap: 10px; font-size: 0.9rem; color: #CBD5E1; }
-    .plan-features li { display: flex; gap: 10px; align-items: flex-start; }
-    .chk { color: var(--cyan); font-weight: 800; }
-    .pay-badges {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 24px;
-    }
-    .pay-chip {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      color: var(--text-soft);
-    }
+    .plan-price { font-family: 'Space Grotesk', sans-serif; font-size: 3rem; font-weight: 700; line-height: 1; margin: 12px 0; }
+    .plan-list { list-style: none; padding: 0; margin: 18px 0 24px; }
+    .plan-list li { display: flex; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.92rem; color: #E2E8F0; }
 
-    /* FAQ */
-    .faq-list { display: grid; gap: 12px; max-width: 840px; margin: 0 auto; }
+    /* FAQ Accordion */
+    .faq-list { max-width: 820px; display: flex; flex-direction: column; gap: 12px; }
     .faq-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      overflow: hidden;
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
     }
     .faq-q {
-      width: 100%;
-      text-align: left;
-      background: transparent;
-      border: none;
-      color: var(--text);
-      padding: 18px 20px;
-      font-size: 0.96rem;
-      font-weight: 700;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      width: 100%; text-align: left; background: none; border: none; color: #FFFFFF;
+      padding: 18px 20px; font-family: inherit; font-weight: 700; font-size: 0.96rem;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer;
     }
-    .faq-q span.icon { font-family: var(--font-mono); color: var(--cyan); font-size: 1.15rem; }
-    .faq-a {
-      display: none;
-      padding: 0 20px 18px;
-      font-size: 0.9rem;
-      color: var(--text-soft);
-    }
-    .faq-item.open .faq-a { display: block; }
-    .faq-item.open { border-color: var(--border-cyan); }
+    .faq-a { display: none; padding: 0 20px 18px; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
+    .faq-item.is-open .faq-a { display: block; }
 
-    /* Modal */
+    /* Modal Preview */
     .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 90;
-      background: rgba(2, 6, 23, 0.82);
-      backdrop-filter: blur(8px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
+      display: none; position: fixed; inset: 0; z-index: 80; background: rgba(2, 6, 23, 0.8);
+      backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 20px;
     }
-    .modal-backdrop.open { display: flex; }
-    .modal-box {
-      width: min(560px, 100%);
-      max-height: 88dvh;
-      overflow-y: auto;
-      background: var(--bg-card);
-      border: 1px solid var(--border-cyan);
-      border-radius: 22px;
-      padding: 24px;
+    .modal-backdrop.is-open { display: flex; }
+    .modal-card {
+      background: var(--surface); border: 1px solid var(--border-strong); border-radius: 20px;
+      max-width: 560px; width: 100%; padding: 26px;
     }
 
-    /* Footer */
-    .footer { background: #02040B; color: var(--text-soft); padding: 44px 0; }
-    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.84rem; }
-    .footer-links a:hover, .footer-links button:hover { color: var(--cyan); }
+    footer { background: #03050D; color: var(--muted); padding: 40px 0; }
+    .footer-inner { display: flex; flex-direction: column; gap: 20px; justify-content: space-between; }
+    @media (min-width: 820px) { .footer-inner { flex-direction: row; align-items: center; } }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.85rem; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--cyan-bright); }
     .kreatek-seal {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.03);
-      color: #CBD5E1;
+      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px;
+      border-radius: 10px; background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+      text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600;
     }
-    .kreatek-seal:hover { border-color: var(--cyan); color: #FFFFFF; }
+    .kreatek-seal img { width: 24px; height: 24px; border-radius: 6px; object-fit: cover; }
 
-    @media (min-width: 640px) {
-      .hero-ctas { flex-direction: row; }
-      .hero-ctas .btn { width: auto; }
-      .nav-login { display: inline-flex; }
-      .course-grid { grid-template-columns: repeat(2, 1fr); }
+    .mobile-sticky {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
+      background: rgba(5, 8, 20, 0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(34, 211, 238, 0.45);
+      padding: 10px 16px; display: flex; align-items: center; justify-content: space-between;
     }
-    @media (min-width: 768px) {
-      .nav-links { display: flex; }
-      .menu-btn { display: none; }
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
-      .grid-2, .pricing-grid { grid-template-columns: repeat(2, 1fr); }
-      .footer-grid { grid-template-columns: 1.2fr 1fr; align-items: center; }
-    }
-    @media (min-width: 1024px) {
-      .hero { padding: 64px 0 80px; }
-      .hero-grid { grid-template-columns: 1.18fr 0.92fr; gap: 46px; }
-      .grid-4 { grid-template-columns: repeat(4, 1fr); }
-      .course-grid { grid-template-columns: repeat(3, 1fr); }
-    }
+    @media (min-width: 768px) { .mobile-sticky { display: none; } }
+
+    [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="container nav-bar">
-      <a href="/MakeYourSelf" class="brand">
-        <div class="brand-logo">
-          <img src="/MakeYourSelf/assets/logo.png" alt="Logo oficial de Make Yourself" />
-        </div>
-        <div class="brand-text">
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-logo">
+          <img src="/MakeYourSelf/assets/logo.png" alt="Logo oficial Make Yourself" width="36" height="36" />
+        </span>
+        <span class="brand-copy">
           <strong>Make Yourself</strong>
-          <span>PLATAFORMA · KREATEK</span>
-        </div>
+          <span>Academia Continua · Kreatek</span>
+        </span>
       </a>
 
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#catalogo">Cursos</a>
+        <a href="#cursos">Cursos (+1,000)</a>
         <a href="#en-vivo">Clases en Vivo</a>
-        <a href="#planes">Planes</a>
+        <a href="#planes">Planes ($3 / $5)</a>
         <a href="#faq">FAQ</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="/MakeYourSelf/login" class="btn btn-ghost nav-login" style="padding: 9px 14px; font-size: 0.82rem;">Iniciar Sesión</a>
-        <a href="/MakeYourSelf/register" class="btn btn-cyan" style="padding: 9px 15px; font-size: 0.82rem;">Empezar Ahora</a>
-        <button type="button" id="mys-menu-btn" class="menu-btn" aria-label="Abrir menú móvil" aria-expanded="false">☰</button>
+        <a href="/MakeYourSelf/login" class="btn btn-ghost nav-login">Iniciar Sesión</a>
+        <a href="/MakeYourSelf/register?plan=fisico" class="btn btn-cyan">Empezar Ahora</a>
+        <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Menú">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
       </div>
     </div>
 
-    <div id="mys-mobile-drawer" class="mobile-drawer">
-      <a href="#catalogo">Cursos (+1,000)</a>
-      <a href="#en-vivo">Clases en Vivo (2/semana)</a>
-      <a href="#planes">Planes ($3 y $5/mes)</a>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="#cursos">Explorar +1,000 Cursos</a>
+      <a href="#en-vivo">2 Clases en Vivo / Semana</a>
+      <a href="#planes">Plan Digital ($3) &amp; Físico ($5)</a>
       <a href="#faq">Preguntas Frecuentes</a>
-      <a href="/MakeYourSelf/login" style="color: var(--cyan);">Iniciar Sesión →</a>
-      <a href="/MakeYourSelf/dashboard">Ir a Área de Miembros →</a>
+      <a href="/MakeYourSelf/login">Iniciar Sesión en Área de Miembros</a>
+      <a href="/MakeYourSelf/register" style="color: var(--cyan-bright);">Crear Cuenta y Activar Acceso →</a>
     </div>
   </header>
 
   <main>
     <!-- HERO -->
-    <section class="hero tech-grid">
+    <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="tech-pill">
-            <span class="live-dot"></span>
-            <span>+1,000 CURSOS · 2 CLASES EN VIVO / SEMANA · DESDE $3 USD/MES</span>
-          </div>
-          <h1>Aprende sin límites con <span class="accent-cyan">+1,000 cursos y 2 clases en vivo cada semana</span> desde $3/mes.</h1>
-          <p class="hero-sub">
-            <strong>Make Yourself</strong> democratiza la formación práctica en Negocios, Tecnología e IA, Marketing, Finanzas y Habilidades Blandas. Regístrate en minutos, activa tu acceso automático y estudia desde tu teléfono o computadora sin contratos forzosos.
+          <span class="hero-pill">● ACCESO AUTOSERVICIO &lt;60s · DESDE $3 USD/MES</span>
+          <h1 class="hero-title">
+            +1,000 cursos grabados y <span>2 clases en vivo cada semana</span> desde $3 USD al mes.
+          </h1>
+          <p class="hero-lead">
+            <strong>Make Yourself</strong> democratiza tu crecimiento profesional y personal sin pagar $297 USD por un curso suelto. Registro 100% automatizado con acceso inmediato las 24 horas en web y móvil.
           </p>
-          <div class="hero-ctas">
-            <a href="/MakeYourSelf/register?plan=digital" class="btn btn-cyan">Empezar Ahora desde $3/mes →</a>
-            <a href="#catalogo" class="btn btn-ghost">Explorar Catálogo de Cursos</a>
+
+          <div class="hero-cta-row">
+            <a href="/MakeYourSelf/register?plan=fisico" class="btn btn-cyan">Activar Membresía ($3 Digital · $5 Físico)</a>
+            <a href="#cursos" class="btn btn-ghost">Explorar Catálogo de Muestra</a>
           </div>
-          <div class="hero-kpis">
+
+          <div class="hero-stats tabular">
             <div>
-              <div class="kpi-mono">+1,000</div>
-              <div class="kpi-lbl">Cursos grabados 24/7</div>
+              <div class="stat-num">+1,000</div>
+              <div class="stat-lbl">Cursos en biblioteca bajo demanda</div>
             </div>
             <div>
-              <div class="kpi-mono">2 / sem</div>
-              <div class="kpi-lbl">Clases en vivo + replay</div>
+              <div class="stat-num">2 / Sem</div>
+              <div class="stat-lbl">Sesiones interactivas en vivo + replay</div>
             </div>
             <div>
-              <div class="kpi-mono">$3 USD</div>
-              <div class="kpi-lbl">Suscripción mensual</div>
+              <div class="stat-num">$3 / mes</div>
+              <div class="stat-lbl">Sin contratos forzosos ni intervención manual</div>
             </div>
           </div>
         </div>
 
-        <!-- Vista previa visual de plataforma -->
-        <aside class="preview-shell" aria-label="Vista previa de plataforma Make Yourself">
-          <div class="preview-topbar">
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-soft);">APP.MAKEYOURSELF // DASHBOARD</span>
-            <span class="preview-badge">AUTOSERVICIO 24/7</span>
+        <!-- LIVE PLATFORM TERMINAL HERO ARTIFACT -->
+        <aside class="terminal" aria-label="Vista en tiempo real de la plataforma Make Yourself">
+          <div class="terminal-top">
+            <span class="font-mono" style="font-size: 0.72rem; color: var(--cyan-bright); font-weight: 700;">PLATAFORMA ACTIVA // MEMBER OS</span>
+            <span class="font-mono" style="font-size: 0.68rem; color: #34D399;">● 24/7 ONLINE</span>
           </div>
-          <div class="preview-screen">
-            <div class="preview-brand-row">
-              <div class="preview-brand-logo">
-                <img src="/MakeYourSelf/assets/logo.png" alt="Cresta Make Yourself" />
-              </div>
-              <div>
-                <strong style="font-family: var(--font-display); font-size: 0.96rem; display: block;">Biblioteca Continua Make Yourself</strong>
-                <span style="font-size: 0.78rem; color: var(--text-soft);">Acceso instantáneo tras confirmación de pago</span>
-              </div>
-            </div>
 
-            <div class="countdown-pill">
-              <span><strong>Próxima Clase en Vivo</strong> (Q&amp;A)</span>
-              <span class="countdown-mono" id="hero-countdown">Cargando...</span>
+          <div class="countdown-box tabular">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+              <span class="font-mono" style="font-size: 0.7rem; color: var(--cyan-bright); font-weight: 700;">PRÓXIMA CLASE EN VIVO (MARTES / JUEVES)</span>
             </div>
-
-            <div class="mini-courses">
-              <div class="mini-row">
-                <span>Prompt Engineering e IA Práctica</span>
-                <span class="mini-tag">12 lecciones</span>
-              </div>
-              <div class="mini-row">
-                <span>Negocios Digitales Solopreneur</span>
-                <span class="mini-tag">11 lecciones</span>
-              </div>
-              <div class="mini-row">
-                <span>Contenido 9:16 que Convierte</span>
-                <span class="mini-tag">11 lecciones</span>
-              </div>
-            </div>
+            <div id="heroCountdown" class="font-mono" style="font-size: 1.45rem; font-weight: 700; margin-top: 6px; color: #FFFFFF;">00d : 00h : 00m : 00s</div>
+            <div style="font-size: 0.78rem; color: #CBD5E1; margin-top: 4px;">Incluida en Plan Digital ($3/mes) y Plan Físico ($5/mes)</div>
           </div>
-          <a href="/MakeYourSelf/dashboard" class="btn btn-ghost" style="width: 100%; font-size: 0.84rem;">
-            Ver Vista Previa del Dashboard de Miembros ↗
-          </a>
+
+          <div class="term-tabs">
+            <button type="button" class="term-tab is-active" data-term="routes">5 Rutas Activas</button>
+            <button type="button" class="term-tab" data-term="anchor">Vs Cursos Sueltos</button>
+          </div>
+
+          <div class="term-list" id="termBody">
+            <div class="term-item"><span><strong>Negocios &amp; Sistemas</strong></span><span class="font-mono" style="color: var(--cyan-bright);">240 cursos</span></div>
+            <div class="term-item"><span><strong>Tecnología / IA Práctica</strong></span><span class="font-mono" style="color: var(--cyan-bright);">260 cursos</span></div>
+            <div class="term-item"><span><strong>Marketing &amp; Finanzas</strong></span><span class="font-mono" style="color: var(--cyan-bright);">360 cursos</span></div>
+            <div class="term-item"><span><strong>Habilidades Blandas</strong></span><span class="font-mono" style="color: var(--cyan-bright);">180 cursos</span></div>
+          </div>
         </aside>
       </div>
     </section>
 
-    <!-- PROPUESTA DE VALOR -->
-    <section class="section">
+    <!-- BENEFICIOS -->
+    <section class="band band-alt">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker">// Propuesta de Valor</span>
-          <h2 class="section-title">Educación de alto volumen diseñada para ejecutar, no para coleccionar títulos</h2>
-          <p class="section-sub">Todo lo que necesitas para formarte en habilidades demandadas hoy sin pagar cientos de dólares por cursos sueltos.</p>
+        <div class="sec-head" data-reveal>
+          <span class="sec-kicker">Propuesta de Valor Automatizada</span>
+          <h2 class="sec-title">Formación continua diseñada para aprender y aplicar sin fricción</h2>
+          <p class="sec-desc">Arquitectura 100% autoservicio desde el registro y pago hasta el ingreso al catálogo de miembros.</p>
         </div>
-
-        <div class="grid-4">
-          <article class="card">
-            <span class="card-code">01 · +1,000 CURSOS</span>
-            <h3>Biblioteca Masiva On-Demand</h3>
-            <p>Accede a más de mil cursos grabados y organizados por habilidad para avanzar a tu ritmo desde cualquier horario.</p>
+        <div class="val-grid">
+          <article class="val-card" data-reveal>
+            <span class="font-mono" style="color: var(--cyan-bright); font-size: 0.75rem; font-weight: 700;">01 // VOLUMEN REAL</span>
+            <h3>Biblioteca +1,000 Cursos</h3>
+            <p>Negocios, Tecnología/IA, Marketing, Habilidades Blandas y Finanzas accesibles bajo una sola membresía.</p>
           </article>
-          <article class="card">
-            <span class="card-code">02 · 2 EN VIVO / SEMANA</span>
-            <h3>Aprendizaje en Tiempo Real</h3>
-            <p>Dos sesiones interactivas cada semana para resolver dudas actuales, aplicar herramientas nuevas y ver replays guardados.</p>
+          <article class="val-card" data-reveal>
+            <span class="font-mono" style="color: var(--cyan-bright); font-size: 0.75rem; font-weight: 700;">02 // TIEMPO REAL</span>
+            <h3>2 Clases en Vivo por Semana</h3>
+            <p>Martes y jueves con preguntas directas, análisis práctico y grabación disponible al instante en tu panel.</p>
           </article>
-          <article class="card">
-            <span class="card-code">03 · DESDE $3/MES</span>
-            <h3>Acceso Libre Sin Ataduras</h3>
-            <p>Suscripción mensual ultra accesible ($3 Digital o $5 Físico). Renueva mes a mes o cancela con un clic cuando decidas.</p>
+          <article class="val-card" data-reveal>
+            <span class="font-mono" style="color: var(--cyan-bright); font-size: 0.75rem; font-weight: 700;">03 // ACCESO INMEDIATO</span>
+            <h3>100% Autoservicio 24/7</h3>
+            <p>Eliges plan, pagas con pasarela automatizada y desbloqueas el área de miembros en segundos.</p>
           </article>
-          <article class="card">
-            <span class="card-code">04 · AUTOSERVICIO</span>
-            <h3>Activación Automática 9:16</h3>
-            <p>Flujo optimizado para tu celular: eliges tu plan, realizas el pago y entras de inmediato a tu panel sin intervención manual.</p>
+          <article class="val-card" data-reveal>
+            <span class="font-mono" style="color: var(--cyan-bright); font-size: 0.75rem; font-weight: 700;">04 // MULTIPLATAFORMA</span>
+            <h3>Mobile-First 9:16 &amp; Desktop</h3>
+            <p>Aprende desde el teléfono o computadora a tu ritmo y sin contratos de permanencia obligatorios.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- EXPLORADOR DE CATÁLOGO -->
-    <section id="catalogo" class="section section-alt">
+    <!-- CATÁLOGO EXPLORER -->
+    <section id="cursos" class="band">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker">// Explorador de Biblioteca (+1,040 Indexados)</span>
-          <h2 class="section-title">Explora muestras reales de nuestras 5 áreas principales</h2>
-          <p class="section-sub">Filtra por categoría o busca un tema específico para ver lecciones y módulos disponibles dentro de tu suscripción.</p>
+        <div class="sec-head" data-reveal>
+          <span class="sec-kicker">Explorador de Contenidos</span>
+          <h2 class="sec-title">Explora rutas de estudio incluidas desde el primer día</h2>
+          <p class="sec-desc">Filtra por categoría o busca por palabra clave dentro de la muestra activa de la biblioteca.</p>
         </div>
 
-        <div class="explorer-controls">
-          <div class="search-wrap">
-            <input id="cat-search" type="search" class="search-input" placeholder="Buscar por tema (ej. IA, WhatsApp, Finanzas, Meta Ads)..." aria-label="Buscar cursos" />
+        <div class="catalog-controls" data-reveal>
+          <div class="cat-pills" id="catPills">
+            <button type="button" class="cat-pill is-active" data-cat="all">Todos</button>
+            <button type="button" class="cat-pill" data-cat="Negocios">Negocios</button>
+            <button type="button" class="cat-pill" data-cat="Tecnología / IA">Tecnología / IA</button>
+            <button type="button" class="cat-pill" data-cat="Marketing">Marketing</button>
+            <button type="button" class="cat-pill" data-cat="Habilidades Blandas">Habilidades Blandas</button>
+            <button type="button" class="cat-pill" data-cat="Finanzas">Finanzas</button>
           </div>
-          <div class="cat-tabs" id="cat-tabs" role="tablist" aria-label="Categorías de cursos">
-            <button type="button" class="cat-tab active" data-cat="Todas">Todas <span class="cnt">+1,040</span></button>
-            <button type="button" class="cat-tab" data-cat="Negocios">Negocios <span class="cnt">240</span></button>
-            <button type="button" class="cat-tab" data-cat="Tecnología / IA">Tecnología / IA <span class="cnt">260</span></button>
-            <button type="button" class="cat-tab" data-cat="Marketing">Marketing <span class="cnt">210</span></button>
-            <button type="button" class="cat-tab" data-cat="Habilidades Blandas">Habilidades Blandas <span class="cnt">180</span></button>
-            <button type="button" class="cat-tab" data-cat="Finanzas">Finanzas <span class="cnt">150</span></button>
-          </div>
+          <input id="courseSearch" type="search" class="search-input" placeholder="Buscar curso o tema (ej. IA, ventas)..." aria-label="Buscar curso" />
         </div>
 
-        <div class="course-grid" id="catalog-grid"></div>
-        <p id="catalog-empty" style="display: none; text-align: center; padding: 32px; color: var(--text-soft);">No encontramos cursos de muestra con ese filtro. Prueba otra palabra clave.</p>
+        <div class="courses-grid" id="coursesGrid"></div>
       </div>
     </section>
 
     <!-- CLASES EN VIVO -->
-    <section id="en-vivo" class="section tech-grid">
+    <section id="en-vivo" class="band band-alt">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker">// Formación en Directo Semanal</span>
-          <h2 class="section-title">2 clases en vivo cada semana para actualizar tu ejecución</h2>
-          <p class="section-sub">Además de la biblioteca grabada, nos conectamos dos veces por semana en vivo con espacio directo de preguntas y grabaciones automáticas para quienes no puedan asistir a la hora exacta.</p>
+        <div class="sec-head" data-reveal>
+          <span class="sec-kicker">Agenda Semanal en Directo</span>
+          <h2 class="sec-title">Acompañamiento semanal en vivo para mantener ritmo de ejecución</h2>
+          <p class="sec-desc">Dos sesiones fijas cada semana incluidas en tu suscripción mensual, más biblioteca histórica de grabaciones.</p>
         </div>
-
-        <div class="grid-2" id="live-classes-grid"></div>
+        <div class="live-grid" id="liveGrid"></div>
       </div>
     </section>
 
-    <!-- PRICING -->
-    <section id="planes" class="section section-alt">
+    <!-- PLANES DE SUSCRIPCIÓN -->
+    <section id="planes" class="band">
       <div class="container">
-        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
-          <span class="kicker">// Membresía Mensual Sin Contratos</span>
-          <h2 class="section-title">Elige tu plan e inicia hoy mismo</h2>
-          <p class="section-sub">Cobro mensual transparente sin permanencia mínima. Acceso inmediato al completar tu registro.</p>
+        <div class="sec-head" style="margin-left: auto; margin-right: auto; text-align: center;" data-reveal>
+          <span class="sec-kicker">Membresía Transparente</span>
+          <h2 class="sec-title">Elige tu modalidad y empieza hoy</h2>
+          <p class="sec-desc">Cobro mensual recurrente sin contratos forzosos. Cancela desde tu panel en cualquier momento. Pasarelas preparadas: Stripe, PayPal, Binance Pay y Pago Móvil.</p>
         </div>
 
         <div class="pricing-grid">
-          <article class="plan-card">
+          <article class="plan-card" data-reveal>
             <div>
-              <span class="tag-mono">PLAN DIGITAL</span>
-              <h3 style="font-family: var(--font-display); font-size: 1.45rem; margin-top: 6px;">Acceso Digital Completo</h3>
-              <p style="font-size: 0.9rem; color: var(--text-soft); margin-top: 4px;">Ideal para estudiar desde tu móvil o PC sin costos de envío.</p>
-              <div class="price-row">
-                <span class="price-num">$3</span>
-                <span class="price-unit">USD / mes</span>
-              </div>
-              <ul class="plan-features">
-                <li><span class="chk">✓</span><span>Acceso ilimitado a +1,000 cursos grabados 24/7.</span></li>
-                <li><span class="chk">✓</span><span>Entrada a las 2 clases en vivo cada semana + replays.</span></li>
-                <li><span class="chk">✓</span><span>Buscador inteligente por categorías y avance guardado.</span></li>
-                <li><span class="chk">✓</span><span>Comunidad privada de suscriptores y cancelación libre.</span></li>
+              <span class="font-mono" style="font-size: 0.72rem; color: var(--muted); font-weight: 700;">PLAN DIGITAL</span>
+              <div class="plan-price tabular">$3 <span style="font-size: 1rem; color: var(--muted); font-family: 'Plus Jakarta Sans', sans-serif;">USD / mes</span></div>
+              <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">Acceso completo digital e inmediato desde cualquier dispositivo.</p>
+              <ul class="plan-list">
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Biblioteca completa de +1,000 cursos grabados</span></li>
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Acceso en vivo a las 2 clases semanales + replays</span></li>
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Certificados digitales verificables de finalización</span></li>
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Activación instantánea 100% automatizada</span></li>
               </ul>
             </div>
-            <a href="/MakeYourSelf/register?plan=digital" class="btn btn-ghost" style="width: 100%; border-color: var(--cyan); color: var(--cyan);">
-              Elegir Plan Digital ($3/mes) →
-            </a>
+            <a href="/MakeYourSelf/register?plan=digital" class="btn btn-ghost" style="width: 100%; padding: 14px;">Suscribirme al Plan Digital ($3/mes)</a>
           </article>
 
-          <article class="plan-card featured">
+          <article class="plan-card is-upsell" data-reveal>
             <div>
-              <span class="preview-badge" style="display: inline-block; margin-bottom: 10px;">UPSELL RECOMENDADO · BENEFICIO FÍSICO</span>
-              <h3 style="font-family: var(--font-display); font-size: 1.45rem;">Plan Físico + Digital</h3>
-              <p style="font-size: 0.9rem; color: var(--text-soft); margin-top: 4px;">Toda la plataforma digital más respaldo tangible mensual.</p>
-              <div class="price-row">
-                <span class="price-num">$5</span>
-                <span class="price-unit">USD / mes</span>
-              </div>
-              <ul class="plan-features">
-                <li><span class="chk">✓</span><span>Todo lo incluido en el <strong>Plan Digital ($3/mes)</strong>.</span></li>
-                <li><span class="chk">✓</span><span><strong>Beneficio Físico:</strong> Kit de implementación / cuadernillo impreso de seguimiento + certificado físico verificable *(personalizable por cohorte o acceso presencial)*.</span></li>
-                <li><span class="chk">✓</span><span>Prioridad en preguntas durante las sesiones semanales en vivo.</span></li>
-                <li><span class="chk">✓</span><span>Renovación mensual flexible sin penalizaciones.</span></li>
+              <span class="font-mono" style="font-size: 0.72rem; color: var(--cyan-bright); font-weight: 700;">★ PLAN FÍSICO · KIT + ACCESO TOTAL</span>
+              <div class="plan-price tabular">$5 <span style="font-size: 1rem; color: #CBD5E1; font-family: 'Plus Jakarta Sans', sans-serif;">USD / mes</span></div>
+              <p style="margin: 0; font-size: 0.9rem; color: #CBD5E1;">Todo el ecosistema digital más material físico y respaldo tangible.</p>
+              <ul class="plan-list">
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Todo lo incluido en el Plan Digital (+1,000 cursos + en vivo)</span></li>
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Cuaderno operativo impreso y kit de seguimiento físico</span></li>
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Credencial de miembro físico y certificado físico impreso</span></li>
+                <li><strong style="color: var(--cyan-bright);">✓</strong><span>Prioridad en entregas, sorteos y sesiones presenciales</span></li>
               </ul>
             </div>
-            <a href="/MakeYourSelf/register?plan=fisico" class="btn btn-cyan" style="width: 100%;">
-              Elegir Plan Físico ($5/mes) →
-            </a>
+            <a href="/MakeYourSelf/register?plan=fisico" class="btn btn-cyan" style="width: 100%; padding: 14px;">Activar Plan Físico ($5/mes)</a>
           </article>
-        </div>
-
-        <div class="pay-badges" aria-label="Pasarelas preparadas">
-          <span class="pay-chip">Stripe (Tarjetas)</span>
-          <span class="pay-chip">PayPal Suscripción</span>
-          <span class="pay-chip">Binance Pay (USDT)</span>
-          <span class="pay-chip">Pago Móvil Automatizado</span>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="section">
+    <section id="faq" class="band band-alt">
       <div class="container">
-        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
-          <span class="kicker">// Preguntas Frecuentes</span>
-          <h2 class="section-title">Resolvemos tus dudas antes de entrar</h2>
+        <div class="sec-head" data-reveal>
+          <span class="sec-kicker">Preguntas Frecuentes</span>
+          <h2 class="sec-title">Todo claro antes de suscribirte</h2>
         </div>
 
-        <div class="faq-list" id="faq-list">
-          <div class="faq-item open">
-            <button type="button" class="faq-q" aria-expanded="true">
-              <span>¿Cómo funciona el cobro mensual y cómo puedo cancelar?</span>
-              <span class="icon">−</span>
-            </button>
-            <div class="faq-a">
-              El cobro se realiza mes a mes ($3 USD en Plan Digital o $5 USD en Plan Físico) sin contratos de permanencia. Puedes pausar o cancelar directamente desde la sección de Suscripción dentro de tu área de miembros antes de tu próxima fecha de corte.
-            </div>
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-q"><span>¿Cómo obtengo acceso después de suscribirme?</span><span>+</span></button>
+            <div class="faq-a">El flujo es 100% automatizado: creas tu cuenta en <a href="/MakeYourSelf/register" style="color: var(--cyan-bright);">/MakeYourSelf/register</a>, seleccionas tu plan ($3 o $5 USD) y método de pago, e ingresas de inmediato al área de miembros con buscador de cursos y cuenta regresiva a la próxima clase en vivo.</div>
           </div>
           <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
-              <span>¿Qué métodos de pago puedo usar para activar mi cuenta?</span>
-              <span class="icon">+</span>
-            </button>
-            <div class="faq-a">
-              La arquitectura de checkout está preparada para operar con tarjetas internacionales vía Stripe, PayPal, Binance Pay en USDT y conciliación automatizada de Pago Móvil para Venezuela.
-            </div>
+            <button type="button" class="faq-q"><span>¿Qué diferencia exacta hay entre el Plan Digital ($3) y el Plan Físico ($5)?</span><span>+</span></button>
+            <div class="faq-a">El Plan Digital ($3 USD/mes) otorga acceso total online a los +1,000 cursos grabados y las 2 clases semanales en directo. El Plan Físico ($5 USD/mes) suma kit de estudio impreso, cuaderno de trabajo, credencial y certificado físico.</div>
           </div>
           <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
-              <span>¿Cómo entro a las 2 clases en vivo semanales si no puedo conectarme a la hora?</span>
-              <span class="icon">+</span>
-            </button>
-            <div class="faq-a">
-              Dentro de tu dashboard verás el banner permanente con la cuenta regresiva y el botón directo de ingreso a la sala. Si no puedes asistir en tiempo real, cada clase queda disponible en grabación dentro de la plataforma.
-            </div>
+            <button type="button" class="faq-q"><span>¿Qué métodos de pago soportan y puedo cancelar cuando quiera?</span><span>+</span></button>
+            <div class="faq-a">La arquitectura soporta Stripe, PayPal, Binance Pay y Pago Móvil automatizado. No existen contratos de permanencia ni penalizaciones por cancelar desde tu panel de suscriptor.</div>
           </div>
           <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
-              <span>¿Cuál es la diferencia entre el Plan Digital ($3) y el Plan Físico ($5)?</span>
-              <span class="icon">+</span>
-            </button>
-            <div class="faq-a">
-              Ambos planes te dan acceso total a los +1,000 cursos y las 2 clases en vivo semanales. El Plan Físico añade guías/material impreso de estudio, certificación física y prioridad en actividades presenciales según zona y disponibilidad.
-            </div>
+            <button type="button" class="faq-q"><span>¿Si me pierdo alguna de las 2 clases en vivo semanales puedo verla luego?</span><span>+</span></button>
+            <div class="faq-a">Sí. Cada transmisión semanal de martes y jueves queda almacenada en el archivo de grabaciones del dashboard para verla en cualquier horario.</div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-grid">
+  <footer>
+    <div class="container footer-inner">
       <div>
-        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-          <strong style="color: #FFFFFF; font-family: var(--font-display); font-size: 1.05rem;">Make Yourself</strong>
-          <a href="/" class="kreatek-seal">Una empresa de Kreatek (kreatek.lat) ↗</a>
-        </div>
-        <p style="font-size: 0.82rem;">Plataforma automatizada de formación continua. Soporte directo: <a href="mailto:hello@kreatek.lat" style="color: var(--cyan);">hello@kreatek.lat</a></p>
+        <strong style="color: #FFFFFF; font-family: 'Space Grotesk', sans-serif;">Make Yourself</strong>
+        <p style="margin: 4px 0 0; font-size: 0.82rem;">Formación continua de alto volumen desde $3 USD/mes.</p>
       </div>
-      <div class="footer-links" style="justify-content: flex-start;">
-        <a href="#catalogo">Cursos</a>
-        <a href="#planes">Planes</a>
-        <a href="/MakeYourSelf/login">Iniciar Sesión</a>
+      <div class="footer-links">
+        <a href="/MakeYourSelf/login">Área de Miembros</a>
         <a href="/MakeYourSelf/terminos">Términos</a>
         <a href="/MakeYourSelf/privacidad">Privacidad</a>
-        <a href="/">Kreatek Holding</a>
+        <a href="mailto:hello@kreatek.lat">Soporte</a>
       </div>
+      <a href="/" class="kreatek-seal">
+        <img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="24" height="24" />
+        <span>Una empresa de Kreatek (kreatek.lat)</span>
+      </a>
     </div>
   </footer>
 
-  <!-- MODAL DETALLE DE CURSO -->
-  <div id="course-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cm-title">
-    <div class="modal-box">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px;">
+  <div class="mobile-sticky">
+    <div style="color: #FFFFFF; font-size: 0.78rem; line-height: 1.2;">
+      <strong style="color: var(--cyan-bright); font-family: 'JetBrains Mono', monospace; display: block;">Desde $3 USD/mes</strong>
+      <span>+1,000 cursos + 2 en vivo</span>
+    </div>
+    <a href="/MakeYourSelf/register?plan=fisico" class="btn btn-cyan" style="padding: 9px 15px; font-size: 0.82rem;">Empezar Hoy</a>
+  </div>
+
+  <!-- Modal detalle curso -->
+  <div id="courseModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div style="display: flex; justify-content: space-between; align-items: start; gap: 12px;">
         <div>
-          <span id="cm-cat" class="cat-badge">Categoría</span>
-          <h3 id="cm-title" style="font-family: var(--font-display); font-size: 1.3rem; margin-top: 8px;">Título</h3>
+          <span id="modalCat" class="font-mono" style="font-size: 0.72rem; color: var(--cyan-bright); font-weight: 700;">CATEGORÍA</span>
+          <h3 id="modalTitle" style="margin: 6px 0 8px; font-size: 1.3rem;">Título del curso</h3>
         </div>
-        <button type="button" id="cm-close" class="btn btn-ghost" style="padding: 6px 12px; font-size: 0.82rem;">✕</button>
+        <button type="button" id="closeModalBtn" style="background: none; border: 1px solid var(--border); color: #FFFFFF; border-radius: 8px; padding: 6px 10px; cursor: pointer;">✕</button>
       </div>
-      <p id="cm-sub" style="font-size: 0.92rem; color: var(--text-soft); margin-bottom: 16px;"></p>
-      <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 18px;">
-        <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--cyan); display: block; margin-bottom: 8px;">MÓDULOS DEL PROGRAMA:</span>
-        <ul id="cm-modules" style="list-style: none; display: grid; gap: 8px; font-size: 0.88rem; color: #E2E8F0;"></ul>
+      <p id="modalDesc" style="margin: 0 0 14px; color: var(--muted); font-size: 0.92rem;"></p>
+      <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 18px;">
+        <strong style="font-size: 0.82rem; display: block; margin-bottom: 8px;">Módulos incluidos:</strong>
+        <ul id="modalMods" style="margin: 0; padding-left: 18px; color: #CBD5E1; font-size: 0.88rem;"></ul>
       </div>
-      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-        <a href="/MakeYourSelf/register?plan=digital" class="btn btn-cyan" style="flex: 1;">Desbloquear con Plan $3/mes →</a>
-        <button type="button" id="cm-close-bottom" class="btn btn-ghost">Cerrar</button>
-      </div>
+      <a href="/MakeYourSelf/register?plan=digital" class="btn btn-cyan" style="width: 100%; padding: 13px;">Desbloquear este y +1,000 cursos ($3/mes)</a>
     </div>
   </div>
 
   <script src="/MakeYourSelf/shared/app-bridge.js"></script>
   <script>
-    (function () {
-      const bridge = window.MakeYourSelfBridge;
-      let allCourses = [];
-      let activeCat = 'Todas';
-
-      // Mobile drawer
-      const menuBtn = document.getElementById('mys-menu-btn');
-      const drawer = document.getElementById('mys-mobile-drawer');
+    (() => {
+      const menuBtn = document.getElementById('menuBtn');
+      const drawer = document.getElementById('mobileDrawer');
       if (menuBtn && drawer) {
-        menuBtn.addEventListener('click', () => {
-          const open = drawer.classList.toggle('open');
-          menuBtn.setAttribute('aria-expanded', String(open));
-        });
-        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
+        menuBtn.addEventListener('click', () => drawer.classList.toggle('is-open'));
+        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open')));
       }
 
-      // Live Countdown in Hero
-      const targetLive = bridge.getNextLiveSessionDate();
-      function tick() {
-        const el = document.getElementById('hero-countdown');
-        if (el) el.textContent = bridge.formatCountdownParts(targetLive).formatted;
+      // Live Countdown via shared bridge
+      const cdEl = document.getElementById('heroCountdown');
+      function updateCountdown() {
+        if (!cdEl || !window.MakeYourSelfBridge) return;
+        const target = window.MakeYourSelfBridge.getNextLiveSessionDate();
+        cdEl.textContent = window.MakeYourSelfBridge.formatCountdownParts(target).formatted;
       }
-      tick();
-      setInterval(tick, 1000);
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
 
-      // Render Catalog
-      function renderCatalog() {
-        const q = (document.getElementById('cat-search').value || '').trim().toLowerCase();
-        const grid = document.getElementById('catalog-grid');
-        const empty = document.getElementById('catalog-empty');
-        const filtered = allCourses.filter(c => {
-          const matchCat = activeCat === 'Todas' || c.category === activeCat;
-          if (!matchCat) return false;
-          if (!q) return true;
-          return (
-            c.title.toLowerCase().includes(q) ||
-            c.subtitle.toLowerCase().includes(q) ||
-            c.category.toLowerCase().includes(q) ||
-            c.modules.some(m => m.toLowerCase().includes(q))
-          );
-        });
-
-        grid.innerHTML = '';
-        empty.style.display = filtered.length ? 'none' : 'block';
-
-        filtered.forEach(c => {
-          const card = document.createElement('article');
-          card.className = 'course-card';
-          card.innerHTML = `
-            <div>
-              <div class="course-meta-top" style="margin-bottom: 10px;">
-                <span class="cat-badge">${c.category}</span>
-                <span class="tag-mono">${c.tag}</span>
-              </div>
-              <h3>${c.title}</h3>
-              <p>${c.subtitle}</p>
-            </div>
-            <div>
-              <div class="course-foot">
-                <span>${c.lessons} lecciones · ${c.duration}</span>
-                <span style="color: var(--cyan); font-weight: 700;">Ver temario →</span>
-              </div>
-            </div>
-          `;
-          card.style.cursor = 'pointer';
-          card.addEventListener('click', () => openCourseModal(c));
-          grid.appendChild(card);
-        });
-      }
-
-      function renderLiveClasses(sessions) {
-        const box = document.getElementById('live-classes-grid');
-        if (!box || !sessions) return;
-        box.innerHTML = sessions.map(s => `
-          <article class="live-card">
-            <span class="live-day">● EN VIVO · ${s.day.toUpperCase()} · ${s.time}</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.2rem; margin-bottom: 8px;">${s.title}</h3>
-            <p style="font-size: 0.9rem; color: var(--text-soft); margin-bottom: 14px;">${s.focus}</p>
-            <div style="display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 0.74rem; color: var(--cyan); padding-top: 12px; border-top: 1px solid var(--border);">
-              <span>${s.mentor}</span>
-              <span>${s.seats}</span>
-            </div>
-          </article>
-        `).join('');
-      }
-
-      // Course Modal
-      const modal = document.getElementById('course-modal');
-      function openCourseModal(course) {
-        document.getElementById('cm-cat').textContent = `${course.category} · ${course.level}`;
-        document.getElementById('cm-title').textContent = course.title;
-        document.getElementById('cm-sub').textContent = course.subtitle;
-        document.getElementById('cm-modules').innerHTML = course.modules
-          .map((m, idx) => `<li><strong style="color: var(--cyan);">0${idx + 1}.</strong> ${m}</li>`)
-          .join('');
-        modal.classList.add('open');
-      }
-      function closeModal() { modal.classList.remove('open'); }
-      document.getElementById('cm-close').addEventListener('click', closeModal);
-      document.getElementById('cm-close-bottom').addEventListener('click', closeModal);
-      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
-
-      // Category Tabs
-      document.querySelectorAll('#cat-tabs .cat-tab').forEach(tab => {
-        tab.addEventListener('click', () => {
-          document.querySelectorAll('#cat-tabs .cat-tab').forEach(t => t.classList.remove('active'));
-          tab.classList.add('active');
-          activeCat = tab.dataset.cat;
-          renderCatalog();
+      // Terminal Tabs
+      const termBody = document.getElementById('termBody');
+      const routesHtml = termBody.innerHTML;
+      const anchorHtml = `
+        <div class="term-item"><span>Curso suelto tradicional</span><span class="font-mono" style="color:#FCA5A5; text-decoration:line-through;">$197 – $497 USD</span></div>
+        <div class="term-item"><span>Make Yourself Plan Digital</span><span class="font-mono" style="color: var(--cyan-bright);">$3 USD / mes</span></div>
+        <div class="term-item"><span>Make Yourself Plan Físico</span><span class="font-mono" style="color: var(--cyan-bright);">$5 USD / mes</span></div>
+        <div class="term-item"><span>Activación automatizada</span><span class="font-mono" style="color:#34D399;">&lt; 60 segundos</span></div>
+      `;
+      document.querySelectorAll('.term-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.term-tab').forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          termBody.innerHTML = btn.dataset.term === 'anchor' ? anchorHtml : routesHtml;
         });
       });
-      document.getElementById('cat-search').addEventListener('input', renderCatalog);
 
-      // FAQ Accordion
-      document.querySelectorAll('#faq-list .faq-q').forEach(btn => {
+      // Catalog Loader
+      let allCourses = [];
+      let currentCat = 'all';
+      const grid = document.getElementById('coursesGrid');
+      const liveGrid = document.getElementById('liveGrid');
+      const searchInput = document.getElementById('courseSearch');
+
+      function renderCourses() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        const filtered = allCourses.filter(c => {
+          const matchCat = currentCat === 'all' || c.category === currentCat;
+          const matchQ = !q || c.title.toLowerCase().includes(q) || c.subtitle.toLowerCase().includes(q) || c.category.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        grid.innerHTML = filtered.slice(0, 9).map(c => `
+          <article class="course-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:8px; margin-bottom:8px;">
+                <span class="font-mono" style="font-size:0.7rem; color:var(--cyan-bright); font-weight:700;">${c.category}</span>
+                <span class="font-mono" style="font-size:0.68rem; color:var(--muted);">${c.duration} · ${c.lessons} lecciones</span>
+              </div>
+              <h3 style="margin:0 0 8px; font-size:1.05rem;">${c.title}</h3>
+              <p style="margin:0 0 16px; font-size:0.86rem; color:var(--muted);">${c.subtitle}</p>
+            </div>
+            <button type="button" class="btn btn-ghost open-course-btn" data-id="${c.id}" style="width:100%; padding:10px;">Ver Temario →</button>
+          </article>
+        `).join('') || '<p style="color:var(--muted);">No se encontraron cursos con ese filtro.</p>';
+
+        grid.querySelectorAll('.open-course-btn').forEach(btn => {
+          btn.addEventListener('click', () => openModal(btn.dataset.id));
+        });
+      }
+
+      const modal = document.getElementById('courseModal');
+      function openModal(id) {
+        const c = allCourses.find(x => x.id === id);
+        if (!c) return;
+        document.getElementById('modalCat').textContent = `${c.category} · ${c.level}`;
+        document.getElementById('modalTitle').textContent = c.title;
+        document.getElementById('modalDesc').textContent = c.subtitle;
+        document.getElementById('modalMods').innerHTML = (c.modules || []).map(m => `<li>${m}</li>`).join('');
+        modal.classList.add('is-open');
+      }
+      document.getElementById('closeModalBtn').addEventListener('click', () => modal.classList.remove('is-open'));
+      modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('is-open'); });
+
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.cat-pill').forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          currentCat = btn.dataset.cat;
+          renderCourses();
+        });
+      });
+      searchInput.addEventListener('input', renderCourses);
+
+      if (window.MakeYourSelfBridge) {
+        window.MakeYourSelfBridge.loadCatalog().then(data => {
+          allCourses = data.courses || [];
+          renderCourses();
+          if (liveGrid && data.liveClasses) {
+            liveGrid.innerHTML = data.liveClasses.map(lc => `
+              <article class="live-card">
+                <span class="font-mono" style="font-size:0.74rem; color:var(--cyan-bright); font-weight:700;">${lc.day.toUpperCase()} · ${lc.time}</span>
+                <h3 style="margin:8px 0; font-size:1.22rem;">${lc.title}</h3>
+                <p style="margin:0 0 12px; font-size:0.9rem; color:var(--muted);">${lc.focus}</p>
+                <div class="font-mono" style="font-size:0.76rem; color:#CBD5E1;">${lc.mentor} · ${lc.seats}</div>
+              </article>
+            `).join('');
+          }
+        }).catch(() => {});
+      }
+
+      // FAQ
+      document.querySelectorAll('.faq-q').forEach(btn => {
         btn.addEventListener('click', () => {
           const item = btn.parentElement;
-          const isOpen = item.classList.toggle('open');
-          btn.setAttribute('aria-expanded', String(isOpen));
-          btn.querySelector('.icon').textContent = isOpen ? '−' : '+';
+          item.classList.toggle('is-open');
         });
       });
 
-      bridge.loadCatalog().then(data => {
-        allCourses = data.courses || [];
-        renderCatalog();
-        renderLiveClasses(data.liveClasses || []);
-      }).catch(() => {});
+      const rev = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(es => {
+          es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
+        }, { threshold: 0.12 });
+        rev.forEach(el => io.observe(el));
+      } else { rev.forEach(el => el.classList.add('is-visible')); }
     })();
   </script>
 </body>

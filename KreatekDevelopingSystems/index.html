@@ -231,6 +231,50 @@
             font-weight: 600;
         }
     </style>
+
+    <style id="cro-polish">
+        .kds-risk-reversal {
+            font-size: 0.8rem;
+            color: #475569;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            margin-top: 6px;
+        }
+        .kds-mobile-bar { display: none; }
+        @media (max-width: 767px) {
+            body { padding-bottom: 68px; }
+            .kds-mobile-bar {
+                display: flex;
+                position: fixed;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 45;
+                background: rgba(15, 23, 42, 0.96);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border-top: 1px solid rgba(37, 99, 235, 0.45);
+                padding: 10px 16px;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+            }
+            .kds-mobile-bar__txt { color: #e2e8f0; font-size: 0.75rem; line-height: 1.2; }
+            .kds-mobile-bar__txt strong { display: block; color: #38bdf8; font-size: 0.82rem; }
+            .kds-mobile-bar__btn {
+                background: #2563eb;
+                color: #ffffff;
+                font-weight: 700;
+                font-size: 0.8rem;
+                padding: 9px 15px;
+                border-radius: 10px;
+                border: none;
+                cursor: pointer;
+                white-space: nowrap;
+            }
+        }
+    </style>
 </head>
 
 <body class="font-sans antialiased selection:bg-tech selection:text-white">
@@ -387,6 +431,12 @@
                                 <span>Simular Proyección ROI</span>
                             </a>
                         </div>
+
+                        <p class="kds-risk-reversal">
+                            <span>✓ Propiedad 100% del código fuente</span>
+                            <span>✓ Sin licencias SaaS perpetuas</span>
+                            <span>✓ Despliegue promedio 14–21 días</span>
+                        </p>
 
                         <!-- Métricas de Autoridad -->
                         <div class="grid grid-cols-3 gap-4 sm:gap-6 pt-6 border-t border-line tabular-nums">
@@ -1755,6 +1805,15 @@
                 </div>
             </div>
         </div>
+    </div>
+
+    <!-- ==================== BARRA MÓVIL STICKY CRO ==================== -->
+    <div class="kds-mobile-bar" aria-label="Acceso rápido Kreatek Developing Systems">
+        <div class="kds-mobile-bar__txt">
+            <strong>KREATEK DEV SYSTEMS</strong>
+            <span>100% Código Propietario · 14–21d</span>
+        </div>
+        <button type="button" onclick="openDeployModal('Despliegue Prioritario')" class="kds-mobile-bar__btn">Solicitar Despliegue</button>
     </div>
 
     <!-- ==================== NOTIFICACIÓN TOAST ==================== -->

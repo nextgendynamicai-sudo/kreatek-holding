@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="es">
 
 <head>
@@ -583,9 +583,12 @@
         </div>
         <button id="holding-submit-btn" type="submit" class="btn btn--primary"
           style="width:100%;justify-content:center;cursor:pointer;">
-          <span>Enviar Solicitud a Kreatek →</span>
+          <span>Enviar Solicitud Directa a Kreatek →</span>
         </button>
-        <p id="holding-status" style="margin:12px 0 0;font-size:13px;text-align:center;min-height:18px;"></p>
+        <p style="margin:10px 0 0;font-size:12px;color:#94a3b8;text-align:center;">
+          Contacto directo con dirección del holding · Confidencialidad absoluta · Respuesta &lt; 24h
+        </p>
+        <p id="holding-status" style="margin:8px 0 0;font-size:13px;text-align:center;min-height:18px;"></p>
       </form>
 
       <div class="cta-section__actions">
@@ -616,6 +619,59 @@
     </div>
     <p class="footer__copy">© 2026 KREATEK HOLDING — ALL RIGHTS RESERVED</p>
   </footer>
+
+  <!-- Mobile Sticky Bar (Holding) -->
+  <style id="holding-cro-style">
+    .holding-mobile-bar {
+      display: none;
+    }
+    @media (max-width: 767px) {
+      body { padding-bottom: 68px; }
+      .holding-mobile-bar {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 95;
+        background: rgba(7, 10, 18, 0.96);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-top: 1px solid rgba(56, 189, 248, 0.35);
+        padding: 10px 16px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .holding-mobile-bar__label {
+        font-size: 12px;
+        color: #e2e8f0;
+        line-height: 1.25;
+      }
+      .holding-mobile-bar__label strong {
+        display: block;
+        color: #38bdf8;
+        font-size: 13px;
+      }
+      .holding-mobile-bar__btn {
+        background: linear-gradient(135deg, #00f5ff 0%, #3b82f6 100%);
+        color: #030712;
+        font-weight: 800;
+        font-size: 12px;
+        padding: 9px 14px;
+        border-radius: 10px;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+    }
+  </style>
+  <div class="holding-mobile-bar" aria-label="Acceso rápido Kreatek Holding">
+    <div class="holding-mobile-bar__label">
+      <strong>KREATEK HOLDING</strong>
+      <span>Ecosistema &amp; Acciones $2 USD</span>
+    </div>
+    <a href="#contact" class="holding-mobile-bar__btn">Contactar Holding</a>
+  </div>
 
   <!-- ===================== SCRIPTS ===================== -->
   <script src="particles.js"></script>

@@ -2,564 +2,1028 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0D0D10" />
-  <title>Latam Know | Agencia UGC de Alto Impacto ($50–$150 USD) — KREATEK Holding</title>
-  <meta name="description" content="Latam Know UGC Agency (nombre oficial actualizado en KREATEK Holding). Producción UGC en paquetes cerrados de $50 a $150 USD en sinergia operativa con Mova Works / Muba Works." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://kreatek.lat/LatamKnow" />
-
-  <meta property="og:locale" content="es_LA" />
-  <meta property="og:site_name" content="Latam Know — UGC Agency" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://kreatek.lat/LatamKnow" />
-  <meta property="og:title" content="Latam Know | Agencia de Contenido UGC ($50 a $150 USD por Entrega)" />
-  <meta property="og:description" content="Paquetes cerrados de contenido UGC de $50 a $150 USD y red de gestoras en sinergia directa con Mova Works / Muba Works." />
-  <meta property="og:image" content="https://kreatek.lat/LatamKnow/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Latam Know | UGC Agency — KREATEK Holding" />
-  <meta name="twitter:image" content="https://kreatek.lat/LatamKnow/og-image.png" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latam Know | Agencia UGC &amp; Creativos de Alto Impacto — Kreatek Holding</title>
+  <meta name="description" content="Latam Know (antes Latam Now): agencia de contenido generado por creadores (UGC) de $50 a $150 USD por entrega cerrada en sinergia comercial con Mova / Muba Works." />
+  <meta name="theme-color" content="#111111" />
   <link rel="icon" type="image/png" href="/LatamKnow/assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --paper: #F7F7F4;
-      --white: #FFFFFF;
-      --ink: #0D0D10;
-      --charcoal: #1E1E24;
-      --muted: #52525B;
-      --line: #E2E2DA;
-      --crimson: #FF2E54;
-      --acid: #D9F99D;
-      --font-display: 'Syne', sans-serif;
-      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
+      --chalk: #FAF9F5;
+      --paper: #FFFFFF;
+      --sand: #F0EDE4;
+      --ink: #111113;
+      --ink-soft: #4B4B52;
+      --volt: #D8FF2A;
+      --flame: #FF491A;
+      --flame-deep: #D9380E;
+      --border: #DFDBD0;
+      --border-ink: #111113;
+      --radius-lg: 22px;
+      --radius-md: 14px;
     }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; overflow-x: clip; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: var(--font-sans);
-      background: var(--paper);
+      margin: 0;
+      background: var(--chalk);
       color: var(--ink);
-      line-height: 1.58;
-      overflow-x: clip;
-      -webkit-font-smoothing: antialiased;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: 74px;
     }
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; cursor: pointer; }
-    img { display: block; max-width: 100%; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 18px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
 
-    .header {
+    .font-display { font-family: 'Syne', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    .container { width: 100%; max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+    @media (min-width: 768px) { .container { padding: 0 32px; } }
+
+    /* Header (Paper Surface so dark ink logo stays crisp) */
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 60;
-      background: rgba(247, 247, 244, 0.94);
+      background: rgba(250, 249, 245, 0.94);
       backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1.5px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
     }
-    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 12px; }
-    .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
-    .brand-logo {
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-logo-box {
       width: 48px;
       height: 48px;
-      border-radius: 12px;
-      background: var(--white);
+      background: #FFFFFF;
       border: 1.5px solid var(--ink);
+      border-radius: 12px;
       padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       flex-shrink: 0;
     }
-    .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
-    .brand-txt strong { display: block; font-family: var(--font-display); font-size: 1.02rem; letter-spacing: -0.02em; }
-    .brand-txt span { display: block; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-    .nav-links { display: none; gap: 24px; font-size: 0.84rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
-    .nav-links a:hover { color: var(--crimson); }
-    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .brand-logo-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .brand-text strong { display: block; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; letter-spacing: -0.02em; line-height: 1; }
+    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 700; color: var(--flame); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 4px; }
+
+    .nav-links { display: none; gap: 26px; align-items: center; }
+    @media (min-width: 960px) { .nav-links { display: flex; } }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.86rem;
+      transition: color 0.18s;
+    }
+    .nav-links a:hover { color: var(--flame); }
+
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 20px;
-      border-radius: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
       font-weight: 800;
-      font-size: 0.86rem;
-      border: 1.5px solid var(--ink);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-      white-space: nowrap;
+      font-size: 0.88rem;
+      border-radius: 12px;
+      padding: 12px 20px;
+      border: 2px solid var(--ink);
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
     }
-    .btn-ink { background: var(--ink); color: var(--white); box-shadow: 4px 4px 0 var(--crimson); }
-    .btn-ink:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--crimson); }
-    .btn-paper { background: var(--white); color: var(--ink); }
-    .btn-paper:hover { background: var(--acid); }
-    .nav-holding {
-      display: none;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 8px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--ink);
-      background: var(--white);
+    .btn:active { transform: translate(2px, 2px); box-shadow: none; }
+    .btn-brutal {
+      background: var(--flame);
+      color: #FFFFFF;
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+    .btn-brutal:hover { background: var(--flame-deep); transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink); }
+    .btn-volt {
+      background: var(--volt);
+      color: var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+    .btn-volt:hover { background: #CAFF00; }
+    .btn-light {
+      background: var(--paper);
+      color: var(--ink);
     }
 
-    /* Hero */
-    .hero { padding: 48px 0 64px; border-bottom: 1.5px solid var(--ink); }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
-    .sticker {
+    .nav-desktop-cta { display: none; }
+    @media (min-width: 640px) { .nav-desktop-cta { display: inline-flex; } }
+    .mobile-menu-btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 2px solid var(--ink);
+      background: var(--paper);
+      cursor: pointer;
+    }
+    @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
+    .mobile-drawer {
+      display: none;
+      background: var(--paper);
+      border-bottom: 2px solid var(--ink);
+      padding: 12px 20px 20px;
+    }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 6px;
+      border-bottom: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Ticker Strip */
+    .ticker {
       background: var(--ink);
-      color: var(--acid);
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
+      color: var(--volt);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      padding: 6px 13px;
+      padding: 9px 16px;
+      overflow: hidden;
+      border-bottom: 2px solid var(--ink);
+    }
+    .ticker-track {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 26px;
+      text-align: center;
+    }
+
+    /* Hero Asymmetric Studio */
+    .hero {
+      padding: 40px 0 64px;
+      border-bottom: 2px solid var(--ink);
+      background:
+        radial-gradient(circle at 86% 24%, rgba(255, 73, 26, 0.11), transparent 36%),
+        radial-gradient(circle at 14% 85%, rgba(216, 255, 42, 0.28), transparent 34%),
+        var(--chalk);
+    }
+    @media (min-width: 960px) { .hero { padding: 60px 0 84px; } }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.12fr 0.88fr; gap: 52px; } }
+
+    .badge-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border: 1.5px solid var(--ink);
       border-radius: 999px;
-      margin-bottom: 16px;
+      background: var(--paper);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
     }
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4.7vw, 3.55rem);
+    .badge-chip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--flame); }
+
+    h1.hero-title {
+      font-family: 'Syne', sans-serif;
       font-weight: 800;
-      line-height: 1.04;
+      font-size: clamp(2.25rem, 4.9vw, 3.85rem);
+      line-height: 1.02;
       letter-spacing: -0.03em;
-      margin-bottom: 16px;
+      margin: 18px 0 20px;
     }
-    .highlight-bar { background: var(--crimson); color: var(--white); padding: 0 10px; border-radius: 6px; display: inline-block; }
-    .hero p { font-size: 1.04rem; color: var(--charcoal); max-width: 600px; margin-bottom: 24px; }
-    .hero-ctas { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
-    .hero-ctas .btn { width: 100%; padding: 14px 20px; }
-    .hero-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 1.5px solid var(--ink); padding-top: 18px; max-width: 560px; }
-    .m-num { font-family: var(--font-display); font-size: clamp(1rem, 2.2vw, 1.4rem); font-weight: 800; }
-    .m-lbl { font-size: 0.75rem; color: var(--muted); }
-
-    .logo-poster {
-      background: var(--white);
-      border: 2px solid var(--ink);
-      border-radius: 24px;
-      padding: 24px;
-      box-shadow: 9px 9px 0 var(--ink);
+    h1.hero-title .hl {
+      background: var(--volt);
+      padding: 0 8px;
+      border-radius: 6px;
+      display: inline-block;
     }
-    .logo-stage { padding: 16px; display: flex; justify-content: center; align-items: center; background: var(--white); }
-    .logo-stage img { width: 215px; height: 215px; object-fit: contain; }
-    .pill-mono { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700; padding: 5px 10px; border: 1px solid var(--ink); border-radius: 999px; background: var(--paper); display: inline-block; }
+    .hero-lead {
+      font-size: clamp(1rem, 1.35vw, 1.14rem);
+      color: var(--ink-soft);
+      max-width: 58ch;
+      margin: 0 0 26px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    @media (min-width: 560px) { .hero-cta-row { flex-direction: row; flex-wrap: wrap; } }
+    .hero-cta-row .btn { padding: 15px 24px; }
 
-    .section { padding: 66px 0; }
-    .section-ink { background: var(--ink); color: var(--white); }
-    .section-head { max-width: 710px; margin-bottom: 34px; }
-    .kicker { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--crimson); display: block; margin-bottom: 8px; }
-    .title { font-family: var(--font-display); font-size: clamp(1.7rem, 3.5vw, 2.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 10px; }
+    .price-anchor-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding-top: 22px;
+      border-top: 1.5px dashed var(--border-ink);
+    }
+    .anchor-num { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(1.15rem, 2.2vw, 1.65rem); line-height: 1.1; }
+    .anchor-sub { font-size: 0.76rem; color: var(--ink-soft); margin-top: 4px; }
 
-    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 18px; }
-    .pkg-card {
-      background: var(--white);
+    /* Hero Ad-Lab Phone & Anatomy Theater */
+    .adlab-panel {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
       border: 2px solid var(--ink);
-      border-radius: 20px;
-      padding: 24px;
-      box-shadow: 5px 5px 0 var(--ink);
+      box-shadow: 10px 10px 0 var(--volt);
+      padding: 20px;
+    }
+    .adlab-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .adlab-body {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+    @media (min-width: 560px) { .adlab-body { grid-template-columns: 195px 1fr; } }
+
+    .reel-frame {
+      position: relative;
+      aspect-ratio: 9 / 15;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.22);
+      background: #1B1B1F;
+    }
+    .reel-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 15%;
+      display: block;
+    }
+    .reel-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(17,17,19,0.55) 0%, transparent 32%, rgba(17,17,19,0.88) 100%);
+      padding: 12px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
     }
-    .pkg-card.hot { background: #FFFDF7; box-shadow: 6px 6px 0 var(--crimson); }
-    .pkg-price { font-family: var(--font-mono); font-size: 2.2rem; font-weight: 700; color: var(--ink); margin: 8px 0; }
-    .pkg-list { list-style: none; display: grid; gap: 8px; font-size: 0.88rem; color: var(--charcoal); }
-    .pkg-list li { display: flex; gap: 8px; }
+    .reel-pill {
+      align-self: flex-start;
+      background: var(--volt);
+      color: var(--ink);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .reel-caption {
+      background: rgba(17, 17, 19, 0.84);
+      border: 1px solid rgba(216, 255, 42, 0.45);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .script-tabs { display: flex; flex-direction: column; gap: 10px; }
+    .script-tab {
+      text-align: left;
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: #D4D4D8;
+      border-radius: 12px;
+      padding: 12px 14px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .script-tab.is-active {
+      border-color: var(--volt);
+      background: rgba(216, 255, 42, 0.12);
+      color: #FFFFFF;
+    }
+    .script-tab strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--volt); margin-bottom: 4px; }
+    .script-tab span { display: block; font-size: 0.84rem; line-height: 1.4; }
+
+    /* Sections */
+    section.band { padding: 64px 0; border-bottom: 2px solid var(--ink); }
+    @media (min-width: 960px) { section.band { padding: 84px 0; } }
+    .band-paper { background: var(--paper); }
+    .band-dark { background: var(--ink); color: #FFFFFF; }
+
+    .sec-head { max-width: 740px; margin-bottom: 40px; }
+    .sec-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--flame);
+      margin-bottom: 8px;
+    }
+    .band-dark .sec-tag { color: var(--volt); }
+    h2.sec-title {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      margin: 0 0 12px;
+    }
+    .sec-desc { color: var(--ink-soft); margin: 0; font-size: 1rem; }
+    .band-dark .sec-desc { color: #A1A1AA; }
+
+    /* Packages Grid */
+    .packs-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 900px) { .packs-grid { grid-template-columns: repeat(3, 1fr); } }
+    .pack-card {
+      background: var(--chalk);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pack-card.is-featured {
+      background: var(--paper);
+      box-shadow: 8px 8px 0 var(--flame);
+    }
+    .pack-price {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 2.6rem;
+      line-height: 1;
+      margin: 14px 0 8px;
+    }
+    .pack-list { list-style: none; padding: 0; margin: 18px 0 24px; }
+    .pack-list li {
+      padding: 9px 0;
+      border-top: 1px dashed var(--border);
+      font-size: 0.9rem;
+      display: flex;
+      gap: 8px;
+    }
 
     /* Synergy Strip */
     .synergy-box {
-      background: var(--ink);
-      color: var(--white);
+      background: var(--volt);
+      color: var(--ink);
       border: 2px solid var(--ink);
-      border-radius: 22px;
+      border-radius: var(--radius-lg);
       padding: 28px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
       align-items: center;
-      gap: 20px;
+      box-shadow: 8px 8px 0 #000000;
     }
+    @media (min-width: 900px) { .synergy-box { grid-template-columns: 1.4fr 0.6fr; padding: 36px; } }
 
-    /* Interactive Switcher */
-    .dual-shell { background: #16161C; border: 1.5px solid #30303B; border-radius: 24px; padding: 26px; display: grid; grid-template-columns: 1fr; gap: 26px; }
-    .mode-switch { display: inline-flex; background: #0D0D10; border: 1px solid #30303B; border-radius: 12px; padding: 5px; gap: 6px; flex-wrap: wrap; }
-    .mode-btn { padding: 10px 16px; border-radius: 9px; border: none; background: transparent; color: #A1A1AA; font-weight: 800; font-size: 0.84rem; }
-    .mode-btn.active { background: var(--acid); color: var(--ink); }
-    .out-card { background: #0D0D10; border: 1px solid #3F3F46; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
-    .kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .kpi-box { background: #18181F; padding: 14px; border-radius: 12px; border: 1px solid #27272F; }
-    .kpi-box small { display: block; font-size: 0.72rem; color: #A1A1AA; }
-    .kpi-box strong { font-family: var(--font-mono); font-size: 1.2rem; color: var(--acid); }
+    /* Dual Calculator */
+    .calc-shell {
+      background: #1A1A1E;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+    @media (min-width: 768px) { .calc-shell { padding: 36px; } }
+    .mode-switch {
+      display: inline-flex;
+      background: #0B0B0D;
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      gap: 6px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: #A1A1AA;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 10px 16px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .mode-btn.is-active { background: var(--volt); color: var(--ink); }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+    @media (min-width: 900px) { .calc-grid { grid-template-columns: 1.05fr 0.95fr; } }
+    .calc-result-card {
+      background: #0F0F12;
+      border: 2px solid var(--volt);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .calc-big { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(1.9rem, 3vw, 2.6rem); color: var(--volt); line-height: 1.1; }
 
     /* Form */
-    .form-box { background: var(--white); border: 2px solid var(--ink); border-radius: 24px; padding: 26px; max-width: 760px; margin: 0 auto; box-shadow: 8px 8px 0 var(--ink); }
-    .form-row { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 14px; }
-    .fg label { display: block; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
-    .ctrl { width: 100%; height: 46px; border-radius: 10px; border: 1.5px solid var(--ink); background: var(--paper); padding: 0 14px; font-family: inherit; font-size: 0.94rem; color: var(--ink); }
-    textarea.ctrl { height: auto; min-height: 92px; padding: 12px 14px; resize: vertical; }
-    .ctrl:focus { outline: none; background: var(--white); box-shadow: 0 0 0 3px rgba(255, 46, 84, 0.22); }
-    .status-msg { margin-top: 12px; text-align: center; font-weight: 700; font-size: 0.9rem; min-height: 22px; }
+    .form-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    @media (min-width: 900px) { .form-wrap { grid-template-columns: 0.9fr 1.1fr; gap: 44px; } }
+    .form-panel {
+      background: var(--paper);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: 8px 8px 0 var(--ink);
+    }
+    @media (min-width: 640px) { .form-panel { padding: 34px; } }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.82rem; font-weight: 800; margin-bottom: 6px; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--ink);
+      border-radius: 10px;
+      background: var(--chalk);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none;
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(255, 73, 26, 0.2);
+    }
+    .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-weight: 700; font-size: 0.88rem; }
+    .feedback.ok { display: block; background: #DCFCE7; color: #166534; border: 1.5px solid #16A34A; }
+    .feedback.err { display: block; background: #FEE2E2; color: #991B1B; border: 1.5px solid #DC2626; }
 
-    .footer { background: var(--ink); color: #A1A1AA; padding: 42px 0; }
+    footer {
+      background: var(--chalk);
+      padding: 36px 0;
+    }
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.85rem; }
-    .footer-links a:hover { color: var(--acid); }
+    @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
+    .kreatek-seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border: 1.5px solid var(--ink);
+      border-radius: 10px;
+      background: #FFFFFF;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .kreatek-seal img { width: 24px; height: 24px; border-radius: 5px; object-fit: cover; }
 
-    @media (min-width: 640px) {
-      .hero-ctas { flex-direction: row; }
-      .hero-ctas .btn { width: auto; }
+    .mobile-sticky {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 55;
+      background: var(--ink);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-top: 2px solid var(--volt);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
     }
-    @media (min-width: 768px) {
-      .nav-links { display: flex; }
-      .nav-holding { display: inline-flex; }
-      .grid-3 { grid-template-columns: repeat(3, 1fr); }
-      .form-row { grid-template-columns: repeat(2, 1fr); }
-      .footer-inner { flex-direction: row; align-items: center; }
-    }
-    @media (min-width: 1024px) {
-      .hero-grid { grid-template-columns: 1.25fr 0.88fr; gap: 48px; }
-      .dual-shell { grid-template-columns: 1.05fr 0.95fr; padding: 34px; }
-    }
+    @media (min-width: 768px) { .mobile-sticky { display: none; } }
+
+    [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="container nav-bar">
+
+  <header class="site-header">
+    <div class="container nav-inner">
       <a href="#inicio" class="brand">
-        <div class="brand-logo">
-          <img src="/LatamKnow/assets/logo.png" alt="Latam Know UGC Agency Logo" />
-        </div>
-        <div class="brand-txt">
+        <span class="brand-logo-box">
+          <img src="/LatamKnow/assets/logo.png" alt="Logo oficial Latam Know UGC Agency" width="42" height="42" />
+        </span>
+        <span class="brand-text">
           <strong>LATAM KNOW</strong>
-          <span>UGC AGENCY · KREATEK</span>
-        </div>
+          <span>UGC Agency · Kreatek Holding</span>
+        </span>
       </a>
 
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#paquetes">Paquetes $50–$150</a>
+        <a href="#anatomia">Anatomía UGC</a>
+        <a href="#paquetes">Packs $50–$150</a>
         <a href="#sinergia">Alianza Mova/Muba</a>
-        <a href="#calculadora">Gestoras &amp; Creadores</a>
-        <a href="#conectar">Contratar</a>
+        <a href="#calculadora">Gestoras $20–$30</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="/" class="nav-holding">← Holding</a>
-        <a href="#conectar" class="btn btn-ink" style="padding: 9px 15px; font-size: 0.82rem;">Cotizar UGC</a>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <a href="#brief" class="btn btn-brutal nav-desktop-cta">Solicitar Campaña</a>
+        <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Menú">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
       </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="#anatomia">Por qué falla la pauta tradicional</a>
+      <a href="#paquetes">Paquetes UGC ($50 a $150 USD)</a>
+      <a href="#sinergia">Alianza Latam Know × Mova Works</a>
+      <a href="#calculadora">Calculadora Marcas &amp; Gestoras</a>
+      <a href="#brief" style="color: var(--flame);">Enviar Brief UGC →</a>
     </div>
   </header>
 
-  <main id="inicio">
-    <section class="hero">
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>● NOMBRE OFICIAL ACTUALIZADO: LATAM KNOW (ANTES LATAM NOW)</span>
+      <span>● PAQUETES UGC DESDE $50 HASTA $150 USD</span>
+      <span>● PRODUCCIÓN CONJUNTA MOVA / MUBA WORKS</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="sticker">AGENCIA OFICIAL UGC DEL HOLDING KREATEK · PAQUETES $50–$150 USD</div>
-          <h1>Producción de contenido UGC nativo que <span class="highlight-bar">convierte atención en ventas</span>.</h1>
-          <p>
-            <strong>Latam Know</strong> (nombre oficial unificado dentro de Kreatek) es la agencia de contenido generado por creadores diseñada para marcas que necesitan volumen creativo auténtico en paquetes accesibles de <strong>$50 a $150 USD</strong>, operando en sinergia directa con <strong>Mova Works / Muba Works</strong>.
+          <span class="badge-chip"><i></i> Estudio de Contenido Creador &amp; Performance</span>
+
+          <h1 class="hero-title">
+            Anuncios nativos que <span class="hl">detienen el scroll</span> sin presupuestos de rodaje absurdos.
+          </h1>
+
+          <p class="hero-lead">
+            <strong>Latam Know</strong> (denominación oficial vigente sobre la grafía anterior <em>Latam Now</em>) produce piezas UGC orientadas a conversión comercial directa entre <strong>$50 y $150 USD</strong> por entrega cerrada, en sinergia activa con <strong>Mova Works / Muba Works</strong>.
           </p>
-          <div class="hero-ctas">
-            <a href="#paquetes" class="btn btn-ink">Ver Paquetes ($50–$150 USD) →</a>
-            <a href="#calculadora" class="btn btn-paper">Trabajar como Gestora / Creador ($20–$30)</a>
+
+          <div class="hero-cta-row">
+            <a href="#brief" class="btn btn-brutal">Encargar Pack UGC ($50–$150)</a>
+            <a href="#calculadora" class="btn btn-volt">Calcular Ganancia Marca / Gestora</a>
           </div>
-          <div class="hero-metrics">
+
+          <div class="price-anchor-strip tabular">
             <div>
-              <div class="m-num">$50–$150</div>
-              <div class="m-lbl">Por entrega cerrada</div>
+              <div class="anchor-num">$50 – $150</div>
+              <div class="anchor-sub">USD por entrega cerrada frente a $800+ de estudio</div>
             </div>
             <div>
-              <div class="m-num">$20–$30</div>
-              <div class="m-lbl">Margen gestoras/pack</div>
+              <div class="anchor-num">$20 – $30</div>
+              <div class="anchor-sub">Margen referencial por pack para gestoras / promotoras</div>
             </div>
             <div>
-              <div class="m-num">Mova/Muba</div>
-              <div class="m-lbl">Sinergia imagen + UGC</div>
+              <div class="anchor-num">9:16 Nativo</div>
+              <div class="anchor-sub">Guionado por retención: Hook 3s + Prueba + CTA</div>
             </div>
           </div>
         </div>
 
-        <aside class="logo-poster">
-          <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px dashed var(--line); font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;">
-            <span>NOMBRE OFICIAL · LATAM KNOW</span>
-            <span style="color: var(--crimson);">UGC AGENCY</span>
+        <!-- TEATRO INTERACTIVO 9:16 ANATOMÍA UGC -->
+        <aside class="adlab-panel" aria-label="Laboratorio interactivo de formato UGC">
+          <div class="adlab-head">
+            <span class="font-mono" style="font-size: 0.72rem; color: var(--volt); font-weight: 700;">AD-LAB // ANATOMÍA 9:16 DE CONVERSIÓN</span>
+            <span class="font-mono" style="font-size: 0.68rem; background: rgba(255,255,255,0.1); padding: 3px 8px; border-radius: 6px;">RAW 4K/8K</span>
           </div>
-          <div class="logo-stage">
-            <img src="/LatamKnow/assets/logo.png" alt="Logo oficial Latam Know UGC Agency" />
-          </div>
-          <div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;">
-            <span class="pill-mono">Paquetes $50–$150</span>
-            <span class="pill-mono">Creadores LATAM</span>
-            <span class="pill-mono">Alianza Mova/Muba Works</span>
+
+          <div class="adlab-body">
+            <div class="reel-frame">
+              <img id="reelPreviewImg" src="/nexgendynamicAI/assets/model-03-lifestyle-outdoor.webp" alt="Vista previa estética creativa Latam Know UGC" />
+              <div class="reel-overlay">
+                <span class="reel-pill" id="reelTimeBadge">00:00 — 00:03 · HOOK</span>
+                <div class="reel-caption" id="reelCaption">"Si tu anuncio parece comercial de TV, el usuario desliza en 1.2 segundos."</div>
+              </div>
+            </div>
+
+            <div class="script-tabs" role="tablist" aria-label="Fases del guion UGC">
+              <button type="button" class="script-tab is-active" data-phase="hook">
+                <strong>FASE 01 · HOOK VISUAL (0–3s)</strong>
+                <span>Interrupción de patrón con lenguaje cotidiano y textura real sin filtros plásticos.</span>
+              </button>
+              <button type="button" class="script-tab" data-phase="proof">
+                <strong>FASE 02 · DOLOR &amp; DEMO (4–12s)</strong>
+                <span>El producto o servicio resuelve una fricción palpable en plano cercano vertical.</span>
+              </button>
+              <button type="button" class="script-tab" data-phase="cta">
+                <strong>FASE 03 · CIERRE WHATSAPP (13–20s)</strong>
+                <span>Llamado directo sin fricción hacia DM, Quick-Reply o landing de pedido.</span>
+              </button>
+            </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <section id="paquetes" class="section">
+    <!-- FATIGA CREATIVA & AVERSIÓN A LA PÉRDIDA -->
+    <section id="anatomia" class="band band-paper">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker">// Oferta Comercial Documentada</span>
-          <h2 class="title">Paquetes cerrados de contenido UGC listos para publicar</h2>
-          <p style="color: var(--charcoal);">Sin mensualidades pesadas de agencia tradicional: contratas entregas concretas desde $50 hasta $150 USD adaptadas a tu campaña.</p>
+        <div class="sec-head" data-reveal>
+          <span class="sec-tag">Psicología del Feed</span>
+          <h2 class="sec-title">El costo invisible de repetir el mismo banner corporativo en Meta y TikTok</h2>
+          <p class="sec-desc">Las plataformas penalizan con CPM más alto las piezas con aspecto de propaganda fría. El cerebro filtra anuncios rígidos antes de leer tu oferta.</p>
         </div>
 
-        <div class="grid-3">
-          <article class="pkg-card">
-            <div>
-              <span class="pill-mono">PACK INICIO</span>
-              <div class="pkg-price">$50 <small style="font-size: 0.9rem; color: var(--muted);">USD / entrega</small></div>
-              <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">UGC Esencial Directo</h3>
-              <ul class="pkg-list">
-                <li><span>→</span><span>Pieza UGC nativa vertical 9:16 lista para Reels / TikTok.</span></li>
-                <li><span>→</span><span>Guion directo enfocado en demostración de producto.</span></li>
-                <li><span>→</span><span>Entrega rápida optimizada para validación comercial.</span></li>
-              </ul>
-            </div>
-            <button type="button" class="btn btn-paper select-pkg" data-pkg="Pack Inicio UGC ($50 USD)" style="width: 100%;">Elegir Pack $50 →</button>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px;">
+          <article style="background: var(--chalk); border: 2px solid var(--ink); border-radius: 16px; padding: 24px;" data-reveal>
+            <span class="font-mono" style="font-size: 0.72rem; font-weight: 700; color: var(--flame);">01 · CEGUERA AL BANNER</span>
+            <h3 style="margin: 10px 0 8px; font-size: 1.1rem;">Estética de agencia = rechazo reflejo</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Placas gráficas cargadas de texto disparan la alerta mental de "me quieren vender" y destruyen el hold rate inicial.</p>
           </article>
-
-          <article class="pkg-card hot">
-            <div>
-              <span class="pill-mono" style="background: var(--crimson); color: #fff; border-color: var(--ink);">MÁS SOLICITADO</span>
-              <div class="pkg-price">$100 <small style="font-size: 0.9rem; color: var(--muted);">USD / entrega</small></div>
-              <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">Pack Tracción Multi-Hook</h3>
-              <ul class="pkg-list">
-                <li><span>→</span><span>Producción UGC con múltiples ganchos visuales en los 3s iniciales.</span></li>
-                <li><span>→</span><span>Variantes pensadas para testeo en Meta Ads y TikTok Ads.</span></li>
-                <li><span>→</span><span>Coordinación comercial con talento curado de la red.</span></li>
-              </ul>
-            </div>
-            <button type="button" class="btn btn-ink select-pkg" data-pkg="Pack Tracción UGC ($100 USD)" style="width: 100%;">Elegir Pack $100 →</button>
+          <article style="background: var(--chalk); border: 2px solid var(--ink); border-radius: 16px; padding: 24px;" data-reveal>
+            <span class="font-mono" style="font-size: 0.72rem; font-weight: 700; color: var(--flame);">02 · COSTO POR TESTEO</span>
+            <h3 style="margin: 10px 0 8px; font-size: 1.1rem;">No puedes iterar hooks a $800/video</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Si cada creativo cuesta un rodaje tradicional, temes experimentar. Con packs entre $50 y $150 USD pruebas ángulos ganadores cada semana.</p>
           </article>
-
-          <article class="pkg-card">
-            <div>
-              <span class="pill-mono">PACK ESCALA + IMAGEN</span>
-              <div class="pkg-price">$150 <small style="font-size: 0.9rem; color: var(--muted);">USD / entrega</small></div>
-              <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">UGC Full + Sinergia Mova/Muba</h3>
-              <ul class="pkg-list">
-                <li><span>→</span><span>Set completo de creativos orientados a conversión pagada y orgánica.</span></li>
-                <li><span>→</span><span>Integración opcional de activos visuales de Mova Works / Muba Works.</span></li>
-                <li><span>→</span><span>Listo para escalar campañas sin fatiga publicitaria.</span></li>
-              </ul>
-            </div>
-            <button type="button" class="btn btn-paper select-pkg" data-pkg="Pack Escala UGC + Mova ($150 USD)" style="width: 100%;">Elegir Pack $150 →</button>
+          <article style="background: var(--chalk); border: 2px solid var(--ink); border-radius: 16px; padding: 24px;" data-reveal>
+            <span class="font-mono" style="font-size: 0.72rem; font-weight: 700; color: var(--flame);">03 · IDENTIDAD REGIONAL</span>
+            <h3 style="margin: 10px 0 8px; font-size: 1.1rem;">Cercanía LATAM con respaldo holding</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Voces, contextos reales y estética cuidada de estudio bajo estructura societaria compartida en Kreatek.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="sinergia" class="section" style="padding-top: 0;">
+    <!-- PAQUETES OFICIALES -->
+    <section id="paquetes" class="band">
       <div class="container">
-        <div class="synergy-box">
-          <div style="max-width: 680px;">
-            <span class="kicker" style="color: var(--acid);">// Sinergia Operativa de Holding</span>
-            <h2 style="font-family: var(--font-display); font-size: clamp(1.4rem, 3vw, 2rem); margin-bottom: 8px;">Alianza Latam Know × Mova Works / Muba Works</h2>
-            <p style="color: #D4D4D8; font-size: 0.94rem;">
-              Empaquetamos juntos la fuerza nativa de creadores UGC de <strong>Latam Know</strong> con la representación comercial no sexualizada, cuentas activas en Instagram y modelos digitales 8K RAW de <strong>Mova Works (Muba Works)</strong>.
+        <div class="sec-head" data-reveal>
+          <span class="sec-tag">Tarifario Documentado</span>
+          <h2 class="sec-title">Paquetes cerrados de producción UGC sin sorpresas ocultas</h2>
+          <p class="sec-desc">Rango comercial directo entre $50 y $150 USD según volumen de ganchos, variaciones y co-producción visual.</p>
+        </div>
+
+        <div class="packs-grid">
+          <article class="pack-card" data-reveal>
+            <div>
+              <span class="font-mono" style="font-size: 0.72rem; font-weight: 700;">PACK INICIAL</span>
+              <h3 style="margin: 6px 0 0; font-size: 1.25rem;">Validación UGC Base</h3>
+              <div class="pack-price tabular">$50 <span style="font-size: 0.95rem; font-weight: 700; color: var(--ink-soft);">USD</span></div>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Para testear mensaje y producto con entrega vertical lista para feed.</p>
+              <ul class="pack-list">
+                <li><strong>✓</strong><span>Entrega vertical 9:16 lista para pauta o orgánico</span></li>
+                <li><strong>✓</strong><span>Estructura de guion enfocada en los primeros 3s</span></li>
+                <li><strong>✓</strong><span>Edición nativa con subtítulos de retención</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-light select-pack-btn" data-pack="Validación UGC Base ($50 USD)" style="width: 100%;">Elegir Pack $50</button>
+          </article>
+
+          <article class="pack-card is-featured" data-reveal>
+            <div>
+              <span class="font-mono" style="font-size: 0.72rem; font-weight: 700; color: var(--flame);">★ MÁS SOLICITADO PARA PAUTA</span>
+              <h3 style="margin: 6px 0 0; font-size: 1.25rem;">Sprint Conversión Multi-Hook</h3>
+              <div class="pack-price tabular">$100 <span style="font-size: 0.95rem; font-weight: 700; color: var(--ink-soft);">USD</span></div>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Variaciones diseñadas para combatir fatiga creativa y validar ganador en Meta/TikTok Ads.</p>
+              <ul class="pack-list">
+                <li><strong>✓</strong><span>Múltiples ganchos de apertura intercambiables</span></li>
+                <li><strong>✓</strong><span>Demostración directa de beneficio + objeción resuelta</span></li>
+                <li><strong>✓</strong><span>Llamado directo optimizado para WhatsApp / DM</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-brutal select-pack-btn" data-pack="Sprint Conversión ($100 USD)" style="width: 100%;">Elegir Pack $100</button>
+          </article>
+
+          <article class="pack-card" data-reveal>
+            <div>
+              <span class="font-mono" style="font-size: 0.72rem; font-weight: 700;">SINERGIA MOVA / MUBA</span>
+              <h3 style="margin: 6px 0 0; font-size: 1.25rem;">Imagen de Marca + Campaña Full</h3>
+              <div class="pack-price tabular">$150 <span style="font-size: 0.95rem; font-weight: 700; color: var(--ink-soft);">USD</span></div>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Paquete tope en alianza directa con Mova / Muba Works combinando dirección de imagen y UGC.</p>
+              <ul class="pack-list">
+                <li><strong>✓</strong><span>Integración de modelo digital o talento no sexualizado</span></li>
+                <li><strong>✓</strong><span>Suite completa de clips + visuales de apoyo</span></li>
+                <li><strong>✓</strong><span>Alineación estética de marca corporativa</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-volt select-pack-btn" data-pack="Imagen + Campaña Full ($150 USD)" style="width: 100%;">Elegir Pack $150</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SINERGIA MOVA / MUBA WORKS -->
+    <section id="sinergia" class="band band-paper">
+      <div class="container">
+        <div class="synergy-box" data-reveal>
+          <div>
+            <span class="font-mono" style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase;">Sinergia Operativa de Holding</span>
+            <h2 class="font-display" style="margin: 8px 0 12px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1;">Latam Know × Mova Works (Muba Works)</h2>
+            <p style="margin: 0; font-size: 0.96rem;">
+              Empaquetamos campañas completas combinando la red de creadores UGC de <strong>Latam Know</strong> con la agencia de imagen, modelos digitales 8K RAW y promotoras no sexualizadas de <strong>Mova / Muba Works</strong> para maximizar cobertura comercial.
             </p>
           </div>
-          <a href="/MovaWorks" class="btn" style="background: var(--acid); color: var(--ink); border-color: var(--acid);">Explorar Mova / Muba Works ↗</a>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/MovaWorks" class="btn btn-light" style="width: 100%; background: #FFFFFF;">Explorar Catálogo Mova Works →</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="calculadora" class="section section-ink">
+    <!-- CALCULADORA DUAL MARCAS / GESTORAS -->
+    <section id="calculadora" class="band band-dark">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker" style="color: var(--acid);">// Marcas vs. Gestoras y Creadores</span>
-          <h2 class="title">Calcula paquetes ($50–$150) o ingresos por cierre ($20–$30)</h2>
+        <div class="sec-head" data-reveal>
+          <span class="sec-tag">Simulador Dual Operativo</span>
+          <h2 class="sec-title">Proyecta costo por campaña o ganancia como gestora / promotora</h2>
+          <p class="sec-desc">Cambia de modo entre compra para marca e ingreso referencial por paquete cerrado ($20 a $30 USD por entrega).</p>
         </div>
 
-        <div class="dual-shell">
-          <div style="display: grid; gap: 18px;">
-            <div class="mode-switch">
-              <button type="button" class="mode-btn active" data-mode="marca">Soy Marca (Contratar Packs)</button>
-              <button type="button" class="mode-btn" data-mode="gestora">Gestora / Creadora ($20–$30)</button>
-            </div>
+        <div class="calc-shell" data-reveal>
+          <div class="mode-switch" role="tablist">
+            <button type="button" class="mode-btn is-active" data-mode="brand">Modo Marca / Empresa</button>
+            <button type="button" class="mode-btn" data-mode="gestora">Modo Gestora / Promotora ($20–$30)</button>
+          </div>
 
+          <div class="calc-grid">
             <div>
-              <div style="display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 8px;">
-                <span id="lk-slider-lbl">Paquetes Cerrados / Entregas:</span>
-                <strong id="lk-qty-lbl" style="font-family: var(--font-mono); color: var(--acid);">4 Paquetes</strong>
+              <div style="margin-bottom: 20px;">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 8px;">
+                  <label for="lkQty">Paquetes UGC por mes</label>
+                  <span class="font-mono" style="color: var(--volt);" id="outQty">4 packs/mes</span>
+                </div>
+                <input id="lkQty" type="range" min="1" max="30" value="4" style="width: 100%; accent-color: var(--volt);" />
               </div>
-              <input type="range" id="lk-qty" min="1" max="20" step="1" value="4" style="width: 100%; accent-color: #D9F99D; cursor: pointer;" />
-            </div>
 
-            <p id="lk-mode-desc" style="font-size: 0.9rem; color: #D4D4D8;">
-              Inversión modular en entregas cerradas ($50 a $150 USD por paquete) con creadores reales y enfoque directo a respuesta comercial.
-            </p>
-          </div>
-
-          <div class="out-card">
-            <div class="kpi-grid">
-              <div class="kpi-box">
-                <small id="lk-k1-lbl">Rango por Entrega</small>
-                <strong id="lk-k1-val">$50 – $150</strong>
-              </div>
-              <div class="kpi-box">
-                <small id="lk-k2-lbl">Total Estimado</small>
-                <strong id="lk-k2-val">$200 – $600 USD</strong>
-              </div>
-            </div>
-            <button type="button" id="lk-sync-btn" class="btn" style="width: 100%; background: var(--acid); color: var(--ink); border-color: var(--acid);">
-              Pasar Configuración al Formulario →
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="conectar" class="section">
-      <div class="container">
-        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
-          <span class="kicker">// Solicitud Latam Know</span>
-          <h2 class="title">Activa tu paquete UGC o únete como gestora/creador</h2>
-        </div>
-
-        <div class="form-box">
-          <form id="lk-form">
-            <div class="form-row">
-              <div class="fg">
-                <label for="lk-role">Perfil / Modalidad *</label>
-                <select id="lk-role" class="ctrl" required>
-                  <option value="Pack Inicio UGC ($50 USD)">Marca — Pack Inicio UGC ($50 USD)</option>
-                  <option value="Pack Tracción UGC ($100 USD)">Marca — Pack Tracción UGC ($100 USD)</option>
-                  <option value="Pack Escala UGC + Mova ($150 USD)">Marca — Pack Escala UGC + Mova/Muba ($150 USD)</option>
-                  <option value="Gestora / Promotora Comercial ($20-$30 por cierre)">Gestora / Promotora — Comercializar Packs ($20–$30)</option>
-                  <option value="Creador UGC — Postulación Red Latam Know">Creador UGC — Postularme a la Red</option>
+              <div id="brandControls">
+                <label for="lkPackVal" style="display: block; font-weight: 700; margin-bottom: 8px;">Nivel de paquete ($50 / $100 / $150 USD)</label>
+                <select id="lkPackVal" style="width: 100%; padding: 12px; border-radius: 10px; background: #0B0B0D; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.25); font-family: inherit;">
+                  <option value="50">$50 USD — Pack Validación UGC Base</option>
+                  <option value="100" selected>$100 USD — Sprint Conversión Multi-Hook</option>
+                  <option value="150">$150 USD — Co-Producción Mova / Muba Works</option>
                 </select>
               </div>
-              <div class="fg">
-                <label for="lk-name">Nombre / Marca *</label>
-                <input id="lk-name" class="ctrl" type="text" required placeholder="Tu nombre o empresa" />
+
+              <div id="gestoraControls" style="display: none;">
+                <label for="lkCommVal" style="display: block; font-weight: 700; margin-bottom: 8px;">Margen referencial por paquete cerrado ($20 – $30 USD)</label>
+                <select id="lkCommVal" style="width: 100%; padding: 12px; border-radius: 10px; background: #0B0B0D; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.25); font-family: inherit;">
+                  <option value="20">$20 USD por paquete cerrado</option>
+                  <option value="25" selected>$25 USD por paquete cerrado</option>
+                  <option value="30">$30 USD por paquete cerrado (tope referencial)</option>
+                </select>
               </div>
             </div>
-            <div class="form-row">
-              <div class="fg">
-                <label for="lk-wa">WhatsApp *</label>
-                <input id="lk-wa" class="ctrl" type="tel" required placeholder="+58 412 0000000" />
-              </div>
-              <div class="fg">
-                <label for="lk-email">Correo Electrónico *</label>
-                <input id="lk-email" class="ctrl" type="email" required placeholder="contacto@marca.com" />
-              </div>
+
+            <div class="calc-result-card tabular">
+              <span class="font-mono" style="font-size: 0.72rem; color: #A1A1AA;" id="calcLabelTop">INVERSIÓN TOTAL vs RODAJE TRADICIONAL</span>
+              <div class="calc-big" id="calcMainVal" style="margin: 10px 0 8px;">$400 USD</div>
+              <p id="calcSubNote" style="margin: 0 0 18px; font-size: 0.88rem; color: #D4D4D8;">
+                Frente a un rodaje tradicional de estudio ($800+/pieza), mantienes un flujo constante de testeos creativos sin inmovilizar capital.
+              </p>
+              <button type="button" id="attachCalcBtn" class="btn btn-volt" style="width: 100%;">Adjuntar Escenario al Brief</button>
             </div>
-            <div class="form-row">
-              <div class="fg">
-                <label for="lk-social">Instagram / TikTok</label>
-                <input id="lk-social" class="ctrl" type="text" placeholder="@usuario o enlace" />
-              </div>
-              <div class="fg">
-                <label for="lk-volume">Volumen / Notas rápidas</label>
-                <input id="lk-volume" class="ctrl" type="text" value="4 paquetes ($200 - $600 USD)" />
-              </div>
-            </div>
-            <div class="fg" style="margin-bottom: 16px;">
-              <label for="lk-notes">Producto, objetivo o experiencia frente a cámara</label>
-              <textarea id="lk-notes" class="ctrl" placeholder="Cuéntanos sobre tu producto o tu perfil comercial/UGC..."></textarea>
-            </div>
-            <button id="lk-submit" type="submit" class="btn btn-ink" style="width: 100%; padding: 15px 24px; font-size: 0.98rem;">
-              Enviar Solicitud a Latam Know →
-            </button>
-            <p id="lk-status" class="status-msg"></p>
-          </form>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- BRIEF INTAKE -->
+    <section id="brief" class="band band-paper">
+      <div class="container form-wrap">
+        <div data-reveal>
+          <span class="sec-tag">Mesa de Producción</span>
+          <h2 class="sec-title">Activa tu primera entrega UGC o postúlate a la red</h2>
+          <p class="sec-desc" style="margin-bottom: 20px;">Tu solicitud entra directo al flujo operativo de Latam Know dentro de Kreatek Holding para asignación de creadores o coordinación conjunta con Mova / Muba Works.</p>
+          <ul style="padding-left: 18px; color: var(--ink-soft); font-size: 0.94rem;">
+            <li>Especifica tu producto, canal objetivo y rango de paquete ($50–$150 USD).</li>
+            <li>O indica si deseas operar comercialmente bajo el esquema de gestora/promotora.</li>
+          </ul>
+        </div>
+
+        <form id="lkForm" class="form-panel" novalidate data-reveal>
+          <div class="field">
+            <label for="lkPerfil">Modalidad de Solicitud</label>
+            <select id="lkPerfil">
+              <option value="Marca — Sprint Conversión ($100 USD)">Marca — Pack Conversión ($100 USD)</option>
+              <option value="Marca — Validación UGC Base ($50 USD)">Marca — Validación UGC ($50 USD)</option>
+              <option value="Marca — Imagen + Campaña Mova Works ($150 USD)">Marca — Co-Producción Mova Works ($150 USD)</option>
+              <option value="Gestora / Promotora ($20–$30 por pack)">Gestora / Promotora — Red Comercial</option>
+              <option value="Creador(a) UGC para Latam Know">Creador(a) UGC — Postulación Talento</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lkNombre">Nombre o Marca *</label>
+            <input id="lkNombre" type="text" required placeholder="Ej. Valeria Ríos / Marca Beauty" />
+          </div>
+          <div class="field">
+            <label for="lkWhatsapp">WhatsApp *</label>
+            <input id="lkWhatsapp" type="tel" required placeholder="+58 / +57 / +52 / +1 ..." />
+          </div>
+          <div class="field">
+            <label for="lkEmail">Correo Electrónico</label>
+            <input id="lkEmail" type="email" placeholder="contacto@tumarca.com" />
+          </div>
+          <div class="field">
+            <label for="lkMensaje">Producto, formato u objetivo de campaña</label>
+            <textarea id="lkMensaje" rows="3" placeholder="Ej. Necesitamos 4 clips UGC para pauta en Instagram y WhatsApp..."></textarea>
+          </div>
+          <button type="submit" id="lkSubmit" class="btn btn-brutal" style="width: 100%; padding: 15px;">Enviar Brief a Latam Know</button>
+          <div id="lkFeedback" class="feedback" role="status" aria-live="polite"></div>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer>
     <div class="container footer-inner">
       <div>
-        <strong style="color: #FFFFFF; font-family: var(--font-display);">LATAM KNOW</strong>
-        <p style="font-size: 0.82rem; margin-top: 4px;">Agencia UGC de <a href="/" style="color: var(--acid);">KREATEK Holding (kreatek.lat)</a></p>
+        <strong class="font-display" style="font-size: 1.05rem;">LATAM KNOW · UGC AGENCY</strong>
+        <p style="margin: 4px 0 0; font-size: 0.82rem; color: var(--ink-soft);">Producción creativa y distribución UGC en sinergia con Mova / Muba Works.</p>
       </div>
-      <div class="footer-links">
-        <a href="/">Holding</a>
-        <a href="/MovaWorks">Mova / Muba Works</a>
-        <a href="/nexgendynamicAI">NextGen AI</a>
-        <a href="/GrowthPartnerHouse">Growth Partner</a>
-        <a href="/KreatekDevelopingSystems">Dev Systems</a>
-      </div>
+      <a href="/" class="kreatek-seal">
+        <img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="24" height="24" />
+        <span>Unidad de Negocio de Kreatek Holding</span>
+      </a>
     </div>
   </footer>
 
+  <div class="mobile-sticky">
+    <div style="font-size: 0.78rem; line-height: 1.2;">
+      <strong style="color: var(--volt); font-family: 'JetBrains Mono', monospace; display: block;">Packs $50–$150 USD</strong>
+      <span>UGC + Mova Works</span>
+    </div>
+    <a href="#brief" class="btn btn-volt" style="padding: 9px 15px; font-size: 0.82rem;">Pedir Campaña</a>
+  </div>
+
   <script>
-    (function () {
-      let mode = 'marca';
-      const qtySlider = document.getElementById('lk-qty');
-      const modeBtns = document.querySelectorAll('.mode-btn');
+    (() => {
+      const menuBtn = document.getElementById('menuBtn');
+      const drawer = document.getElementById('mobileDrawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', () => drawer.classList.toggle('is-open'));
+        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open')));
+      }
+
+      // Hero 9:16 Ad-Lab Phase Switcher
+      const phaseData = {
+        hook: {
+          img: '/nexgendynamicAI/assets/model-03-lifestyle-outdoor.webp',
+          badge: '00:00 — 00:03 · HOOK',
+          caption: '"Si tu anuncio parece comercial de TV, el usuario desliza en 1.2 segundos."'
+        },
+        proof: {
+          img: '/nexgendynamicAI/assets/model-05-beauty.webp',
+          badge: '00:04 — 00:12 · DEMO + PRUEBA',
+          caption: '"Mira cómo se aplica en vivo sin filtros plásticos ni promesas exageradas."'
+        },
+        cta: {
+          img: '/nexgendynamicAI/assets/model-01-ejecutiva.webp',
+          badge: '00:13 — 00:20 · CONVERSIÓN',
+          caption: '"Toca el botón debajo y recibe disponibilidad + pack cerrado por WhatsApp."'
+        }
+      };
+
+      const reelImg = document.getElementById('reelPreviewImg');
+      const reelBadge = document.getElementById('reelTimeBadge');
+      const reelCaption = document.getElementById('reelCaption');
+      document.querySelectorAll('.script-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.script-tab').forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          const d = phaseData[btn.dataset.phase] || phaseData.hook;
+          reelImg.src = d.img;
+          reelBadge.textContent = d.badge;
+          reelCaption.textContent = d.caption;
+        });
+      });
+
+      // Pack selection shortcut
+      document.querySelectorAll('.select-pack-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.pack;
+          const sel = document.getElementById('lkPerfil');
+          if (sel) {
+            for (const opt of sel.options) {
+              if (opt.value.includes(val.split('(')[1]?.replace(')', '') || '')) {
+                sel.value = opt.value;
+                break;
+              }
+            }
+          }
+          document.getElementById('brief').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Dual Mode Calculator
+      let calcMode = 'brand';
+      const qtyEl = document.getElementById('lkQty');
+      const packEl = document.getElementById('lkPackVal');
+      const commEl = document.getElementById('lkCommVal');
+      const outQty = document.getElementById('outQty');
+      const mainVal = document.getElementById('calcMainVal');
+      const labelTop = document.getElementById('calcLabelTop');
+      const subNote = document.getElementById('calcSubNote');
 
       function updateCalc() {
-        const qty = Number(qtySlider.value);
-        document.getElementById('lk-qty-lbl').textContent = qty + (qty === 1 ? ' Paquete' : ' Paquetes');
-        if (mode === 'marca') {
-          document.getElementById('lk-k1-lbl').textContent = 'Tarifa por Entrega';
-          document.getElementById('lk-k1-val').textContent = '$50 – $150';
-          document.getElementById('lk-k2-lbl').textContent = 'Presupuesto Estimado';
-          document.getElementById('lk-k2-val').textContent = `$${qty * 50} – $${qty * 150} USD`;
-          document.getElementById('lk-volume').value = `${qty} entregas ($${qty * 50} - $${qty * 150} USD)`;
+        const qty = Number(qtyEl.value);
+        outQty.textContent = qty + (qty === 1 ? ' pack/mes' : ' packs/mes');
+
+        if (calcMode === 'brand') {
+          const unit = Number(packEl.value);
+          const total = qty * unit;
+          const traditional = qty * 800;
+          labelTop.textContent = 'PRESUPUESTO LATAM KNOW vs ESTUDIO TRADICIONAL';
+          mainVal.textContent = `$${total.toLocaleString('en-US')} USD`;
+          subNote.textContent = `Equivalente en rodaje tradicional (~$800/pieza): $${traditional.toLocaleString('en-US')} USD. Ahorras caja para invertir directamente en pauta.`;
         } else {
-          document.getElementById('lk-k1-lbl').textContent = 'Ganancia / Paquete';
-          document.getElementById('lk-k1-val').textContent = '$20 – $30 USD';
-          document.getElementById('lk-k2-lbl').textContent = 'Ingreso Estimado';
-          document.getElementById('lk-k2-val').textContent = `$${qty * 20} – $${qty * 30} USD`;
-          document.getElementById('lk-volume').value = `Meta ${qty} cierres ($${qty * 20} - $${qty * 30} USD)`;
+          const margin = Number(commEl.value);
+          const income = qty * margin;
+          labelTop.textContent = 'GANANCIA REFERENCIAL PARA GESTORA / PROMOTORA';
+          mainVal.textContent = `+$${income.toLocaleString('en-US')} USD / mes`;
+          subNote.textContent = `Calculado sobre ${qty} entregas cerradas con margen unitario de $${margin} USD por paquete entre $50 y $150 USD.`;
         }
       }
 
-      modeBtns.forEach(btn => {
+      document.querySelectorAll('.mode-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          modeBtns.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          mode = btn.dataset.mode;
-          document.getElementById('lk-mode-desc').textContent = mode === 'marca'
-            ? 'Inversión modular en entregas cerradas ($50 a $150 USD por paquete) con creadores reales y enfoque directo a respuesta comercial.'
-            : 'Esquema referencial de $20 a $30 USD por paquete cerrado cuando canalizas marcas hacia Latam Know y Mova/Muba Works.';
-          if (mode === 'gestora') {
-            document.getElementById('lk-role').value = 'Gestora / Promotora Comercial ($20-$30 por cierre)';
-          } else {
-            document.getElementById('lk-role').value = 'Pack Tracción UGC ($100 USD)';
-          }
+          document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          calcMode = btn.dataset.mode;
+          document.getElementById('brandControls').style.display = calcMode === 'brand' ? 'block' : 'none';
+          document.getElementById('gestoraControls').style.display = calcMode === 'gestora' ? 'block' : 'none';
           updateCalc();
         });
       });
-
-      document.querySelectorAll('.select-pkg').forEach(b => {
-        b.addEventListener('click', () => {
-          document.getElementById('lk-role').value = b.dataset.pkg;
-          document.getElementById('conectar').scrollIntoView({ behavior: 'smooth' });
-        });
-      });
-
-      qtySlider.addEventListener('input', updateCalc);
+      [qtyEl, packEl, commEl].forEach(el => el && el.addEventListener('input', updateCalc));
       updateCalc();
 
-      document.getElementById('lk-sync-btn').addEventListener('click', () => {
-        document.getElementById('conectar').scrollIntoView({ behavior: 'smooth' });
+      let calcSummary = '';
+      document.getElementById('attachCalcBtn').addEventListener('click', () => {
+        calcSummary = calcMode === 'brand'
+          ? `Calculadora Marca -> ${qtyEl.value} packs de $${packEl.value} USD (${mainVal.textContent})`
+          : `Calculadora Gestora -> ${qtyEl.value} packs cerrados a $${commEl.value} USD de comisión (${mainVal.textContent})`;
+        document.getElementById('lkMensaje').value = calcSummary;
+        document.getElementById('brief').scrollIntoView({ behavior: 'smooth' });
       });
 
-      const form = document.getElementById('lk-form');
+      // Submit Form
+      const form = document.getElementById('lkForm');
+      const fb = document.getElementById('lkFeedback');
+      const btn = document.getElementById('lkSubmit');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const statusEl = document.getElementById('lk-status');
-        const btn = document.getElementById('lk-submit');
+        const perfil = document.getElementById('lkPerfil').value;
+        const nombre = document.getElementById('lkNombre').value.trim();
+        const whatsapp = document.getElementById('lkWhatsapp').value.trim();
+        const email = document.getElementById('lkEmail').value.trim();
+        const msg = document.getElementById('lkMensaje').value.trim();
+
+        if (!nombre || !whatsapp) {
+          fb.className = 'feedback err';
+          fb.textContent = 'Ingresa tu nombre y número de WhatsApp para continuar.';
+          return;
+        }
+        const orig = btn.textContent;
         btn.disabled = true;
-        statusEl.style.color = '#0D0D10';
-        statusEl.textContent = 'Enviando solicitud a Latam Know...';
+        btn.textContent = 'Enviando brief…';
+        fb.className = 'feedback';
 
         try {
           const res = await fetch('/api/leads', {
@@ -569,32 +1033,41 @@
             body: JSON.stringify({
               action: 'submit',
               subdominio: 'LatamKnow',
-              subdominioLabel: 'Latam Know (UGC)',
-              categoria: 'Agencia UGC ($50-$150 USD)',
-              nombre: document.getElementById('lk-name').value.trim(),
-              whatsapp: document.getElementById('lk-wa').value.trim(),
-              email: document.getElementById('lk-email').value.trim(),
-              interes: document.getElementById('lk-role').value,
+              subdominioLabel: 'Latam Know (UGC Agency)',
+              categoria: 'Contenido UGC & Distribución',
+              nombre,
+              whatsapp,
+              email,
+              interes: perfil,
               detalles: {
-                Perfil_Social: document.getElementById('lk-social').value.trim() || 'No indicado',
-                Volumen_Configurado: document.getElementById('lk-volume').value.trim(),
-                Notas: document.getElementById('lk-notes').value.trim() || 'Sin detalle'
+                Modalidad: perfil,
+                Escenario_Calculado: calcSummary || 'No adjuntado',
+                Brief: msg || 'Sin detalle adicional'
               },
               origenUrl: window.location.href
             })
           });
           const data = await res.json().catch(() => ({ ok: false }));
-          if (!res.ok || !data.ok) throw new Error('Error');
-          statusEl.style.color = '#047857';
-          statusEl.textContent = 'Registro confirmado en Latam Know. Coordinación te contactará pronto.';
+          if (!res.ok || !data.ok) throw new Error('Err');
+          fb.className = 'feedback ok';
+          fb.textContent = `¡Solicitud recibida, ${nombre}! Coordinaremos tu entrega UGC por WhatsApp.`;
           form.reset();
         } catch (_) {
-          statusEl.style.color = '#DC2626';
-          statusEl.textContent = 'No se pudo completar el registro. Intenta de nuevo.';
+          fb.className = 'feedback err';
+          fb.textContent = 'No se pudo enviar en este momento. Intenta nuevamente.';
         } finally {
           btn.disabled = false;
+          btn.textContent = orig;
         }
       });
+
+      const rev = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(es => {
+          es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
+        }, { threshold: 0.12 });
+        rev.forEach(el => io.observe(el));
+      } else { rev.forEach(el => el.classList.add('is-visible')); }
     })();
   </script>
 </body>

@@ -2,558 +2,779 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#FF5400" />
-  <title>Mova Works (Muba Works) | Modelos Digitales 8K RAW, Cuentas UGC &amp; Promotoras No Sexualizadas</title>
-  <meta name="description" content="Mova Works / Muba Works (KREATEK Holding). Agencia de imagen comercial, catálogo de modelos digitales 8K RAW (Maya, Sarah, Elena, Chloe, Isabella, Sophia, Olivia), promotoras no sexualizadas y red UGC Instagram ($50–$150 USD)." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://kreatek.lat/MovaWorks" />
-
-  <meta property="og:locale" content="es_LA" />
-  <meta property="og:site_name" content="Mova Works / Muba Works — KREATEK Holding" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://kreatek.lat/MovaWorks" />
-  <meta property="og:title" content="Mova Works / Muba Works | Talento No Sexualizado, Modelos 8K RAW &amp; UGC" />
-  <meta property="og:description" content="Imagen comercial profesional, catálogo 8K RAW sin suavizado de piel (Maya + roster) y paquetes UGC $50–$150 USD junto a Latam Know." />
-  <meta property="og:image" content="https://kreatek.lat/MovaWorks/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mova Works / Muba Works | KREATEK Holding" />
-  <meta name="twitter:image" content="https://kreatek.lat/MovaWorks/og-image.png" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mova Works (Muba Works) | Agencia de Imagen, Modelos 8K RAW &amp; Promotoras — Kreatek</title>
+  <meta name="description" content="Mova Works / Muba Works: agencia de imagen, catálogo de modelos digitales 8K RAW (Maya, Sarah, Elena, Chloe, Isabella, Sophia, Olivia) y promotoras no sexualizadas dentro de Kreatek Holding." />
+  <meta name="theme-color" content="#FF5500" />
   <link rel="icon" type="image/jpeg" href="/MovaWorks/assets/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --white: #FFFFFF;
-      --stone: #F7F5F2;
-      --graphite: #111214;
-      --slate: #52525B;
-      --orange: #FF5400;
-      --orange-dark: #D94600;
-      --line: #E6E3DD;
-      --font-display: 'Outfit', system-ui, sans-serif;
-      --font-sans: 'Inter', system-ui, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
+      --pearl: #FFFFFF;
+      --stone: #F7F6F3;
+      --onyx: #0B0B0E;
+      --charcoal: #18181D;
+      --ink: #111114;
+      --ink-soft: #52525B;
+      --orange: #FF5500;
+      --orange-deep: #DC4900;
+      --orange-soft: rgba(255, 85, 0, 0.1);
+      --border: #E5E4DF;
+      --radius-lg: 22px;
+      --radius-md: 14px;
     }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; overflow-x: clip; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: var(--font-sans);
-      background: var(--white);
-      color: var(--graphite);
-      line-height: 1.6;
-      overflow-x: clip;
-      -webkit-font-smoothing: antialiased;
+      margin: 0;
+      background: var(--pearl);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: 72px;
     }
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; cursor: pointer; }
-    img { display: block; max-width: 100%; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 18px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
 
-    .header {
+    .font-display { font-family: 'Outfit', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+    @media (min-width: 768px) { .container { padding: 0 32px; } }
+
+    /* Header */
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 60;
       background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line);
+      border-bottom: 1px solid var(--border);
     }
-    .nav-bar { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 12px; }
-    .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
-    .brand-logo {
-      width: 48px;
-      height: 48px;
-      border-radius: 13px;
-      background: var(--white);
-      border: 1px solid rgba(255, 84, 0, 0.25);
-      padding: 4px;
-      flex-shrink: 0;
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 16px;
     }
-    .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
-    .brand-txt strong { display: block; font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; line-height: 1.15; }
-    .brand-txt span { display: block; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--orange); font-weight: 700; }
-    .nav-links { display: none; gap: 24px; font-size: 0.88rem; font-weight: 600; color: var(--slate); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand-mark {
+      height: 44px;
+      padding: 4px 10px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-mark img { height: 32px; width: auto; object-fit: contain; display: block; }
+    .brand-text strong { display: block; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 0.96rem; line-height: 1.1; }
+    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
+
+    .nav-links { display: none; gap: 26px; align-items: center; }
+    @media (min-width: 960px) { .nav-links { display: flex; } }
+    .nav-links a { text-decoration: none; color: var(--ink-soft); font-weight: 600; font-size: 0.875rem; transition: color 0.18s; }
     .nav-links a:hover { color: var(--orange); }
-    .nav-actions { display: flex; align-items: center; gap: 8px; }
+
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 20px;
-      border-radius: 999px;
+      font-family: 'Outfit', sans-serif;
       font-weight: 700;
-      font-size: 0.88rem;
-      border: 1px solid transparent;
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
-      white-space: nowrap;
-    }
-    .btn-orange { background: var(--orange); color: var(--white); box-shadow: 0 12px 26px rgba(255, 84, 0, 0.24); }
-    .btn-orange:hover { background: var(--orange-dark); transform: translateY(-1px); }
-    .btn-outline { background: var(--white); color: var(--graphite); border-color: #D4D4D8; }
-    .btn-outline:hover { border-color: var(--orange); color: var(--orange); }
-    .nav-back {
-      display: none;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 8px 12px;
+      font-size: 0.9rem;
       border-radius: 999px;
-      border: 1px solid var(--line);
-      color: var(--slate);
+      padding: 12px 22px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.16s, background 0.18s, box-shadow 0.18s;
     }
+    .btn:active { transform: scale(0.98); }
+    .btn-orange { background: var(--orange); color: #FFFFFF; box-shadow: 0 12px 26px -10px rgba(255, 85, 0, 0.55); }
+    .btn-orange:hover { background: var(--orange-deep); }
+    .btn-dark { background: var(--onyx); color: #FFFFFF; }
+    .btn-dark:hover { background: #222229; }
+    .btn-outline { background: transparent; color: var(--ink); border-color: #D4D4D8; }
+    .btn-outline:hover { border-color: var(--onyx); }
 
-    /* Hero */
-    .hero {
-      padding: 48px 0 68px;
-      background:
-        radial-gradient(circle at 86% 14%, rgba(255, 84, 0, 0.08) 0%, transparent 45%),
-        linear-gradient(180deg, var(--stone) 0%, var(--white) 100%);
-      border-bottom: 1px solid var(--line);
+    .nav-desktop-cta { display: none; }
+    @media (min-width: 640px) { .nav-desktop-cta { display: inline-flex; } }
+    .mobile-menu-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--pearl); cursor: pointer;
     }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 38px; align-items: center; }
-    .pill-tag {
+    @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
+    .mobile-drawer { display: none; background: var(--pearl); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
+
+    /* Hero Editorial Fashion Grid */
+    .hero {
+      padding: 42px 0 64px;
+      background: linear-gradient(180deg, var(--stone) 0%, var(--pearl) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    @media (min-width: 960px) { .hero { padding: 64px 0 88px; } }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 38px;
+      align-items: center;
+    }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 52px; } }
+
+    .identity-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-family: var(--font-mono);
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      font-family: 'JetBrains Mono', monospace;
       font-size: 0.7rem;
       font-weight: 700;
-      letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--orange-dark);
-      background: rgba(255, 84, 0, 0.09);
-      border: 1px solid rgba(255, 84, 0, 0.28);
-      padding: 6px 13px;
-      border-radius: 999px;
-      margin-bottom: 16px;
+      color: var(--ink);
     }
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4.7vw, 3.55rem);
+    .identity-pill span.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+
+    h1.hero-title {
+      font-family: 'Outfit', sans-serif;
       font-weight: 800;
-      line-height: 1.07;
-      letter-spacing: -0.025em;
-      margin-bottom: 16px;
+      font-size: clamp(2.3rem, 4.9vw, 3.9rem);
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      margin: 18px 0 20px;
     }
-    .hero h1 span { color: var(--orange); }
-    .hero p { font-size: 1.04rem; color: var(--slate); max-width: 610px; margin-bottom: 24px; }
-    .hero-ctas { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
-    .hero-ctas .btn { width: 100%; padding: 14px 20px; }
-    .hero-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 1px solid var(--line); padding-top: 18px; max-width: 580px; }
-    .p-val { font-family: var(--font-display); font-size: clamp(1rem, 2.1vw, 1.38rem); font-weight: 800; }
-    .p-lbl { font-size: 0.76rem; color: var(--slate); }
+    h1.hero-title span { color: var(--orange); }
+    .hero-lead { font-size: clamp(1rem, 1.35vw, 1.12rem); color: var(--ink-soft); margin: 0 0 26px; max-width: 58ch; }
+    .hero-actions { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
+    @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: wrap; } }
+    .hero-actions .btn { padding: 14px 26px; }
 
-    .brand-showcase {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 26px;
-      padding: 24px;
-      box-shadow: 0 28px 60px rgba(17, 18, 20, 0.07);
+    .hero-specs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
     }
-    .logo-box {
-      background: var(--white);
-      border-radius: 18px;
-      border: 1px solid var(--line);
-      padding: 20px;
-      margin: 16px 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+    .spec-num { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.15rem, 2.2vw, 1.55rem); }
+    .spec-lbl { font-size: 0.76rem; color: var(--ink-soft); margin-top: 3px; }
+
+    /* Interactive Hero Fashion Lookbook Artifact */
+    .lookbook-widget {
+      background: var(--onyx);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: 0 28px 60px -24px rgba(11, 11, 14, 0.38);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
     }
-    .logo-box img { width: 205px; max-height: 165px; object-fit: contain; }
-    .stand-list { display: grid; gap: 10px; font-size: 0.87rem; color: var(--slate); }
-    .stand-item { display: flex; align-items: flex-start; gap: 10px; }
-    .dot-o { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); margin-top: 7px; flex-shrink: 0; }
-
-    /* Sections */
-    .section { padding: 66px 0; }
-    .section-stone { background: var(--stone); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .section-dark { background: var(--graphite); color: var(--white); }
-    .section-head { max-width: 720px; margin-bottom: 34px; }
-    .kicker { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 8px; }
-    .title { font-family: var(--font-display); font-size: clamp(1.7rem, 3.5vw, 2.5rem); font-weight: 800; line-height: 1.12; margin-bottom: 10px; }
-
-    /* Roster chips + 8K gallery */
-    .roster-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-    .roster-chip {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: var(--white);
-      border: 1px solid var(--line);
-      color: var(--graphite);
-    }
-    .roster-chip.core { background: var(--orange); color: var(--white); border-color: var(--orange); }
-
-    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 18px; }
-    .grid-4 { display: grid; grid-template-columns: 1fr; gap: 16px; }
-    .gallery-card {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 20px;
+    @media (min-width: 540px) { .lookbook-widget { grid-template-columns: 1.05fr 0.95fr; padding: 20px; } }
+    .lookbook-stage {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      border-radius: 16px;
       overflow: hidden;
-      transition: transform 0.18s ease, border-color 0.18s ease;
+      background: #1A1A20;
     }
-    .gallery-card:hover { transform: translateY(-4px); border-color: var(--orange); }
-    .gallery-img-wrap { aspect-ratio: 4/5; background: #18181B; overflow: hidden; }
-    .gallery-img-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
-    .gallery-body { padding: 16px; }
-
-    /* IG UGC Cards */
-    .ig-card {
-      background: #1B1C20;
-      border: 1px solid #2E3038;
-      border-radius: 18px;
-      padding: 20px;
+    .lookbook-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 14%;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+    .lookbook-stage:hover img { transform: scale(1.03); }
+    .lookbook-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(11, 11, 14, 0.8);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 85, 0, 0.5);
+    }
+    .lookbook-caption {
+      position: absolute;
+      inset: auto 10px 10px 10px;
+      background: rgba(11, 11, 14, 0.86);
+      backdrop-filter: blur(8px);
+      border-radius: 12px;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .lookbook-roster {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
-      transition: border-color 0.16s ease, transform 0.16s ease;
+      gap: 10px;
     }
-    .ig-card:hover { border-color: var(--orange); transform: translateY(-3px); }
-    .ig-handle { font-family: var(--font-mono); font-size: 0.96rem; font-weight: 700; color: #FFFFFF; }
-    .ig-badge { font-family: var(--font-mono); font-size: 0.68rem; color: #FDBA74; background: rgba(255, 84, 0, 0.16); padding: 4px 8px; border-radius: 6px; display: inline-block; align-self: flex-start; }
+    .roster-btn {
+      width: 100%;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #D4D4D8;
+      border-radius: 11px;
+      padding: 9px 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: background 0.18s, border-color 0.18s;
+    }
+    .roster-btn.is-active {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #FFFFFF;
+    }
 
-    .service-card {
-      background: var(--white);
-      border: 1px solid var(--line);
+    /* Sections */
+    section.band { padding: 68px 0; border-bottom: 1px solid var(--border); }
+    @media (min-width: 960px) { section.band { padding: 88px 0; } }
+    .band-stone { background: var(--stone); }
+    .band-dark { background: var(--onyx); color: #FFFFFF; border-bottom-color: rgba(255, 255, 255, 0.08); }
+
+    .sec-head { max-width: 760px; margin-bottom: 42px; }
+    .sec-kicker {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--orange);
+      margin-bottom: 8px;
+    }
+    h2.sec-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.95rem, 3.8vw, 2.95rem);
+      line-height: 1.07;
+      letter-spacing: -0.025em;
+      margin: 0 0 12px;
+    }
+    .sec-desc { color: var(--ink-soft); margin: 0; font-size: 1rem; }
+    .band-dark .sec-desc { color: #A1A1AA; }
+
+    /* Full 8K Grid */
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .model-card {
+      background: var(--pearl);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.22s, box-shadow 0.22s;
+    }
+    .model-card:hover { transform: translateY(-4px); box-shadow: 0 22px 44px -20px rgba(0,0,0,0.16); }
+    .model-photo {
+      aspect-ratio: 4 / 5;
+      background: #E5E4DF;
+      position: relative;
+      overflow: hidden;
+    }
+    .model-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; }
+    .model-central-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.64rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+    .model-body { padding: 18px; }
+    .model-body h3 { margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-size: 1.15rem; font-weight: 800; }
+    .model-body p { margin: 0 0 14px; font-size: 0.85rem; color: var(--ink-soft); }
+
+    /* IG Quick Reply Interactive Funnel */
+    .ig-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (min-width: 960px) { .ig-shell { grid-template-columns: 1fr 1fr; gap: 40px; } }
+    .ig-handles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+    .ig-btn {
+      text-align: left;
+      padding: 14px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.14);
+      color: #FFFFFF;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .ig-btn.is-active { background: var(--orange); border-color: var(--orange); }
+    .ig-btn strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.86rem; }
+    .ig-btn span { display: block; font-size: 0.74rem; opacity: 0.82; margin-top: 3px; }
+
+    .dm-mock {
+      background: #141419;
+      border: 1px solid rgba(255,255,255,0.16);
       border-radius: 20px;
-      padding: 24px;
+      padding: 20px;
+    }
+    .dm-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+    }
+    .dm-bubble {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 0.86rem;
+      line-height: 1.45;
+    }
+    .dm-in { background: rgba(255,255,255,0.08); color: #E4E4E7; max-width: 88%; }
+    .dm-qr { background: rgba(255, 85, 0, 0.18); border: 1px solid rgba(255, 85, 0, 0.45); color: #FFFFFF; margin-left: auto; max-width: 92%; }
+
+    /* Dual Monetization */
+    .monet-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    @media (min-width: 900px) { .monet-grid { grid-template-columns: 1fr 1fr; } }
+    .monet-card {
+      background: var(--pearl);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
     }
 
     /* Form */
-    .form-wrap { background: var(--white); border: 1px solid var(--line); border-radius: 24px; padding: 26px; max-width: 780px; margin: 0 auto; box-shadow: 0 24px 48px rgba(17, 18, 20, 0.06); }
-    .form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 14px; }
-    .fg label { display: block; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
-    .ctrl { width: 100%; height: 46px; border-radius: 12px; border: 1px solid #D4D4D8; background: #FAFAFA; padding: 0 14px; font-family: inherit; font-size: 0.94rem; color: var(--graphite); }
-    textarea.ctrl { height: auto; min-height: 92px; padding: 12px 14px; resize: vertical; }
-    .ctrl:focus { outline: none; border-color: var(--orange); background: var(--white); box-shadow: 0 0 0 3px rgba(255, 84, 0, 0.14); }
-    .status-msg { margin-top: 12px; text-align: center; font-weight: 700; font-size: 0.9rem; min-height: 22px; }
+    .intake-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
+    @media (min-width: 900px) { .intake-grid { grid-template-columns: 0.9fr 1.1fr; gap: 44px; } }
+    .form-box {
+      background: var(--pearl);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: 0 24px 50px -24px rgba(0,0,0,0.12);
+    }
+    @media (min-width: 640px) { .form-box { padding: 34px; } }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid #D4D4D8; background: var(--stone); color: var(--ink);
+      font-family: inherit; font-size: 0.92rem;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--orange); background: #FFFFFF; }
+    .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; }
+    .feedback.ok { display: block; background: #DCFCE7; color: #166534; }
+    .feedback.err { display: block; background: #FEE2E2; color: #991B1B; }
 
-    .footer { background: var(--graphite); color: #A1A1AA; padding: 42px 0; }
+    footer { background: var(--onyx); color: #A1A1AA; padding: 38px 0; }
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.85rem; }
-    .footer-links a:hover { color: var(--orange); }
+    @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
+    .kreatek-seal {
+      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px;
+      border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+      text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600;
+    }
+    .kreatek-seal img { width: 24px; height: 24px; border-radius: 6px; object-fit: cover; }
 
-    @media (min-width: 640px) {
-      .hero-ctas { flex-direction: row; }
-      .hero-ctas .btn { width: auto; }
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .mobile-sticky {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
+      background: rgba(11, 11, 14, 0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(255, 85, 0, 0.45);
+      padding: 10px 16px; display: flex; align-items: center; justify-content: space-between;
     }
-    @media (min-width: 768px) {
-      .nav-links { display: flex; }
-      .nav-back { display: inline-flex; }
-      .grid-3 { grid-template-columns: repeat(3, 1fr); }
-      .form-grid { grid-template-columns: repeat(2, 1fr); }
-      .footer-inner { flex-direction: row; align-items: center; }
-    }
-    @media (min-width: 1024px) {
-      .hero-grid { grid-template-columns: 1.25fr 0.9fr; gap: 48px; }
-      .grid-4 { grid-template-columns: repeat(4, 1fr); }
-    }
+    @media (min-width: 768px) { .mobile-sticky { display: none; } }
+
+    [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="container nav-bar">
+
+  <header class="site-header">
+    <div class="container nav-inner">
       <a href="#inicio" class="brand">
-        <div class="brand-logo">
-          <img src="/MovaWorks/assets/logo.jpg" alt="Mova Works Logo" />
-        </div>
-        <div class="brand-txt">
+        <span class="brand-mark">
+          <img src="/MovaWorks/assets/logo.jpg" alt="Logo oficial Mova Works / Muba Works" width="84" height="32" />
+        </span>
+        <span class="brand-text">
           <strong>Mova Works · Muba Works</strong>
-          <span>8K MODELS · UGC · PROMOTORAS</span>
-        </div>
+          <span>Agencia de Imagen &amp; 8K RAW</span>
+        </span>
       </a>
 
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#catalogo-8k">Modelos 8K</a>
-        <a href="#cuentas-ugc">Cuentas UGC</a>
-        <a href="#monetizacion">Paquetes &amp; Axis</a>
-        <a href="#booking">Booking</a>
+        <a href="#catalogo">Roster 8K RAW</a>
+        <a href="#ig-motor">Cuentas IG UGC</a>
+        <a href="#monetizacion">Paquetes &amp; Axis Nitro</a>
+        <a href="#reservar">Reservar Campaña</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="/" class="nav-back">← Holding</a>
-        <a href="#booking" class="btn btn-orange" style="padding: 9px 16px; font-size: 0.82rem;">Solicitar Booking</a>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <a href="#reservar" class="btn btn-orange nav-desktop-cta">Cotizar Talento / 8K</a>
+        <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Abrir menú">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
       </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="#catalogo">Catálogo 8K (Maya y 6 Perfiles)</a>
+      <a href="#ig-motor">Sistema IG Quick-Reply -> WhatsApp</a>
+      <a href="#monetizacion">Paquetes UGC &amp; Promotoras Axis Nitro</a>
+      <a href="#reservar" style="color: var(--orange);">Solicitar Campaña →</a>
     </div>
   </header>
 
-  <main id="inicio">
-    <section class="hero">
+  <main>
+    <!-- HERO LOOKBOOK -->
+    <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="pill-tag">Muba Works / Mova Works · Agencia de Imagen, Modelos 8K RAW y Promotoras No Sexualizadas</div>
-          <h1>Modelos digitales <span>8K RAW</span>, red UGC y promotoras corporativas sin sexualización.</h1>
-          <p>
-            <strong>Muba Works</strong> (operando también bajo su variante <strong>Mova Works</strong> dentro de KREATEK) es la agencia oficial de imagen comercial del holding: representamos promotoras no sexualizadas, operamos cuentas UGC activas en Instagram y desplegamos un catálogo propietario de modelos digitales en estándar <strong>8K RAW sin suavizado de piel</strong>.
+          <span class="identity-pill"><span class="dot"></span> Muba Works (Matriz Kreatek) · Variante Operativa Mova Works</span>
+
+          <h1 class="hero-title">
+            Imagen corporativa en <span>8K RAW</span> y representación comercial con ética real.
+          </h1>
+
+          <p class="hero-lead">
+            <strong>Mova Works / Muba Works</strong> representa modelos digitales hiperrealistas sin suavizado artificial de piel y promotoras estrictamente <strong>no sexualizadas</strong>, elevando campañas de marca y la fuerza de ventas de las unidades de Kreatek.
           </p>
-          <div class="hero-ctas">
-            <a href="#catalogo-8k" class="btn btn-orange">Ver Catálogo 8K RAW (Maya &amp; Roster) →</a>
-            <a href="#booking" class="btn btn-outline">Cotizar Campaña ($50–$150 USD)</a>
+
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-orange">Explorar Roster 8K (7 Modelos)</a>
+            <a href="#reservar" class="btn btn-outline">Cotizar Campaña o Activación</a>
           </div>
-          <div class="hero-pillars">
+
+          <div class="hero-specs tabular">
             <div>
-              <div class="p-val">Maya + 6</div>
-              <div class="p-lbl">Modelos digitales 8K RAW</div>
+              <div class="spec-num">8K RAW</div>
+              <div class="spec-lbl">Poros reales y cero suavizado plástico de piel</div>
             </div>
             <div>
-              <div class="p-val">4 Cuentas</div>
-              <div class="p-lbl">UGC activas en IG</div>
+              <div class="spec-num">7 Modelos</div>
+              <div class="spec-lbl">Maya (activo central) + Sarah, Elena, Chloe, Isabella, Sophia, Olivia</div>
             </div>
             <div>
-              <div class="p-val">$50–$150</div>
-              <div class="p-lbl">Packs con Latam Know</div>
+              <div class="spec-num">100% Pro</div>
+              <div class="spec-lbl">Política estricta no sexualizada de marca</div>
             </div>
           </div>
         </div>
 
-        <aside class="brand-showcase">
-          <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--line);">
-            <div>
-              <span style="font-family: var(--font-mono); font-size: 0.66rem; color: var(--orange); letter-spacing: 0.1em; text-transform: uppercase; display: block;">Muba Works / Mova Works</span>
-              <strong style="font-family: var(--font-display);">Identidad Oficial KREATEK</strong>
+        <!-- INTERACTIVE LOOKBOOK HERO ARTIFACT -->
+        <aside class="lookbook-widget" aria-label="Visor de roster 8K RAW">
+          <div class="lookbook-stage">
+            <img id="heroModelImg" src="/nexgendynamicAI/assets/model-01-ejecutiva.webp" alt="Maya — Activo central Mova / Muba Works 8K RAW" />
+            <span class="lookbook-badge" id="heroModelBadge">ACTIVO CENTRAL · 8K RAW</span>
+            <div class="lookbook-caption">
+              <strong id="heroModelName" style="display: block; font-family: 'Outfit', sans-serif; font-size: 1.05rem;">Maya · Embajadora Matriz</strong>
+              <span id="heroModelRole" style="display: block; font-size: 0.78rem; color: #D4D4D8;">Vocería B2B, campañas holding e imagen ejecutiva de alto nivel.</span>
             </div>
-            <span style="font-family: var(--font-mono); font-size: 0.66rem; padding: 4px 10px; border-radius: 999px; background: rgba(255, 84, 0, 0.1); color: var(--orange-dark); font-weight: 700;">8K + BTL + UGC</span>
           </div>
-          <div class="logo-box">
-            <img src="/MovaWorks/assets/logo.jpg" alt="Logo oficial Mova Works / Muba Works" />
-          </div>
-          <div class="stand-list">
-            <div class="stand-item"><span class="dot-o"></span><span><strong>Nombre Dual Holding:</strong> Identidad base <em>Muba Works</em> y marca operativa <em>Mova Works</em> unificadas bajo el mismo equipo.</span></div>
-            <div class="stand-item"><span class="dot-o"></span><span><strong>Criterio No Sexualizado:</strong> Estética editorial limpia y respetuosa enfocada en marcas serias y conversión comercial.</span></div>
-            <div class="stand-item"><span class="dot-o"></span><span><strong>Canalización Directa:</strong> Quick-Replies en Instagram dirigiendo marcas interesadas directo a WhatsApp y briefing.</span></div>
+
+          <div class="lookbook-roster">
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em;">ROSTER OFICIAL // SELECCIONA PERFIL</div>
+            <div style="display: flex; flex-direction: column; gap: 6px;">
+              <button type="button" class="roster-btn is-active" data-idx="0"><span>01 · Maya</span><span>Central ★</span></button>
+              <button type="button" class="roster-btn" data-idx="1"><span>02 · Sarah</span><span>Moda Editorial</span></button>
+              <button type="button" class="roster-btn" data-idx="2"><span>03 · Elena</span><span>Lifestyle Urban</span></button>
+              <button type="button" class="roster-btn" data-idx="3"><span>04 · Chloe</span><span>Fitness Studio</span></button>
+              <button type="button" class="roster-btn" data-idx="4"><span>05 · Isabella</span><span>Beauty &amp; Skin</span></button>
+              <button type="button" class="roster-btn" data-idx="5"><span>06 · Sophia</span><span>Media &amp; B2B</span></button>
+              <button type="button" class="roster-btn" data-idx="6"><span>07 · Olivia</span><span>Comercial Retail</span></button>
+            </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- CATALOGO DIGITAL 8K -->
-    <section id="catalogo-8k" class="section section-stone">
+    <!-- FULL 7 MODEL CATALOG -->
+    <section id="catalogo" class="band band-stone">
       <div class="container">
-        <div class="section-head">
-          <span class="kicker">// Catálogo Digital 8K RAW · Cero Suavizado de Piel</span>
-          <h2 class="title">Maya (Activo Central) y el roster completo en estándar 8K RAW</h2>
-          <p style="color: var(--slate);">Producción hiperrealista con micro-textura dérmica orgánica en coalición tecnológica con <a href="/nexgendynamicAI" style="color: var(--orange); font-weight: 700; text-decoration: underline;">NextGen Dynamics AI</a>.</p>
+        <div class="sec-head" data-reveal>
+          <span class="sec-kicker">Catálogo Digital Verificado</span>
+          <h2 class="sec-title">Estándar fotográfico 8K RAW sin piel plástica ni estética vulgar</h2>
+          <p class="sec-desc">Cada perfil mantiene textura dérmica orgánica y continuidad visual para posicionar tu marca con credibilidad frente a compradores reales.</p>
         </div>
 
-        <div class="roster-bar" aria-label="Roster de Modelos Digitales">
-          <span class="roster-chip core">★ Maya (Activo Central)</span>
-          <span class="roster-chip">Sarah</span>
-          <span class="roster-chip">Elena</span>
-          <span class="roster-chip">Chloe</span>
-          <span class="roster-chip">Isabella</span>
-          <span class="roster-chip">Sophia</span>
-          <span class="roster-chip">Olivia</span>
+        <div class="models-grid" id="modelsGrid"></div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM QUICK REPLY MOTOR -->
+    <section id="ig-motor" class="band band-dark">
+      <div class="container ig-shell">
+        <div data-reveal>
+          <span class="sec-kicker">Captación Activa en Redes</span>
+          <h2 class="sec-title" style="color: #FFFFFF;">Red UGC documentada con embudo DM → Quick-Reply → WhatsApp</h2>
+          <p class="sec-desc">Cuatro cuentas especializadas en Instagram operan respuestas rápidas automatizadas que canalizan cada prospecto comercial sin pérdida hacia WhatsApp.</p>
+
+          <div class="ig-handles">
+            <button type="button" class="ig-btn is-active" data-ig="@sarittaugc"><strong>@sarittaugc</strong><span>Showcase Beauty &amp; Lifestyle</span></button>
+            <button type="button" class="ig-btn" data-ig="@soffia_ugc"><strong>@soffia_ugc</strong><span>Demos Comerciales &amp; Hooks</span></button>
+            <button type="button" class="ig-btn" data-ig="@gime.ugc"><strong>@gime.ugc</strong><span>Campañas Marca &amp; Retail</span></button>
+            <button type="button" class="ig-btn" data-ig="@ariav_ceo"><strong>@ariav_ceo</strong><span>Posicionamiento B2B &amp; Alianzas</span></button>
+          </div>
         </div>
 
-        <div class="grid-3">
-          <article class="gallery-card">
-            <div class="gallery-img-wrap">
-              <img src="/nexgendynamicAI/assets/model-01-ejecutiva.webp" alt="Modelo Digital Ejecutiva Estándar 8K RAW" loading="lazy" />
-            </div>
-            <div class="gallery-body">
-              <span class="kicker" style="margin-bottom: 4px;">CORPORATIVO &amp; B2B</span>
-              <h3 style="font-family: var(--font-display); font-size: 1.08rem;">Retrato Ejecutivo 8K RAW</h3>
-              <p style="font-size: 0.86rem; color: var(--slate);">Piel natural sin suavizado plástico para servicios financieros, salud y empresas corporativas.</p>
-            </div>
+        <aside class="dm-mock" data-reveal aria-label="Simulador Quick-Reply Instagram a WhatsApp">
+          <div class="dm-head">
+            <span id="igMockHandle" style="color: var(--orange); font-weight: 700;">@sarittaugc · Instagram Direct</span>
+            <span style="color: #34D399;">Quick-Reply Activo</span>
+          </div>
+          <div class="dm-bubble dm-in" id="igInMsg">
+            "Hola, vimos tu video. Necesitamos paquete UGC + imagen de marca para nuestro catálogo."
+          </div>
+          <div class="dm-bubble dm-qr" id="igQrMsg">
+            <strong>Respuesta Rápida Enviada:</strong> "¡Gracias por escribir! Trabajamos packs cerrados de $50 a $150 USD junto a Latam Know &amp; Mova/Muba Works. Toca aquí para enviarte catálogo y cotizar por WhatsApp →"
+          </div>
+          <div style="margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #A1A1AA;">
+            Canalización directa sin fricción · Trazabilidad en holding Kreatek
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- DUAL MONETIZATION -->
+    <section id="monetizacion" class="band">
+      <div class="container">
+        <div class="sec-head" data-reveal>
+          <span class="sec-kicker">Modelos de Negocio Documentados</span>
+          <h2 class="sec-title">Dos frentes de ejecución comercial claros</h2>
+          <p class="sec-desc">Desde campañas empaquetadas con Latam Know hasta la arquitectura presencial diseñada para volumen.</p>
+        </div>
+
+        <div class="monet-grid">
+          <article class="monet-card" data-reveal>
+            <span class="font-mono" style="font-size: 0.74rem; color: var(--orange); font-weight: 700;">FRENTE 01 // SINERGIA LATAM KNOW</span>
+            <h3 style="margin: 10px 0; font-size: 1.35rem; font-family: 'Outfit', sans-serif;">Paquetes Imagen + UGC ($50 a $150 USD)</h3>
+            <p style="margin: 0 0 16px; color: var(--ink-soft); font-size: 0.94rem;">Comercialización conjunta de paquetes de imagen corporativa, modelos 8K y video creador de alto impacto con distribución multicanal junto a <a href="/LatamKnow" style="color: var(--orange); font-weight: 700;">Latam Know</a>.</p>
           </article>
 
-          <article class="gallery-card">
-            <div class="gallery-img-wrap">
-              <img src="/nexgendynamicAI/assets/model-02-lookbook.webp" alt="Lookbook Estudio Moda 8K RAW" loading="lazy" />
-            </div>
-            <div class="gallery-body">
-              <span class="kicker" style="margin-bottom: 4px;">RETAIL &amp; E-COMMERCE</span>
-              <h3 style="font-family: var(--font-display); font-size: 1.08rem;">Lookbook de Estudio</h3>
-              <p style="font-size: 0.86rem; color: var(--slate);">Exhibición textil de alta fidelidad sobre ciclorama blanco sin gastos de locación.</p>
-            </div>
-          </article>
-
-          <article class="gallery-card">
-            <div class="gallery-img-wrap">
-              <img src="/nexgendynamicAI/assets/model-05-beauty.webp" alt="Campaña Beauty Skincare 8K RAW" loading="lazy" />
-            </div>
-            <div class="gallery-body">
-              <span class="kicker" style="margin-bottom: 4px;">BEAUTY &amp; SKINCARE</span>
-              <h3 style="font-family: var(--font-display); font-size: 1.08rem;">Cuidado Facial &amp; Producto</h3>
-              <p style="font-size: 0.86rem; color: var(--slate);">Integración realista de productos cosméticos y textura epidérmica orgánica.</p>
-            </div>
+          <article class="monet-card" data-reveal>
+            <span class="font-mono" style="font-size: 0.74rem; color: var(--ink); font-weight: 700;">FRENTE 02 // ARQUITECTURA PLAN 15K</span>
+            <h3 style="margin: 10px 0; font-size: 1.35rem; font-family: 'Outfit', sans-serif;">Promotoras BTL &amp; Despliegue Axis Nitro</h3>
+            <p style="margin: 0 0 16px; color: var(--ink-soft); font-size: 0.94rem;">Frente diseñado dentro del Plan 15K para activar promotoras presenciales no sexualizadas comercializando suscripciones de <strong>Axis Nitro</strong> por volumen (fase actual bajo operación solopreneur del holding).</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CUENTAS UGC INSTAGRAM -->
-    <section id="cuentas-ugc" class="section section-dark">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">// Operación UGC Documentada en Instagram → WhatsApp</span>
-          <h2 class="title" style="color: #FFFFFF;">Cuentas activas generando flujo comercial diario</h2>
-          <p style="color: #CBD5E1;">Canalizamos marcas interesadas mediante Quick-Replies y enlaces directos en Instagram hacia atención comercial por WhatsApp.</p>
+    <!-- RESERVA & INTAKE -->
+    <section id="reservar" class="band band-stone">
+      <div class="container intake-grid">
+        <div data-reveal>
+          <span class="sec-kicker">Contratación y Talento</span>
+          <h2 class="sec-title">Solicita un modelo 8K o paquete Mova / Muba Works</h2>
+          <p class="sec-desc" style="margin-bottom: 18px;">Cuéntanos qué modelo del elenco o modalidad de campaña necesitas para enviarte propuesta formal por WhatsApp.</p>
         </div>
 
-        <div class="grid-4">
-          <article class="ig-card">
-            <span class="ig-badge">IG UGC ACTIVA</span>
-            <div class="ig-handle">@sarittaugc</div>
-            <p style="font-size: 0.84rem; color: #A1A1AA;">Embudo creativo UGC con respuestas rápidas hacia cotización directa para marcas.</p>
-            <a href="https://www.instagram.com/sarittaugc/" target="_blank" rel="noopener noreferrer" style="color: var(--orange); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Ver Perfil Instagram ↗</a>
-          </article>
-
-          <article class="ig-card">
-            <span class="ig-badge">IG UGC ACTIVA</span>
-            <div class="ig-handle">@soffia_ugc</div>
-            <p style="font-size: 0.84rem; color: #A1A1AA;">Demostración orgánica de productos y captación de prospectos B2B/B2C.</p>
-            <a href="https://www.instagram.com/soffia_ugc/" target="_blank" rel="noopener noreferrer" style="color: var(--orange); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Ver Perfil Instagram ↗</a>
-          </article>
-
-          <article class="ig-card">
-            <span class="ig-badge">IG UGC ACTIVA</span>
-            <div class="ig-handle">@gime.ugc</div>
-            <p style="font-size: 0.84rem; color: #A1A1AA;">Producción de piezas cortas 9:16 integradas con paquetes de Latam Know.</p>
-            <a href="https://www.instagram.com/gime.ugc/" target="_blank" rel="noopener noreferrer" style="color: var(--orange); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Ver Perfil Instagram ↗</a>
-          </article>
-
-          <article class="ig-card">
-            <span class="ig-badge">IG CEO / MARCA</span>
-            <div class="ig-handle">@ariav_ceo</div>
-            <p style="font-size: 0.84rem; color: #A1A1AA;">Comunicación ejecutiva, liderazgo comercial y canalización directa hacia WhatsApp.</p>
-            <a href="https://www.instagram.com/ariav_ceo/" target="_blank" rel="noopener noreferrer" style="color: var(--orange); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Ver Perfil Instagram ↗</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- MODELOS DE MONETIZACION -->
-    <section id="monetizacion" class="section section-stone">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">// Sinergias y Monetización del Holding</span>
-          <h2 class="title">Cómo desplegamos campañas e imagen comercial</h2>
-        </div>
-
-        <div class="grid-3">
-          <article class="service-card">
-            <span class="kicker" style="margin-bottom: 6px;">ALIANZA LATAM KNOW · $50–$150 USD</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">Paquetes UGC e Imagen</h3>
-            <p style="font-size: 0.9rem; color: var(--slate); margin-bottom: 14px;">Empaquetamos producción UGC e imagen de marca entre $50 y $150 USD en coordinación directa con Latam Know.</p>
-            <a href="/LatamKnow" style="color: var(--orange-dark); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Ir a Latam Know ↗</a>
-          </article>
-
-          <article class="service-card">
-            <span class="kicker" style="margin-bottom: 6px;">ESTÁNDAR 8K RAW</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">Modelos Digitales Exclusivas</h3>
-            <p style="font-size: 0.9rem; color: var(--slate); margin-bottom: 14px;">Catálogo hiperrealista (Maya, Sarah, Elena, Chloe, Isabella, Sophia, Olivia) listo para lookbooks y pauta sin costo físico de set.</p>
-            <a href="/nexgendynamicAI#modelos-digitales" style="color: var(--orange-dark); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Ver Prototipos 8K ↗</a>
-          </article>
-
-          <article class="service-card">
-            <span class="kicker" style="margin-bottom: 6px;">EXPANSIÓN PRESENCIAL BTL</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 8px;">Promotoras No Sexualizadas</h3>
-            <p style="font-size: 0.9rem; color: var(--slate); margin-bottom: 14px;">Protocolo corporativo para marcas y despliegue en punto de venta, eventos y expansión de soluciones como Axis Nitro.</p>
-            <a href="https://axisnitro.store" target="_blank" rel="noopener noreferrer" style="color: var(--orange-dark); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">Conocer Axis Nitro ↗</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- FORMULARIO -->
-    <section id="booking" class="section">
-      <div class="container">
-        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
-          <span class="kicker">// Mesa de Booking &amp; Casting</span>
-          <h2 class="title">Contrata una campaña o postula a Mova / Muba Works</h2>
-        </div>
-
-        <div class="form-wrap">
-          <form id="mw-form">
-            <div class="form-grid">
-              <div class="fg">
-                <label for="mw-type">Línea de Solicitud *</label>
-                <select id="mw-type" class="ctrl" required>
-                  <option value="Campaña UGC + Imagen ($50–$150 USD)">Marca — Paquete UGC + Imagen ($50–$150 USD)</option>
-                  <option value="Catálogo Modelo Digital 8K (Maya / Roster)">Marca — Modelo Digital 8K RAW (Maya &amp; Roster)</option>
-                  <option value="Promotoras Corporativas No Sexualizadas">Marca — Promotoras BTL No Sexualizadas</option>
-                  <option value="Postulación Talento / Creadora / Gestora">Talento — Postularme a Mova / Muba Works</option>
-                </select>
-              </div>
-              <div class="fg">
-                <label for="mw-name">Nombre / Marca *</label>
-                <input id="mw-name" class="ctrl" type="text" required placeholder="Tu nombre o empresa" />
-              </div>
-            </div>
-            <div class="form-grid">
-              <div class="fg">
-                <label for="mw-wa">WhatsApp *</label>
-                <input id="mw-wa" class="ctrl" type="tel" required placeholder="+58 412 0000000" />
-              </div>
-              <div class="fg">
-                <label for="mw-email">Correo Electrónico *</label>
-                <input id="mw-email" class="ctrl" type="email" required placeholder="booking@empresa.com" />
-              </div>
-            </div>
-            <div class="form-grid">
-              <div class="fg">
-                <label for="mw-city">Ciudad / Mercado *</label>
-                <input id="mw-city" class="ctrl" type="text" required placeholder="Ej. Caracas / Valencia / Campaña Digital" />
-              </div>
-              <div class="fg">
-                <label for="mw-ig">Instagram o Referencia</label>
-                <input id="mw-ig" class="ctrl" type="text" placeholder="@marca o @creadora" />
-              </div>
-            </div>
-            <div class="fg" style="margin-bottom: 16px;">
-              <label for="mw-brief">Brief de campaña o perfil de talento</label>
-              <textarea id="mw-brief" class="ctrl" placeholder="Indica qué modelo digital, paquete UGC ($50-$150) o cobertura presencial necesitas..."></textarea>
-            </div>
-            <button id="mw-submit" type="submit" class="btn btn-orange" style="width: 100%; padding: 15px 24px; font-size: 0.98rem;">
-              Enviar Solicitud a Mova / Muba Works →
-            </button>
-            <p id="mw-status" class="status-msg"></p>
-          </form>
-        </div>
+        <form id="mwForm" class="form-box" novalidate data-reveal>
+          <div class="field">
+            <label for="mwModel">Modelo o Modalidad de Interés</label>
+            <select id="mwModel">
+              <option value="Maya (Activo Central 8K)">Maya — Activo Central 8K</option>
+              <option value="Pack Imagen + UGC ($50–$150 USD)">Pack Imagen + UGC ($50–$150 USD)</option>
+              <option value="Sarah / Elena / Chloe / Isabella / Sophia / Olivia">Otros Perfiles del Elenco 8K</option>
+              <option value="Activación Promotoras No Sexualizadas / BTL">Activación Promotoras No Sexualizadas</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mwNombre">Nombre / Empresa *</label>
+            <input id="mwNombre" type="text" required placeholder="Tu nombre o empresa" />
+          </div>
+          <div class="field">
+            <label for="mwWhatsapp">WhatsApp Directo *</label>
+            <input id="mwWhatsapp" type="tel" required placeholder="+58 / +57 / +1 ..." />
+          </div>
+          <div class="field">
+            <label for="mwEmail">Correo Corporativo</label>
+            <input id="mwEmail" type="email" placeholder="nombre@tumarca.com" />
+          </div>
+          <div class="field">
+            <label for="mwNotas">Detalles de campaña o producto</label>
+            <textarea id="mwNotas" rows="3" placeholder="Indícanos industria, cantidad de piezas y fecha deseada..."></textarea>
+          </div>
+          <button type="submit" id="mwSubmit" class="btn btn-orange" style="width: 100%; padding: 15px;">Enviar Solicitud a Mova Works</button>
+          <div id="mwFeedback" class="feedback" role="status" aria-live="polite"></div>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer>
     <div class="container footer-inner">
       <div>
-        <strong style="color: #FFFFFF; font-family: var(--font-display);">Mova Works · Muba Works</strong>
-        <p style="font-size: 0.82rem; margin-top: 4px;">Agencia de Imagen y Talento de <a href="/" style="color: var(--orange);">KREATEK Holding (kreatek.lat)</a></p>
+        <strong style="color: #FFFFFF; font-family: 'Outfit', sans-serif; font-size: 1.05rem;">Mova Works · Muba Works</strong>
+        <p style="margin: 4px 0 0; font-size: 0.82rem;">Agencia de imagen, modelos digitales 8K RAW y representación no sexualizada.</p>
       </div>
-      <div class="footer-links">
-        <a href="/">Holding</a>
-        <a href="/LatamKnow">Latam Know</a>
-        <a href="/nexgendynamicAI">NextGen AI</a>
-        <a href="/GrowthPartnerHouse">Growth Partner</a>
-        <a href="/KreatekDevelopingSystems">Dev Systems</a>
-      </div>
+      <a href="/" class="kreatek-seal">
+        <img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="24" height="24" />
+        <span>Unidad Matriz de Kreatek Holding (kreatek.lat)</span>
+      </a>
     </div>
   </footer>
 
+  <div class="mobile-sticky">
+    <div style="color: #FFFFFF; font-size: 0.78rem; line-height: 1.2;">
+      <strong style="color: var(--orange); font-family: 'JetBrains Mono', monospace; display: block;">Mova / Muba Works</strong>
+      <span>Modelos 8K RAW + Packs $50–$150</span>
+    </div>
+    <a href="#reservar" class="btn btn-orange" style="padding: 9px 15px; font-size: 0.82rem;">Cotizar</a>
+  </div>
+
   <script>
-    (function () {
-      const form = document.getElementById('mw-form');
+    (() => {
+      const menuBtn = document.getElementById('menuBtn');
+      const drawer = document.getElementById('mobileDrawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', () => drawer.classList.toggle('is-open'));
+        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open')));
+      }
+
+      const roster = [
+        { name: 'Maya', tag: 'ACTIVO CENTRAL · 8K RAW', role: 'Vocería corporativa, holding B2B e imagen ejecutiva de alto nivel.', img: '/nexgendynamicAI/assets/model-01-ejecutiva.webp' },
+        { name: 'Sarah', tag: 'LOOKBOOK STUDIO · 8K RAW', role: 'Catálogos de moda, e-commerce textil y tono de piel sin filtros plásticos.', img: '/nexgendynamicAI/assets/model-02-lookbook.webp' },
+        { name: 'Elena', tag: 'LIFESTYLE URBAN · 8K RAW', role: 'Contenido exterior, luz natural orgánica y campañas de estilo de vida.', img: '/nexgendynamicAI/assets/model-03-lifestyle-outdoor.webp' },
+        { name: 'Chloe', tag: 'WELLNESS & FITNESS · 8K RAW', role: 'Indumentaria deportiva, energía limpia y representación atlética profesional.', img: '/nexgendynamicAI/assets/model-04-fitness-studio.webp' },
+        { name: 'Isabella', tag: 'BEAUTY & SKINCARE · 8K RAW', role: 'Poros visibles reales ideales para cosmética, cuidado facial y lujo limpio.', img: '/nexgendynamicAI/assets/model-05-beauty.webp' },
+        { name: 'Sophia', tag: 'PODCAST & B2B MEDIA · 8K RAW', role: 'Host ejecutiva para entrevistas, infoproductos y vocería institucional.', img: '/nexgendynamicAI/assets/model-06-podcast-host.webp' },
+        { name: 'Olivia', tag: 'COMERCIAL RETAIL · 8K RAW', role: 'Presentación de producto y campañas cotidianas versátiles en alianza UGC.', img: '/nexgendynamicAI/assets/model-02-lookbook.webp' }
+      ];
+
+      // Hero interactive switcher
+      const heroImg = document.getElementById('heroModelImg');
+      const heroBadge = document.getElementById('heroModelBadge');
+      const heroName = document.getElementById('heroModelName');
+      const heroRole = document.getElementById('heroModelRole');
+
+      document.querySelectorAll('.roster-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.roster-btn').forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          const m = roster[Number(btn.dataset.idx)] || roster[0];
+          heroImg.src = m.img;
+          heroBadge.textContent = m.tag;
+          heroName.textContent = `${m.name} ${m.name === 'Maya' ? '· Activo Central' : '· Elenco Mova'}`;
+          heroRole.textContent = m.role;
+        });
+      });
+
+      // Render Full Catalog Grid
+      const grid = document.getElementById('modelsGrid');
+      if (grid) {
+        grid.innerHTML = roster.map(m => `
+          <article class="model-card" data-reveal>
+            <div class="model-photo">
+              <img src="${m.img}" alt="${m.name} — Modelo digital 8K RAW Mova Works" loading="lazy" />
+              ${m.name === 'Maya' ? '<span class="model-central-tag">ACTIVO CENTRAL</span>' : ''}
+            </div>
+            <div class="model-body">
+              <span class="font-mono" style="font-size:0.68rem; color:var(--orange); font-weight:700;">${m.tag}</span>
+              <h3>${m.name}</h3>
+              <p>${m.role}</p>
+              <button type="button" class="btn btn-dark pick-model-btn" data-pick="${m.name}" style="width:100%; padding:10px 14px; font-size:0.84rem;">Seleccionar a ${m.name}</button>
+            </div>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('.pick-model-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const notes = document.getElementById('mwNotas');
+            if (notes) notes.value = `Interés específico en perfil 8K RAW: ${btn.dataset.pick}. `;
+            document.getElementById('reservar').scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+      }
+
+      // IG Quick Reply Simulator
+      const igFlows = {
+        '@sarittaugc': {
+          in: '"Hola, vimos tu reel. Queremos paquete de imagen + UGC para skincare manteniendo estética limpia."',
+          qr: '<strong>Quick-Reply @sarittaugc:</strong> "¡Hola! En Mova Works × Latam Know creamos tu paquete 8K/UGC ($50–$150 USD) sin filtros artificiales. Toca aquí para pasarte directo a WhatsApp →"'
+        },
+        '@soffia_ugc': {
+          in: '"Necesitamos probar 3 ganchos distintos en TikTok/Reels para producto físico esta semana."',
+          qr: '<strong>Quick-Reply @soffia_ugc:</strong> "¡Excelente! Operamos entregas cerradas desde $50 a $150 USD optimizadas para conversión en DM. Te atendemos ahora en WhatsApp →"'
+        },
+        '@gime.ugc': {
+          in: '"¿Tienen talento femenino profesional y no sexualizado para representar nuestra marca retail?"',
+          qr: '<strong>Quick-Reply @gime.ugc:</strong> "Sí, toda nuestra representación bajo Mova / Muba Works es estrictamente profesional y corporativa. Escríbenos directo por WhatsApp →"'
+        },
+        '@ariav_ceo': {
+          in: '"Buscamos combinar modelo digital exclusiva + producción comercial para lanzamiento B2B."',
+          qr: '<strong>Quick-Reply @ariav_ceo:</strong> "Podemos activar a Maya o un perfil a medida 8K RAW junto a Latam Know. Pasamos tu solicitud directa a WhatsApp gerencial →"'
+        }
+      };
+
+      document.querySelectorAll('.ig-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.ig-btn').forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          const d = igFlows[btn.dataset.ig];
+          if (d) {
+            document.getElementById('igMockHandle').textContent = `${btn.dataset.ig} · Instagram Direct`;
+            document.getElementById('igInMsg').textContent = d.in;
+            document.getElementById('igQrMsg').innerHTML = d.qr;
+          }
+        });
+      });
+
+      // Form Submission
+      const form = document.getElementById('mwForm');
+      const fb = document.getElementById('mwFeedback');
+      const submit = document.getElementById('mwSubmit');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const statusEl = document.getElementById('mw-status');
-        const btn = document.getElementById('mw-submit');
-        btn.disabled = true;
-        statusEl.style.color = '#FF5400';
-        statusEl.textContent = 'Enviando solicitud a Mova / Muba Works...';
+        const modal = document.getElementById('mwModel').value;
+        const nombre = document.getElementById('mwNombre').value.trim();
+        const whatsapp = document.getElementById('mwWhatsapp').value.trim();
+        const email = document.getElementById('mwEmail').value.trim();
+        const notas = document.getElementById('mwNotas').value.trim();
+        if (!nombre || !whatsapp) {
+          fb.className = 'feedback err';
+          fb.textContent = 'Completa nombre y WhatsApp para coordinar tu propuesta.';
+          return;
+        }
+        const orig = submit.textContent;
+        submit.disabled = true;
+        submit.textContent = 'Enviando a Mova / Muba Works…';
+        fb.className = 'feedback';
 
         try {
           const res = await fetch('/api/leads', {
@@ -563,32 +784,37 @@
             body: JSON.stringify({
               action: 'submit',
               subdominio: 'MovaWorks',
-              subdominioLabel: 'Mova / Muba Works',
-              categoria: 'Imagen 8K, UGC & Promotoras',
-              nombre: document.getElementById('mw-name').value.trim(),
-              whatsapp: document.getElementById('mw-wa').value.trim(),
-              email: document.getElementById('mw-email').value.trim(),
-              interes: document.getElementById('mw-type').value,
-              detalles: {
-                Ciudad_Mercado: document.getElementById('mw-city').value.trim(),
-                Instagram: document.getElementById('mw-ig').value.trim() || 'No indicado',
-                Brief: document.getElementById('mw-brief').value.trim() || 'Sin notas'
-              },
+              subdominioLabel: 'Mova Works (Muba Works)',
+              categoria: 'Modelos 8K & Imagen Corporativa',
+              nombre,
+              whatsapp,
+              email,
+              interes: modal,
+              detalles: { Modalidad: modal, Detalles: notas || 'Sin detalle adicional' },
               origenUrl: window.location.href
             })
           });
           const data = await res.json().catch(() => ({ ok: false }));
-          if (!res.ok || !data.ok) throw new Error('Error');
-          statusEl.style.color = '#047857';
-          statusEl.textContent = 'Solicitud recibida en Mova / Muba Works. Te responderemos a la brevedad.';
+          if (!res.ok || !data.ok) throw new Error('Err');
+          fb.className = 'feedback ok';
+          fb.textContent = `Solicitud registrada para ${nombre}. Te contactaremos vía WhatsApp para coordinar el roster o pack.`;
           form.reset();
         } catch (_) {
-          statusEl.style.color = '#DC2626';
-          statusEl.textContent = 'Error temporal al enviar. Intenta nuevamente.';
+          fb.className = 'feedback err';
+          fb.textContent = 'No pudimos conectar con el servidor. Intenta de nuevo.';
         } finally {
-          btn.disabled = false;
+          submit.disabled = false;
+          submit.textContent = orig;
         }
       });
+
+      const rev = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(es => {
+          es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
+        }, { threshold: 0.12 });
+        rev.forEach(el => io.observe(el));
+      } else { rev.forEach(el => el.classList.add('is-visible')); }
     })();
   </script>
 </body>
