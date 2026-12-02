@@ -5,39 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Latam Know | Agencia UGC &amp; Creativos de Alto Impacto — Kreatek Holding</title>
   <meta name="description" content="Latam Know (antes Latam Now): agencia de contenido generado por creadores (UGC) de $50 a $150 USD por entrega cerrada en sinergia comercial con Mova / Muba Works." />
-  <meta name="theme-color" content="#111216" />
+  <meta name="theme-color" content="#141417" />
   <link rel="icon" type="image/png" href="/LatamKnow/assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --chalk: #FAF9F6;
+      --canvas: #F8F7F3;
       --paper: #FFFFFF;
-      --sand: #F1EFE8;
-      --ink: #111216;
-      --ink-soft: #4B4D55;
-      --volt: #D9FF33;
-      --flame: #F0441A;
-      --flame-deep: #D1330D;
-      --border: #E2DFD6;
-      --border-dark: rgba(255, 255, 255, 0.14);
-      --radius-lg: 22px;
+      --tint: #EFECE3;
+      --ink: #121215;
+      --ink-soft: #4E4E58;
+      --flame: #E84418;
+      --flame-deep: #C7350E;
+      --lime: #D5FA2C;
+      --border: rgba(18, 18, 21, 0.11);
+      --border-strong: rgba(18, 18, 21, 0.24);
+      --radius-lg: 20px;
       --radius-md: 14px;
-      --shadow-studio: 0 24px 60px -22px rgba(17, 18, 22, 0.14), 0 4px 12px -4px rgba(17, 18, 22, 0.05);
-      --shadow-dark: 0 32px 72px -24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      --shadow-studio: 0 24px 54px -22px rgba(18, 18, 21, 0.15), 0 1px 3px rgba(18, 18, 21, 0.05);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      background: var(--chalk);
+      background: var(--canvas);
       color: var(--ink);
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.56;
       overflow-x: hidden;
-      padding-bottom: 74px;
+      padding-bottom: 72px;
       -webkit-font-smoothing: antialiased;
     }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
@@ -46,42 +45,26 @@
     .font-mono { font-family: 'JetBrains Mono', monospace; }
     .tabular { font-variant-numeric: tabular-nums; }
 
-    /* Custom Precision Sliders */
-    input[type="range"] {
-      -webkit-appearance: none; appearance: none;
-      width: 100%; height: 6px; border-radius: 999px;
-      background: rgba(255, 255, 255, 0.14); outline: none; cursor: pointer;
-    }
-    input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none; appearance: none;
-      width: 20px; height: 20px; border-radius: 50%;
-      background: var(--volt); border: 3px solid #111216;
-      box-shadow: 0 2px 10px rgba(217, 255, 51, 0.45);
-    }
-    input[type="range"]::-moz-range-thumb {
-      width: 20px; height: 20px; border-radius: 50%;
-      background: var(--volt); border: 3px solid #111216; cursor: pointer;
-    }
-
     .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
     @media (min-width: 768px) { .container { padding: 0 32px; } }
 
-    /* Header (Clean Paper Surface for Dark Ink Logo) */
+    /* Header (Clean Light Atelier surface so dark stencil logo reads effortlessly) */
     .site-header {
       position: sticky; top: 0; z-index: 60;
-      background: rgba(250, 249, 246, 0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      background: rgba(248, 247, 243, 0.9);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 14px; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 16px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); min-width: 0; }
     .brand-logo-box {
-      width: 44px; height: 44px; background: #FFFFFF; border: 1px solid var(--border); border-radius: 11px;
-      padding: 3px; display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 4px 12px rgba(17, 18, 22, 0.06); flex-shrink: 0;
+      width: 46px; height: 46px; background: #FFFFFF; border: 1px solid var(--border);
+      border-radius: 12px; padding: 3px; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05); flex-shrink: 0;
     }
     .brand-logo-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
-    .brand-text strong { display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.98rem; letter-spacing: -0.02em; line-height: 1; }
-    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; color: var(--flame); text-transform: uppercase; letter-spacing: 0.09em; margin-top: 3px; }
+    .brand-text strong { display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.98rem; letter-spacing: -0.02em; line-height: 1.1; }
+    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.63rem; font-weight: 600; color: var(--flame); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 3px; }
 
     .nav-links { display: none; gap: 26px; align-items: center; }
     @media (min-width: 960px) { .nav-links { display: flex; } }
@@ -90,23 +73,20 @@
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 0.88rem;
-      border-radius: 12px; padding: 12px 20px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
-      transition: transform 0.16s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+      font-family: inherit; font-weight: 700; font-size: 0.875rem;
+      border-radius: 11px; padding: 12px 20px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
+      white-space: nowrap; transition: transform 0.16s, background 0.18s, box-shadow 0.18s, border-color 0.18s;
     }
-    .btn:active { transform: scale(0.98); }
-    .btn-flame {
-      background: linear-gradient(135deg, #FF5526 0%, var(--flame) 100%);
-      color: #FFFFFF;
-      box-shadow: 0 12px 26px -8px rgba(240, 68, 26, 0.45), inset 0 1px 0 rgba(255,255,255,0.2);
+    @media (max-width: 559px) { .btn { white-space: normal; text-align: center; } }
+    .btn:active { transform: scale(0.985); }
+    .btn-primary {
+      background: var(--flame); color: #FFFFFF;
+      box-shadow: 0 12px 26px -10px rgba(232, 68, 24, 0.55);
     }
-    .btn-flame:hover { background: var(--flame-deep); transform: translateY(-1px); }
-    .btn-volt {
-      background: var(--volt); color: var(--ink); font-weight: 800;
-      box-shadow: 0 10px 24px -8px rgba(17, 18, 22, 0.15);
-    }
-    .btn-volt:hover { background: #E3FF5C; transform: translateY(-1px); }
-    .btn-outline { background: var(--paper); color: var(--ink); border-color: var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+    .btn-primary:hover { background: var(--flame-deep); }
+    .btn-dark { background: var(--ink); color: #FFFFFF; }
+    .btn-dark:hover { background: #26262E; }
+    .btn-outline { background: var(--paper); color: var(--ink); border-color: var(--border-strong); }
     .btn-outline:hover { border-color: var(--ink); }
 
     .nav-desktop-cta { display: none; }
@@ -119,220 +99,183 @@
     @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
     .mobile-drawer { display: none; background: var(--paper); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
     .mobile-drawer.is-open { display: block; }
-    .mobile-drawer a { display: block; padding: 12px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 700; }
+    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
 
-    /* Ticker Strip */
-    .ticker {
-      background: var(--ink); color: #E4E4E7;
-      font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; font-weight: 600;
-      letter-spacing: 0.06em; text-transform: uppercase; padding: 8px 16px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    /* Sub-header Notice Pill Strip (Clean, no full-width clunky yellow bar) */
+    .notice-bar {
+      background: var(--ink); color: #D4D4D8;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; font-weight: 500;
+      padding: 8px 16px; border-bottom: 1px solid rgba(255,255,255,0.08);
     }
-    .ticker-track { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; text-align: center; }
-    .ticker-accent { color: var(--volt); }
+    .notice-bar-inner { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 24px; text-align: center; }
+    .notice-bar strong { color: var(--lime); font-weight: 700; }
 
-    /* Hero Asymmetric Studio */
+    /* Hero Editorial Studio (Strictly fits desktop 900px & mobile 390px without overflow!) */
     .hero {
       padding: 36px 0 56px;
       border-bottom: 1px solid var(--border);
       background:
-        radial-gradient(circle at 86% 20%, rgba(240, 68, 26, 0.09), transparent 36%),
-        radial-gradient(circle at 12% 82%, rgba(217, 255, 51, 0.22), transparent 36%),
-        var(--chalk);
+        radial-gradient(ellipse 55% 45% at 86% 18%, rgba(232, 68, 24, 0.09), transparent),
+        radial-gradient(ellipse 45% 45% at 10% 85%, rgba(213, 250, 44, 0.16), transparent),
+        var(--canvas);
     }
-    @media (min-width: 960px) { .hero { padding: 52px 0 72px; } }
+    @media (min-width: 960px) { .hero { padding: 52px 0 70px; } }
     .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
-    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.08fr 0.92fr; gap: 46px; } }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.08fr 0.92fr; gap: 48px; } }
 
     .badge-chip {
       display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px;
       border: 1px solid var(--border); border-radius: 999px; background: var(--paper);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-      font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; font-weight: 700; text-transform: uppercase;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--ink);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
     }
     .badge-chip i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--flame); }
 
     h1.hero-title {
       font-family: 'Space Grotesk', sans-serif; font-weight: 700;
-      font-size: clamp(1.95rem, 3.85vw, 3.35rem);
-      line-height: 1.07; letter-spacing: -0.03em; margin: 16px 0 18px;
-      overflow-wrap: break-word;
+      font-size: clamp(2rem, 4.1vw, 3.35rem); line-height: 1.06; letter-spacing: -0.03em;
+      margin: 16px 0 16px; overflow-wrap: break-word;
     }
-    h1.hero-title .hl {
-      background: linear-gradient(180deg, transparent 58%, var(--volt) 58%);
-      padding: 0 4px;
+    h1.hero-title .accent-underline {
+      color: var(--flame);
+      text-decoration: underline;
+      text-decoration-color: rgba(213, 250, 44, 0.9);
+      text-decoration-thickness: 5px;
+      text-underline-offset: 5px;
     }
-    .hero-lead { font-size: clamp(0.96rem, 1.3vw, 1.08rem); color: var(--ink-soft); max-width: 56ch; margin: 0 0 22px; }
-    .hero-cta-row { display: flex; flex-direction: column; gap: 11px; margin-bottom: 24px; }
-    @media (min-width: 560px) { .hero-cta-row { flex-direction: row; flex-wrap: wrap; } }
-    .hero-cta-row .btn { padding: 14px 22px; }
+    .hero-lead { font-size: clamp(0.96rem, 1.3vw, 1.08rem); color: var(--ink-soft); max-width: 55ch; margin: 0 0 22px; }
+
+    .hero-cta-row { display: flex; flex-direction: column; gap: 11px; margin-bottom: 26px; }
+    @media (min-width: 560px) { .hero-cta-row { flex-direction: row; flex-wrap: nowrap; } }
+    .hero-cta-row .btn { padding: 13px 22px; }
 
     .price-anchor-strip {
       display: grid; grid-template-columns: 1fr; gap: 12px;
       padding-top: 20px; border-top: 1px solid var(--border);
     }
-    @media (min-width: 520px) { .price-anchor-strip { grid-template-columns: repeat(3, 1fr); } }
-    .anchor-num { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.1; }
-    .anchor-sub { font-size: 0.74rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.35; }
+    @media (min-width: 520px) { .price-anchor-strip { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+    .anchor-num { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.3rem, 2.2vw, 1.7rem); letter-spacing: -0.02em; line-height: 1.05; }
+    .anchor-sub { font-size: 0.77rem; color: var(--ink-soft); margin-top: 4px; }
 
-    /* Sleek Ad-Lab Studio Theater */
+    /* Hero Ad-Lab Theater (High-Craft Studio Card) */
     .adlab-panel {
-      background: linear-gradient(165deg, #17181E 0%, #0D0E12 100%);
-      color: #FFFFFF; border-radius: 24px; border: 1px solid rgba(255,255,255,0.12);
-      box-shadow: var(--shadow-dark); padding: 20px;
+      background: linear-gradient(160deg, #17171C 0%, #0D0D11 100%);
+      color: #FFFFFF; border-radius: var(--radius-lg); border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 32px 68px -22px rgba(18, 18, 21, 0.36); padding: 20px;
+      position: relative; overflow: hidden;
     }
-    .adlab-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .adlab-panel::before {
+      content: ''; position: absolute; inset: 0 0 auto 0; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 250, 44, 0.4), transparent);
+    }
+    .adlab-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .adlab-body { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: center; }
-    @media (min-width: 560px) { .adlab-body { grid-template-columns: 196px 1fr; } }
+    @media (min-width: 560px) { .adlab-body { grid-template-columns: 190px 1fr; } }
 
-    .phone-frame {
-      position: relative; aspect-ratio: 9 / 15.5; border-radius: 26px; overflow: hidden;
-      border: 3px solid #2A2C35; background: #181920;
-      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+    .reel-frame {
+      position: relative; aspect-ratio: 9 / 15; border-radius: 16px; overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.18); background: #191920;
     }
-    .phone-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; transition: transform 0.45s ease; }
-    .phone-notch {
-      position: absolute; top: 8px; left: 50%; transform: translateX(-50%);
-      width: 56px; height: 10px; border-radius: 999px; background: rgba(0,0,0,0.75); z-index: 4;
-    }
-    .phone-progress {
-      position: absolute; top: 24px; left: 10px; right: 10px; height: 3px; border-radius: 999px;
-      background: rgba(255,255,255,0.22); z-index: 4; overflow: hidden;
-    }
-    .phone-progress-fill { height: 100%; width: 22%; background: var(--volt); transition: width 0.35s ease; }
+    .reel-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; transition: transform 0.35s ease; }
     .reel-overlay {
       position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(17,18,22,0.5) 0%, transparent 32%, rgba(17,18,22,0.92) 100%);
-      padding: 36px 12px 12px; display: flex; flex-direction: column; justify-content: space-between;
+      background: linear-gradient(180deg, rgba(13,13,17,0.5) 0%, transparent 32%, rgba(13,13,17,0.92) 100%);
+      padding: 12px; display: flex; flex-direction: column; justify-content: space-between;
     }
-    .reel-pill {
-      align-self: flex-start; background: var(--volt); color: var(--ink);
-      font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 800; padding: 4px 8px; border-radius: 6px;
-    }
-    .reel-caption {
-      background: rgba(17, 18, 22, 0.85); backdrop-filter: blur(8px);
-      border: 1px solid rgba(217, 255, 51, 0.4); border-radius: 10px;
-      padding: 8px 10px; font-size: 0.76rem; font-weight: 600; line-height: 1.35;
-    }
+    .reel-pill { align-self: flex-start; background: var(--lime); color: var(--ink); font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 700; padding: 4px 8px; border-radius: 6px; }
+    .reel-caption { background: rgba(13, 13, 17, 0.85); backdrop-filter: blur(8px); border: 1px solid rgba(213, 250, 44, 0.32); border-radius: 10px; padding: 9px 10px; font-size: 0.76rem; font-weight: 600; line-height: 1.35; }
+    .reel-progress { height: 3px; border-radius: 999px; background: rgba(255,255,255,0.18); margin-top: 8px; overflow: hidden; }
+    .reel-progress-bar { height: 100%; width: 24%; background: var(--lime); transition: width 0.3s ease; }
 
     .script-tabs { display: flex; flex-direction: column; gap: 9px; }
     .script-tab {
-      text-align: left; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(255, 255, 255, 0.04);
+      text-align: left; border: 1px solid rgba(255, 255, 255, 0.1); background: rgba(255, 255, 255, 0.03);
       color: #D4D4D8; border-radius: 12px; padding: 12px 14px; cursor: pointer; font-family: inherit;
       transition: border-color 0.2s, background 0.2s;
     }
-    .script-tab.is-active { border-color: var(--volt); background: rgba(217, 255, 51, 0.1); color: #FFFFFF; }
-    .script-tab strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--volt); margin-bottom: 4px; }
+    .script-tab.is-active { border-color: var(--lime); background: rgba(213, 250, 44, 0.09); color: #FFFFFF; }
+    .script-tab strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; color: var(--lime); margin-bottom: 3px; }
     .script-tab span { display: block; font-size: 0.82rem; line-height: 1.4; }
 
     /* Sections */
-    section.band { padding: 66px 0; border-bottom: 1px solid var(--border); }
-    @media (min-width: 960px) { section.band { padding: 86px 0; } }
+    section.band { padding: 70px 0; border-bottom: 1px solid var(--border); }
+    @media (min-width: 960px) { section.band { padding: 88px 0; } }
     .band-paper { background: var(--paper); }
-    .band-dark { background: var(--ink); color: #FFFFFF; border-bottom-color: rgba(255,255,255,0.08); }
+    .band-dark { background: #101015; color: #FFFFFF; border-bottom-color: rgba(255,255,255,0.08); }
 
-    .sec-head { max-width: 740px; margin-bottom: 38px; }
-    .sec-tag { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--flame); margin-bottom: 8px; }
-    .band-dark .sec-tag { color: var(--volt); }
-    h2.sec-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.85rem, 3.6vw, 2.75rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px; }
+    .sec-head { max-width: 720px; margin-bottom: 40px; }
+    .sec-tag { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--flame); margin-bottom: 8px; }
+    .band-dark .sec-tag { color: var(--lime); }
+    h2.sec-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.9rem, 3.6vw, 2.75rem); line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 12px; }
     .sec-desc { color: var(--ink-soft); margin: 0; font-size: 0.98rem; }
     .band-dark .sec-desc { color: #A1A1AA; }
 
-    .studio-card {
-      background: var(--chalk); border: 1px solid var(--border); border-radius: 18px; padding: 26px;
-      box-shadow: var(--shadow-studio); transition: transform 0.22s, border-color 0.22s;
-    }
-    .studio-card:hover { transform: translateY(-2px); border-color: var(--ink); }
-    .ico-badge {
-      width: 38px; height: 38px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center;
-      background: rgba(240, 68, 26, 0.1); color: var(--flame); margin-bottom: 14px;
-    }
+    .psy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 18px; }
+    .psy-card { background: var(--canvas); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 24px; }
+    .psy-icon { width: 38px; height: 38px; border-radius: 10px; background: rgba(232,68,24,0.1); color: var(--flame); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
 
     /* Packages */
     .packs-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
     @media (min-width: 900px) { .packs-grid { grid-template-columns: repeat(3, 1fr); } }
     .pack-card {
-      background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px;
-      display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-studio);
+      background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-studio); transition: transform 0.2s, border-color 0.2s;
     }
-    .pack-card.is-featured {
-      border: 2px solid var(--flame);
-      box-shadow: 0 28px 64px -22px rgba(240, 68, 26, 0.22);
-    }
-    .pack-price { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 2.55rem; line-height: 1; margin: 14px 0 8px; }
+    .pack-card:hover { transform: translateY(-2px); border-color: var(--ink); }
+    .pack-card.is-featured { border: 1.5px solid var(--flame); box-shadow: 0 26px 60px -22px rgba(232, 68, 24, 0.22); }
+    .pack-price { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 2.6rem; line-height: 1; margin: 12px 0 8px; }
     .pack-list { list-style: none; padding: 0; margin: 18px 0 24px; }
-    .pack-list li { padding: 9px 0; border-top: 1px solid var(--border); font-size: 0.89rem; display: flex; gap: 10px; align-items: flex-start; }
+    .pack-list li { padding: 9px 0; border-top: 1px solid var(--border); font-size: 0.89rem; display: flex; gap: 9px; align-items: flex-start; }
 
-    /* Synergy Box */
+    /* Synergy */
     .synergy-box {
-      background: linear-gradient(135deg, #F5FFCC 0%, var(--volt) 100%);
-      color: var(--ink); border: 1px solid rgba(17,18,22,0.16); border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #16161C 0%, #1F1B18 100%);
+      color: #FFFFFF; border: 1px solid rgba(213, 250, 44, 0.35); border-radius: var(--radius-lg);
       padding: 28px; display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center;
       box-shadow: var(--shadow-studio);
     }
-    @media (min-width: 900px) { .synergy-box { grid-template-columns: 1.38fr 0.62fr; padding: 36px; } }
+    @media (min-width: 900px) { .synergy-box { grid-template-columns: 1.4fr 0.6fr; padding: 36px; } }
 
-    /* Dual Calculator */
-    .calc-shell {
-      background: #17181E; border: 1px solid var(--border-dark); border-radius: var(--radius-lg);
-      padding: 26px; box-shadow: var(--shadow-dark);
-    }
+    /* Custom Slider Dark */
+    input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 999px; background: rgba(255,255,255,0.16); outline: none; cursor: pointer; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 50%; background: var(--lime); border: 3px solid #101015; box-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+    input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--lime); border: 3px solid #101015; }
+
+    /* Calculator */
+    .calc-shell { background: #18181F; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--radius-lg); padding: 26px; }
     @media (min-width: 768px) { .calc-shell { padding: 36px; } }
-    .mode-switch {
-      display: inline-flex; background: #0B0C10; padding: 4px; border-radius: 12px;
-      border: 1px solid var(--border-dark); gap: 6px; margin-bottom: 24px; flex-wrap: wrap;
-    }
-    .mode-btn {
-      border: none; background: transparent; color: #A1A1AA;
-      font-family: inherit; font-weight: 700; font-size: 0.84rem; padding: 10px 16px; border-radius: 8px; cursor: pointer;
-    }
-    .mode-btn.is-active { background: var(--volt); color: var(--ink); }
-
+    .mode-switch { display: inline-flex; background: #0C0C10; padding: 4px; border-radius: 11px; border: 1px solid rgba(255, 255, 255, 0.12); gap: 6px; margin-bottom: 24px; flex-wrap: wrap; }
+    .mode-btn { border: none; background: transparent; color: #A1A1AA; font-family: inherit; font-weight: 700; font-size: 0.84rem; padding: 9px 15px; border-radius: 8px; cursor: pointer; }
+    .mode-btn.is-active { background: var(--lime); color: var(--ink); }
     .calc-grid { display: grid; grid-template-columns: 1fr; gap: 26px; align-items: center; }
     @media (min-width: 900px) { .calc-grid { grid-template-columns: 1.05fr 0.95fr; } }
-    .calc-result-card {
-      background: #0D0E12; border: 1px solid rgba(217, 255, 51, 0.45); border-radius: 16px; padding: 24px;
-    }
-    .calc-big { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.85rem, 3vw, 2.55rem); color: var(--volt); line-height: 1.1; }
+    .calc-result-card { background: #0E0E13; border: 1px solid rgba(213,250,44,0.4); border-radius: 16px; padding: 24px; }
+    .calc-big { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.9rem, 3vw, 2.55rem); color: var(--lime); line-height: 1.1; }
 
     /* Form */
     .form-wrap { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
     @media (min-width: 900px) { .form-wrap { grid-template-columns: 0.9fr 1.1fr; gap: 44px; } }
-    .form-panel {
-      background: var(--chalk); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px;
-      box-shadow: var(--shadow-studio);
-    }
+    .form-panel { background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-studio); }
     @media (min-width: 640px) { .form-panel { padding: 34px; } }
     .field { margin-bottom: 14px; }
-    .field label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
-    .field input, .field select, .field textarea {
-      width: 100%; padding: 12px 14px; border: 1px solid #D4D1C7; border-radius: 10px;
-      background: var(--paper); color: var(--ink); font-family: inherit; font-size: 0.92rem;
-    }
-    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--flame); box-shadow: 0 0 0 3px rgba(240, 68, 26, 0.14); }
-    .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-weight: 700; font-size: 0.88rem; }
-    .feedback.ok { display: block; background: #DCFCE7; color: #166534; }
-    .feedback.err { display: block; background: #FEE2E2; color: #991B1B; }
+    .field label { display: block; font-size: 0.81rem; font-weight: 700; margin-bottom: 6px; }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--canvas); color: var(--ink); font-family: inherit; font-size: 0.92rem; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; background: #FFFFFF; border-color: var(--flame); box-shadow: 0 0 0 3px rgba(232, 68, 24, 0.14); }
+    .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-weight: 600; font-size: 0.87rem; }
+    .feedback.ok { display: block; background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0; }
+    .feedback.err { display: block; background: #FEF2F2; color: #991B1B; border: 1px solid #FECACA; }
 
-    footer { background: var(--chalk); padding: 38px 0; }
+    footer { background: var(--canvas); padding: 36px 0; }
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
     @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
-    .kreatek-seal {
-      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px;
-      border: 1px solid var(--border); border-radius: 10px; background: var(--paper);
-      text-decoration: none; color: var(--ink); font-weight: 700; font-size: 0.82rem;
-    }
+    .kreatek-seal { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid var(--border); border-radius: 10px; background: #FFFFFF; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 0.82rem; }
     .kreatek-seal img { width: 24px; height: 24px; border-radius: 5px; object-fit: cover; }
 
-    .mobile-sticky {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
-      background: rgba(17, 18, 22, 0.96); backdrop-filter: blur(12px); color: #FFFFFF;
-      padding: 10px 16px; border-top: 1px solid rgba(217, 255, 51, 0.35);
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-    }
+    .mobile-sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: #101015; color: #FFFFFF; padding: 10px 16px; border-top: 1px solid rgba(213, 250, 44, 0.4); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
     @media (min-width: 768px) { .mobile-sticky { display: none; } }
 
-    [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s ease; }
     [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
@@ -341,30 +284,22 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#inicio" class="brand">
-        <span class="brand-logo-box">
-          <img src="/LatamKnow/assets/logo.png" alt="Logo oficial Latam Know UGC Agency" width="38" height="38" />
-        </span>
-        <span class="brand-text">
-          <strong>LATAM KNOW</strong>
-          <span>UGC Agency · Kreatek Holding</span>
-        </span>
+        <span class="brand-logo-box"><img src="/LatamKnow/assets/logo.png" alt="Logo oficial Latam Know UGC Agency" width="40" height="40" /></span>
+        <span class="brand-text"><strong>LATAM KNOW</strong><span>UGC Agency · Kreatek Holding</span></span>
       </a>
-
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#anatomia">Anatomía UGC</a>
         <a href="#paquetes">Packs $50–$150</a>
         <a href="#sinergia">Alianza Mova/Muba</a>
         <a href="#calculadora">Gestoras $20–$30</a>
       </nav>
-
       <div style="display: flex; align-items: center; gap: 10px;">
-        <a href="#brief" class="btn btn-flame nav-desktop-cta">Solicitar Campaña</a>
+        <a href="#brief" class="btn btn-primary nav-desktop-cta">Solicitar Campaña</a>
         <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Menú">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
-
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="#anatomia">Por qué falla la pauta tradicional</a>
       <a href="#paquetes">Paquetes UGC ($50 a $150 USD)</a>
@@ -374,150 +309,109 @@
     </div>
   </header>
 
-  <div class="ticker">
-    <div class="ticker-track">
-      <span><span class="ticker-accent">●</span> OFICIAL: LATAM KNOW (ANTES LATAM NOW)</span>
-      <span><span class="ticker-accent">●</span> PACKS UGC DE $50 A $150 USD</span>
-      <span><span class="ticker-accent">●</span> CO-PRODUCCIÓN MOVA / MUBA WORKS</span>
+  <div class="notice-bar">
+    <div class="container notice-bar-inner">
+      <span><strong>NOMBRE OFICIAL:</strong> LATAM KNOW (antes Latam Now)</span>
+      <span>•</span>
+      <span><strong>PAQUETES CERRADOS:</strong> $50 a $150 USD</span>
+      <span>•</span>
+      <span><strong>SINERGIA:</strong> MOVA / MUBA WORKS</span>
     </div>
   </div>
 
   <main>
-    <!-- HERO -->
     <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div>
           <span class="badge-chip"><i></i> Estudio de Contenido Creador &amp; Performance</span>
-
-          <h1 class="hero-title">
-            Anuncios nativos que <span class="hl">detienen el scroll</span> sin costos de rodaje tradicionales.
-          </h1>
-
+          <h1 class="hero-title">Anuncios nativos que <span class="accent-underline">detienen el scroll</span> sin rodajes caros.</h1>
           <p class="hero-lead">
-            <strong>Latam Know</strong> (denominación oficial vigente sobre <em>Latam Now</em>) produce piezas UGC orientadas a conversión comercial directa entre <strong>$50 y $150 USD</strong> por entrega cerrada en sinergia con <strong>Mova Works / Muba Works</strong>.
+            <strong>Latam Know</strong> (denominación oficial vigente sobre la grafía anterior <em>Latam Now</em>) produce piezas UGC orientadas a conversión directa entre <strong>$50 y $150 USD</strong> por entrega cerrada en alianza con <strong>Mova Works / Muba Works</strong>.
           </p>
-
           <div class="hero-cta-row">
-            <a href="#brief" class="btn btn-flame">
-              <span>Encargar Pack UGC ($50–$150)</span>
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
-            </a>
-            <a href="#calculadora" class="btn btn-volt">Calcular Ganancia Marca / Gestora</a>
+            <a href="#brief" class="btn btn-primary">Encargar Pack ($50–$150)</a>
+            <a href="#calculadora" class="btn btn-outline">Calculadora Marca &amp; Gestora</a>
           </div>
-
           <div class="price-anchor-strip tabular">
-            <div>
-              <div class="anchor-num">$50 – $150</div>
-              <div class="anchor-sub">USD por entrega cerrada frente a $800+ de estudio</div>
-            </div>
-            <div>
-              <div class="anchor-num">$20 – $30</div>
-              <div class="anchor-sub">Margen referencial por pack para gestoras / promotoras</div>
-            </div>
-            <div>
-              <div class="anchor-num">9:16 Nativo</div>
-              <div class="anchor-sub">Guionado por retención: Hook 3s + Prueba + CTA</div>
-            </div>
+            <div><div class="anchor-num">$50 – $150</div><div class="anchor-sub">USD por entrega cerrada frente a $800+ de estudio</div></div>
+            <div><div class="anchor-num">$20 – $30</div><div class="anchor-sub">Margen referencial por pack para gestoras</div></div>
+            <div><div class="anchor-num">9:16 Nativo</div><div class="anchor-sub">Guion por retención: Hook 3s + Demo + CTA</div></div>
           </div>
         </div>
 
-        <!-- TEATRO INTERACTIVO IPHONE 9:16 ANATOMÍA UGC -->
         <aside class="adlab-panel" aria-label="Laboratorio interactivo de formato UGC">
           <div class="adlab-head">
-            <span class="font-mono" style="font-size: 0.7rem; color: var(--volt); font-weight: 700;">AD-LAB // ANATOMÍA 9:16 DE CONVERSIÓN</span>
-            <span class="font-mono" style="font-size: 0.66rem; background: rgba(255,255,255,0.1); padding: 3px 8px; border-radius: 6px;">STUDIO 4K/8K</span>
+            <span class="font-mono" style="font-size: 0.7rem; color: var(--lime); font-weight: 600;">AD-LAB // ANATOMÍA 9:16 DE CONVERSIÓN</span>
+            <span class="font-mono" style="font-size: 0.66rem; background: rgba(255,255,255,0.09); padding: 3px 8px; border-radius: 6px;">RAW 4K/8K</span>
           </div>
-
           <div class="adlab-body">
-            <div class="phone-frame">
-              <div class="phone-notch" aria-hidden="true"></div>
-              <div class="phone-progress" aria-hidden="true"><div class="phone-progress-fill" id="reelProg"></div></div>
+            <div class="reel-frame">
               <img id="reelPreviewImg" src="/nexgendynamicAI/assets/model-03-lifestyle-outdoor.webp" alt="Vista previa estética creativa Latam Know UGC" />
               <div class="reel-overlay">
                 <span class="reel-pill" id="reelTimeBadge">00:00 — 00:03 · HOOK</span>
-                <div class="reel-caption" id="reelCaption">"Si tu anuncio parece comercial de TV, el usuario desliza en 1.2 segundos."</div>
+                <div>
+                  <div class="reel-caption" id="reelCaption">"Si tu anuncio parece comercial de TV, el usuario desliza en 1.2 segundos."</div>
+                  <div class="reel-progress"><div id="reelProgressBar" class="reel-progress-bar"></div></div>
+                </div>
               </div>
             </div>
 
             <div class="script-tabs" role="tablist" aria-label="Fases del guion UGC">
-              <button type="button" class="script-tab is-active" data-phase="hook">
-                <strong>FASE 01 · HOOK VISUAL (0–3s)</strong>
-                <span>Interrupción de patrón cotidiana y textura orgánica sin filtros plásticos.</span>
-              </button>
-              <button type="button" class="script-tab" data-phase="proof">
-                <strong>FASE 02 · DOLOR &amp; DEMO (4–12s)</strong>
-                <span>El producto resuelve una fricción real en primer plano vertical nativo.</span>
-              </button>
-              <button type="button" class="script-tab" data-phase="cta">
-                <strong>FASE 03 · CIERRE WHATSAPP (13–20s)</strong>
-                <span>Llamado directo sin fricción hacia DM, Quick-Reply o checkout.</span>
-              </button>
+              <button type="button" class="script-tab is-active" data-phase="hook"><strong>FASE 01 · HOOK VISUAL (0–3s)</strong><span>Interrupción de patrón con lenguaje cotidiano y textura real sin filtros plásticos.</span></button>
+              <button type="button" class="script-tab" data-phase="proof"><strong>FASE 02 · DOLOR &amp; DEMO (4–12s)</strong><span>El producto o servicio resuelve una fricción palpable en plano cercano vertical.</span></button>
+              <button type="button" class="script-tab" data-phase="cta"><strong>FASE 03 · CIERRE WHATSAPP (13–20s)</strong><span>Llamado directo sin fricción hacia DM, Quick-Reply o landing de pedido.</span></button>
             </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- FATIGA CREATIVA -->
     <section id="anatomia" class="band band-paper">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-tag">Psicología del Feed</span>
           <h2 class="sec-title">El costo invisible de repetir el mismo banner corporativo en Meta y TikTok</h2>
-          <p class="sec-desc">Las plataformas encarecen tu CPM cuando el anuncio parece propaganda fría. El cerebro filtra gráficos rígidos antes de leer tu oferta.</p>
+          <p class="sec-desc">Las plataformas penalizan con CPM más alto las piezas con aspecto de propaganda fría. El usuario descarta anuncios rígidos antes de leer tu oferta.</p>
         </div>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 18px;">
-          <article class="studio-card" data-reveal>
-            <div class="ico-badge">
-              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"/></svg>
-            </div>
-            <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: var(--flame);">01 · CEGUERA AL BANNER</span>
-            <h3 style="margin: 8px 0; font-size: 1.08rem;">Estética de agencia = rechazo reflejo</h3>
-            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Placas cargadas de texto disparan alerta inmediata de venta agresiva y desploman tu retención en los primeros 3 segundos.</p>
+        <div class="psy-grid">
+          <article class="psy-card" data-reveal>
+            <div class="psy-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M3 3l18 18"/></svg></div>
+            <h3 style="margin: 0 0 8px; font-size: 1.08rem;">Estética de agencia = rechazo reflejo</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Placas gráficas cargadas de texto disparan la alerta mental de publicidad tradicional y hunden el hold rate en los primeros 3 segundos.</p>
           </article>
-
-          <article class="studio-card" data-reveal>
-            <div class="ico-badge">
-              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
-            </div>
-            <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: var(--flame);">02 · VELOCIDAD DE TESTEO</span>
-            <h3 style="margin: 8px 0; font-size: 1.08rem;">No puedes iterar hooks a $800/video</h3>
-            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Con packs entre $50 y $150 USD pruebas múltiples aperturas y ángulos cada semana protegiendo el presupuesto de pauta.</p>
+          <article class="psy-card" data-reveal>
+            <div class="psy-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+            <h3 style="margin: 0 0 8px; font-size: 1.08rem;">Iteración real sin rodajes de $800+</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Si cada pieza cuesta una fortuna, temes probar nuevos ángulos. Con packs cerrados de $50 a $150 USD testeas ganchos ganadores cada semana.</p>
           </article>
-
-          <article class="studio-card" data-reveal>
-            <div class="ico-badge">
-              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-            </div>
-            <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: var(--flame);">03 · IDENTIDAD REGIONAL</span>
-            <h3 style="margin: 8px 0; font-size: 1.08rem;">Cercanía LATAM con respaldo holding</h3>
-            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Creadores reales con estructura societaria compartida junto a Mova Works / Muba Works en Kreatek.</p>
+          <article class="psy-card" data-reveal>
+            <div class="psy-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+            <h3 style="margin: 0 0 8px; font-size: 1.08rem;">Identidad regional + respaldo holding</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--ink-soft);">Voces, contextos cercanos y dirección visual integrada dentro de Kreatek junto a Mova / Muba Works.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PAQUETES OFICIALES -->
     <section id="paquetes" class="band">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-tag">Tarifario Documentado</span>
           <h2 class="sec-title">Paquetes cerrados de producción UGC sin sorpresas ocultas</h2>
-          <p class="sec-desc">Rango comercial directo entre $50 y $150 USD por entrega cerrada según volumen de ganchos, variaciones y co-producción visual.</p>
+          <p class="sec-desc">Rango comercial directo entre $50 y $150 USD por entrega cerrada según volumen de ganchos y co-producción visual.</p>
         </div>
 
         <div class="packs-grid">
           <article class="pack-card" data-reveal>
             <div>
               <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: var(--ink-soft);">PACK INICIAL</span>
-              <h3 style="margin: 6px 0 0; font-size: 1.24rem;">Validación UGC Base</h3>
-              <div class="pack-price tabular">$50 <span style="font-size: 0.95rem; font-weight: 700; color: var(--ink-soft);">USD</span></div>
+              <h3 style="margin: 6px 0 0; font-size: 1.2rem;">Validación UGC Base</h3>
+              <div class="pack-price tabular">$50 <span style="font-size: 0.95rem; font-weight: 600; color: var(--ink-soft);">USD</span></div>
               <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Para testear mensaje y producto con entrega vertical lista para feed.</p>
               <ul class="pack-list">
-                <li><svg width="16" height="16" fill="none" stroke="#0E7A55" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Entrega vertical 9:16 lista para pauta u orgánico</span></li>
-                <li><svg width="16" height="16" fill="none" stroke="#0E7A55" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Guion enfocado en los primeros 3 segundos</span></li>
-                <li><svg width="16" height="16" fill="none" stroke="#0E7A55" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Edición nativa con subtítulos de retención</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Entrega vertical 9:16 lista para pauta u orgánico</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Guion enfocado en retención inicial de 3 segundos</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Subtítulos nativos optimizados para visualización móvil</span></li>
               </ul>
             </div>
             <button type="button" class="btn btn-outline select-pack-btn" data-pack="Validación UGC Base ($50 USD)" style="width: 100%;">Elegir Pack $50</button>
@@ -526,55 +420,51 @@
           <article class="pack-card is-featured" data-reveal>
             <div>
               <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: var(--flame);">★ MÁS SOLICITADO PARA PAUTA</span>
-              <h3 style="margin: 6px 0 0; font-size: 1.24rem;">Sprint Conversión Multi-Hook</h3>
-              <div class="pack-price tabular">$100 <span style="font-size: 0.95rem; font-weight: 700; color: var(--ink-soft);">USD</span></div>
-              <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Variaciones diseñadas para vencer fatiga creativa y validar ganador en Meta/TikTok Ads.</p>
+              <h3 style="margin: 6px 0 0; font-size: 1.2rem;">Sprint Conversión Multi-Hook</h3>
+              <div class="pack-price tabular">$100 <span style="font-size: 0.95rem; font-weight: 600; color: var(--ink-soft);">USD</span></div>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Variaciones diseñadas para combatir fatiga creativa y escalar anuncios ganadores.</p>
               <ul class="pack-list">
-                <li><svg width="16" height="16" fill="none" stroke="#F0441A" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Múltiples ganchos de apertura intercambiables</span></li>
-                <li><svg width="16" height="16" fill="none" stroke="#F0441A" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Demo clara del beneficio + objeción resuelta</span></li>
-                <li><svg width="16" height="16" fill="none" stroke="#F0441A" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Llamado directo optimizado para WhatsApp / DM</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Múltiples ganchos de apertura intercambiables</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Demostración directa + manejo de objeción principal</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Llamado directo optimizado para WhatsApp / DM</span></li>
               </ul>
             </div>
-            <button type="button" class="btn btn-flame select-pack-btn" data-pack="Sprint Conversión ($100 USD)" style="width: 100%;">Elegir Pack $100</button>
+            <button type="button" class="btn btn-primary select-pack-btn" data-pack="Sprint Conversión ($100 USD)" style="width: 100%;">Elegir Pack $100</button>
           </article>
 
           <article class="pack-card" data-reveal>
             <div>
               <span class="font-mono" style="font-size: 0.7rem; font-weight: 700; color: var(--ink-soft);">SINERGIA MOVA / MUBA</span>
-              <h3 style="margin: 6px 0 0; font-size: 1.24rem;">Imagen de Marca + Campaña Full</h3>
-              <div class="pack-price tabular">$150 <span style="font-size: 0.95rem; font-weight: 700; color: var(--ink-soft);">USD</span></div>
+              <h3 style="margin: 6px 0 0; font-size: 1.2rem;">Imagen de Marca + Campaña Full</h3>
+              <div class="pack-price tabular">$150 <span style="font-size: 0.95rem; font-weight: 600; color: var(--ink-soft);">USD</span></div>
               <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Paquete tope en alianza directa con Mova / Muba Works combinando dirección de imagen y UGC.</p>
               <ul class="pack-list">
-                <li><svg width="16" height="16" fill="none" stroke="#0E7A55" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Integración de modelo digital o talento no sexualizado</span></li>
-                <li><svg width="16" height="16" fill="none" stroke="#0E7A55" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Suite completa de clips + visuales de apoyo</span></li>
-                <li><svg width="16" height="16" fill="none" stroke="#0E7A55" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Alineación estética de marca corporativa</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Integración de modelo digital o talento no sexualizado</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Suite completa de clips + visuales de apoyo 8K</span></li>
+                <li><svg width="16" height="16" fill="none" stroke="var(--flame)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:3px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Alineación estética de marca corporativa</span></li>
               </ul>
             </div>
-            <button type="button" class="btn btn-volt select-pack-btn" data-pack="Imagen + Campaña Full ($150 USD)" style="width: 100%;">Elegir Pack $150</button>
+            <button type="button" class="btn btn-dark select-pack-btn" data-pack="Imagen + Campaña Full ($150 USD)" style="width: 100%;">Elegir Pack $150</button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SINERGIA MOVA / MUBA WORKS -->
     <section id="sinergia" class="band band-paper">
       <div class="container">
         <div class="synergy-box" data-reveal>
           <div>
-            <span class="font-mono" style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase;">Sinergia Operativa de Holding</span>
-            <h2 class="font-display" style="margin: 8px 0 12px; font-size: clamp(1.6rem, 2.9vw, 2.25rem); line-height: 1.1;">Latam Know × Mova Works (Muba Works)</h2>
-            <p style="margin: 0; font-size: 0.96rem;">
+            <span class="font-mono" style="font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: var(--lime);">Sinergia Operativa de Holding</span>
+            <h2 class="font-display" style="margin: 8px 0 12px; font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.1;">Latam Know × Mova Works (Muba Works)</h2>
+            <p style="margin: 0; font-size: 0.96rem; color: #D4D4D8;">
               Empaquetamos campañas completas combinando la red de creadores UGC de <strong>Latam Know</strong> con la agencia de imagen, modelos digitales 8K RAW y promotoras no sexualizadas de <strong>Mova / Muba Works</strong> para maximizar cobertura comercial.
             </p>
           </div>
-          <div>
-            <a href="/MovaWorks" class="btn btn-outline" style="width: 100%; background: #FFFFFF;">Explorar Catálogo Mova Works →</a>
-          </div>
+          <div><a href="/MovaWorks" class="btn" style="width: 100%; background: var(--lime); color: var(--ink);">Explorar Catálogo Mova Works →</a></div>
         </div>
       </div>
     </section>
 
-    <!-- CALCULADORA DUAL MARCAS / GESTORAS -->
     <section id="calculadora" class="band band-dark">
       <div class="container">
         <div class="sec-head" data-reveal>
@@ -588,78 +478,61 @@
             <button type="button" class="mode-btn is-active" data-mode="brand">Modo Marca / Empresa</button>
             <button type="button" class="mode-btn" data-mode="gestora">Modo Gestora / Promotora ($20–$30)</button>
           </div>
-
           <div class="calc-grid">
             <div>
               <div style="margin-bottom: 20px;">
-                <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 10px;">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 8px;">
                   <label for="lkQty">Paquetes UGC por mes</label>
-                  <span class="font-mono" style="color: var(--volt);" id="outQty">4 packs/mes</span>
+                  <span class="font-mono" style="color: var(--lime);" id="outQty">4 packs/mes</span>
                 </div>
                 <input id="lkQty" type="range" min="1" max="30" value="4" />
               </div>
-
               <div id="brandControls">
                 <label for="lkPackVal" style="display: block; font-weight: 700; margin-bottom: 8px;">Nivel de paquete ($50 / $100 / $150 USD)</label>
-                <select id="lkPackVal" style="width: 100%; padding: 12px; border-radius: 10px; background: #0B0C10; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.22); font-family: inherit;">
+                <select id="lkPackVal" style="width: 100%; padding: 12px; border-radius: 10px; background: #0C0C10; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.22); font-family: inherit;">
                   <option value="50">$50 USD — Pack Validación UGC Base</option>
                   <option value="100" selected>$100 USD — Sprint Conversión Multi-Hook</option>
                   <option value="150">$150 USD — Co-Producción Mova / Muba Works</option>
                 </select>
               </div>
-
               <div id="gestoraControls" style="display: none;">
                 <label for="lkCommVal" style="display: block; font-weight: 700; margin-bottom: 8px;">Margen referencial por paquete cerrado ($20 – $30 USD)</label>
-                <select id="lkCommVal" style="width: 100%; padding: 12px; border-radius: 10px; background: #0B0C10; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.22); font-family: inherit;">
+                <select id="lkCommVal" style="width: 100%; padding: 12px; border-radius: 10px; background: #0C0C10; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.22); font-family: inherit;">
                   <option value="20">$20 USD por paquete cerrado</option>
                   <option value="25" selected>$25 USD por paquete cerrado</option>
                   <option value="30">$30 USD por paquete cerrado (tope referencial)</option>
                 </select>
               </div>
             </div>
-
             <div class="calc-result-card tabular">
               <span class="font-mono" style="font-size: 0.7rem; color: #A1A1AA;" id="calcLabelTop">PRESUPUESTO LATAM KNOW vs ESTUDIO TRADICIONAL</span>
               <div class="calc-big" id="calcMainVal" style="margin: 10px 0 8px;">$400 USD</div>
-              <p id="calcSubNote" style="margin: 0 0 18px; font-size: 0.87rem; color: #D4D4D8;">
-                Equivalente en rodaje tradicional (~$800/pieza): $3,200 USD. Mantienes testeo constante sin inmovilizar capital.
-              </p>
-              <button type="button" id="attachCalcBtn" class="btn btn-volt" style="width: 100%;">Adjuntar Escenario al Brief</button>
+              <p id="calcSubNote" style="margin: 0 0 18px; font-size: 0.87rem; color: #D4D4D8;">Frente a un rodaje tradicional de estudio ($800+/pieza), mantienes flujo constante de testeos creativos sin inmovilizar capital.</p>
+              <button type="button" id="attachCalcBtn" class="btn" style="width: 100%; background: var(--lime); color: var(--ink);">Adjuntar Escenario al Brief</button>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- BRIEF INTAKE -->
     <section id="brief" class="band band-paper">
       <div class="container form-wrap">
         <div data-reveal>
           <span class="sec-tag">Mesa de Producción</span>
           <h2 class="sec-title">Activa tu primera entrega UGC o postúlate a la red</h2>
           <p class="sec-desc" style="margin-bottom: 20px;">Tu solicitud entra directo al flujo operativo de Latam Know dentro de Kreatek Holding para asignación de creadores o coordinación conjunta con Mova / Muba Works.</p>
-          <ul style="padding-left: 18px; color: var(--ink-soft); font-size: 0.94rem; display: flex; flex-direction: column; gap: 6px;">
+          <ul style="padding-left: 18px; color: var(--ink-soft); font-size: 0.94rem;">
             <li>Especifica tu producto, canal objetivo y rango de paquete ($50–$150 USD).</li>
             <li>O indica si deseas operar comercialmente bajo el esquema de gestora/promotora.</li>
           </ul>
         </div>
-
         <form id="lkForm" class="form-panel" novalidate data-reveal>
-          <div class="field">
-            <label for="lkPerfil">Modalidad de Solicitud</label>
-            <select id="lkPerfil">
-              <option value="Marca — Sprint Conversión ($100 USD)">Marca — Pack Conversión ($100 USD)</option>
-              <option value="Marca — Validación UGC Base ($50 USD)">Marca — Validación UGC ($50 USD)</option>
-              <option value="Marca — Imagen + Campaña Mova Works ($150 USD)">Marca — Co-Producción Mova Works ($150 USD)</option>
-              <option value="Gestora / Promotora ($20–$30 por pack)">Gestora / Promotora — Red Comercial</option>
-              <option value="Creador(a) UGC para Latam Know">Creador(a) UGC — Postulación Talento</option>
-            </select>
-          </div>
+          <div class="field"><label for="lkPerfil">Modalidad de Solicitud</label><select id="lkPerfil"><option value="Marca — Sprint Conversión ($100 USD)">Marca — Pack Conversión ($100 USD)</option><option value="Marca — Validación UGC Base ($50 USD)">Marca — Validación UGC ($50 USD)</option><option value="Marca — Imagen + Campaña Mova Works ($150 USD)">Marca — Co-Producción Mova Works ($150 USD)</option><option value="Gestora / Promotora ($20–$30 por pack)">Gestora / Promotora — Red Comercial</option><option value="Creador(a) UGC para Latam Know">Creador(a) UGC — Postulación Talento</option></select></div>
           <div class="field"><label for="lkNombre">Nombre o Marca *</label><input id="lkNombre" type="text" required placeholder="Ej. Valeria Ríos / Marca Beauty" /></div>
           <div class="field"><label for="lkWhatsapp">WhatsApp *</label><input id="lkWhatsapp" type="tel" required placeholder="+58 / +57 / +52 / +1 ..." /></div>
           <div class="field"><label for="lkEmail">Correo Electrónico</label><input id="lkEmail" type="email" placeholder="contacto@tumarca.com" /></div>
           <div class="field"><label for="lkMensaje">Producto, formato u objetivo de campaña</label><textarea id="lkMensaje" rows="3" placeholder="Ej. Necesitamos 4 clips UGC para pauta en Instagram y WhatsApp..."></textarea></div>
-          <button type="submit" id="lkSubmit" class="btn btn-flame" style="width: 100%; padding: 15px;">Enviar Brief a Latam Know</button>
+          <button type="submit" id="lkSubmit" class="btn btn-primary" style="width: 100%; padding: 15px;">Enviar Brief a Latam Know</button>
           <div id="lkFeedback" class="feedback" role="status" aria-live="polite"></div>
         </form>
       </div>
@@ -668,117 +541,63 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>
-        <strong class="font-display" style="font-size: 1.04rem;">LATAM KNOW · UGC AGENCY</strong>
-        <p style="margin: 4px 0 0; font-size: 0.82rem; color: var(--ink-soft);">Producción creativa y distribución UGC en sinergia con Mova / Muba Works.</p>
-      </div>
-      <a href="/" class="kreatek-seal">
-        <img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="24" height="24" />
-        <span>Unidad de Negocio de Kreatek Holding</span>
-      </a>
+      <div><strong class="font-display" style="font-size: 1.05rem;">LATAM KNOW · UGC AGENCY</strong><p style="margin: 4px 0 0; font-size: 0.82rem; color: var(--ink-soft);">Producción creativa y distribución UGC en sinergia con Mova / Muba Works.</p></div>
+      <a href="/" class="kreatek-seal"><img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="24" height="24" /><span>Unidad de Negocio de Kreatek Holding</span></a>
     </div>
   </footer>
 
   <div class="mobile-sticky">
-    <div style="font-size: 0.78rem; line-height: 1.2;">
-      <strong style="color: var(--volt); font-family: 'JetBrains Mono', monospace; display: block;">Packs $50–$150 USD</strong>
-      <span>UGC + Mova Works</span>
-    </div>
-    <a href="#brief" class="btn btn-volt" style="padding: 9px 15px; font-size: 0.82rem;">Pedir Campaña</a>
+    <div style="font-size: 0.78rem; line-height: 1.2;"><strong style="color: var(--lime); font-family: 'JetBrains Mono', monospace; display: block;">Packs $50–$150 USD</strong><span>UGC + Mova Works</span></div>
+    <a href="#brief" class="btn" style="background: var(--lime); color: var(--ink); padding: 9px 15px; font-size: 0.82rem;">Pedir Campaña</a>
   </div>
 
   <script>
     (() => {
-      const menuBtn = document.getElementById('menuBtn');
-      const drawer = document.getElementById('mobileDrawer');
-      if (menuBtn && drawer) {
-        menuBtn.addEventListener('click', () => drawer.classList.toggle('is-open'));
-        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open')));
-      }
+      const menuBtn = document.getElementById('menuBtn'), drawer = document.getElementById('mobileDrawer');
+      if (menuBtn && drawer) { menuBtn.addEventListener('click', () => drawer.classList.toggle('is-open')); drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open'))); }
 
       const phaseData = {
-        hook: {
-          img: '/nexgendynamicAI/assets/model-03-lifestyle-outdoor.webp',
-          badge: '00:00 — 00:03 · HOOK',
-          prog: '22%',
-          caption: '"Si tu anuncio parece comercial de TV, el usuario desliza en 1.2 segundos."'
-        },
-        proof: {
-          img: '/nexgendynamicAI/assets/model-05-beauty.webp',
-          badge: '00:04 — 00:12 · DEMO + PRUEBA',
-          prog: '64%',
-          caption: '"Mira cómo se aplica en vivo sin filtros plásticos ni promesas exageradas."'
-        },
-        cta: {
-          img: '/nexgendynamicAI/assets/model-01-ejecutiva.webp',
-          badge: '00:13 — 00:20 · CONVERSIÓN',
-          prog: '100%',
-          caption: '"Toca el botón debajo y recibe disponibilidad + pack cerrado por WhatsApp."'
-        }
+        hook: { img: '/nexgendynamicAI/assets/model-03-lifestyle-outdoor.webp', badge: '00:00 — 00:03 · HOOK', caption: '"Si tu anuncio parece comercial de TV, el usuario desliza en 1.2 segundos."', prog: '24%' },
+        proof: { img: '/nexgendynamicAI/assets/model-05-beauty.webp', badge: '00:04 — 00:12 · DEMO + PRUEBA', caption: '"Mira cómo se aplica en vivo sin filtros plásticos ni promesas exageradas."', prog: '62%' },
+        cta: { img: '/nexgendynamicAI/assets/model-01-ejecutiva.webp', badge: '00:13 — 00:20 · CONVERSIÓN', caption: '"Toca el botón debajo y recibe disponibilidad + pack cerrado por WhatsApp."', prog: '96%' }
       };
-
-      const reelImg = document.getElementById('reelPreviewImg');
-      const reelBadge = document.getElementById('reelTimeBadge');
-      const reelCaption = document.getElementById('reelCaption');
-      const reelProg = document.getElementById('reelProg');
-
+      const reelImg = document.getElementById('reelPreviewImg'), reelBadge = document.getElementById('reelTimeBadge'), reelCaption = document.getElementById('reelCaption'), progBar = document.getElementById('reelProgressBar');
       document.querySelectorAll('.script-tab').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.script-tab').forEach(b => b.classList.remove('is-active'));
           btn.classList.add('is-active');
           const d = phaseData[btn.dataset.phase] || phaseData.hook;
-          reelImg.src = d.img;
-          reelBadge.textContent = d.badge;
-          reelCaption.textContent = d.caption;
-          reelProg.style.width = d.prog;
+          reelImg.src = d.img; reelBadge.textContent = d.badge; reelCaption.textContent = d.caption;
+          if (progBar) progBar.style.width = d.prog;
         });
       });
 
       document.querySelectorAll('.select-pack-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          const val = btn.dataset.pack;
-          const sel = document.getElementById('lkPerfil');
-          if (sel) {
-            for (const opt of sel.options) {
-              if (opt.value.includes(val.split('(')[1]?.replace(')', '') || '')) {
-                sel.value = opt.value;
-                break;
-              }
-            }
-          }
+          const val = btn.dataset.pack, sel = document.getElementById('lkPerfil');
+          if (sel) { for (const opt of sel.options) { if (opt.value.includes(val.split('(')[1]?.replace(')', '') || '')) { sel.value = opt.value; break; } } }
           document.getElementById('brief').scrollIntoView({ behavior: 'smooth' });
         });
       });
 
       let calcMode = 'brand';
-      const qtyEl = document.getElementById('lkQty');
-      const packEl = document.getElementById('lkPackVal');
-      const commEl = document.getElementById('lkCommVal');
-      const outQty = document.getElementById('outQty');
-      const mainVal = document.getElementById('calcMainVal');
-      const labelTop = document.getElementById('calcLabelTop');
-      const subNote = document.getElementById('calcSubNote');
-
+      const qtyEl = document.getElementById('lkQty'), packEl = document.getElementById('lkPackVal'), commEl = document.getElementById('lkCommVal');
+      const outQty = document.getElementById('outQty'), mainVal = document.getElementById('calcMainVal'), labelTop = document.getElementById('calcLabelTop'), subNote = document.getElementById('calcSubNote');
       function updateCalc() {
         const qty = Number(qtyEl.value);
         outQty.textContent = qty + (qty === 1 ? ' pack/mes' : ' packs/mes');
-
         if (calcMode === 'brand') {
-          const unit = Number(packEl.value);
-          const total = qty * unit;
-          const traditional = qty * 800;
+          const unit = Number(packEl.value), total = qty * unit, traditional = qty * 800;
           labelTop.textContent = 'PRESUPUESTO LATAM KNOW vs ESTUDIO TRADICIONAL';
           mainVal.textContent = `$${total.toLocaleString('en-US')} USD`;
           subNote.textContent = `Equivalente en rodaje tradicional (~$800/pieza): $${traditional.toLocaleString('en-US')} USD. Ahorras caja para invertir directamente en pauta.`;
         } else {
-          const margin = Number(commEl.value);
-          const income = qty * margin;
+          const margin = Number(commEl.value), income = qty * margin;
           labelTop.textContent = 'GANANCIA REFERENCIAL PARA GESTORA / PROMOTORA';
           mainVal.textContent = `+$${income.toLocaleString('en-US')} USD / mes`;
           subNote.textContent = `Calculado sobre ${qty} entregas cerradas con margen unitario de $${margin} USD por paquete entre $50 y $150 USD.`;
         }
       }
-
       document.querySelectorAll('.mode-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('is-active'));
@@ -794,68 +613,29 @@
 
       let calcSummary = '';
       document.getElementById('attachCalcBtn').addEventListener('click', () => {
-        calcSummary = calcMode === 'brand'
-          ? `Calculadora Marca -> ${qtyEl.value} packs de $${packEl.value} USD (${mainVal.textContent})`
-          : `Calculadora Gestora -> ${qtyEl.value} packs cerrados a $${commEl.value} USD de comisión (${mainVal.textContent})`;
+        calcSummary = calcMode === 'brand' ? `Calculadora Marca -> ${qtyEl.value} packs de $${packEl.value} USD (${mainVal.textContent})` : `Calculadora Gestora -> ${qtyEl.value} packs cerrados a $${commEl.value} USD de comisión (${mainVal.textContent})`;
         document.getElementById('lkMensaje').value = calcSummary;
         document.getElementById('brief').scrollIntoView({ behavior: 'smooth' });
       });
 
-      const form = document.getElementById('lkForm');
-      const fb = document.getElementById('lkFeedback');
-      const btn = document.getElementById('lkSubmit');
+      const form = document.getElementById('lkForm'), fb = document.getElementById('lkFeedback'), btn = document.getElementById('lkSubmit');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const perfil = document.getElementById('lkPerfil').value;
-        const nombre = document.getElementById('lkNombre').value.trim();
-        const whatsapp = document.getElementById('lkWhatsapp').value.trim();
-        const email = document.getElementById('lkEmail').value.trim();
-        const msg = document.getElementById('lkMensaje').value.trim();
-
-        if (!nombre || !whatsapp) {
-          fb.className = 'feedback err';
-          fb.textContent = 'Ingresa tu nombre y número de WhatsApp para continuar.';
-          return;
-        }
-        const orig = btn.textContent;
-        btn.disabled = true;
-        btn.textContent = 'Enviando brief…';
-        fb.className = 'feedback';
-
+        const perfil = document.getElementById('lkPerfil').value, nombre = document.getElementById('lkNombre').value.trim(), whatsapp = document.getElementById('lkWhatsapp').value.trim(), email = document.getElementById('lkEmail').value.trim(), msg = document.getElementById('lkMensaje').value.trim();
+        if (!nombre || !whatsapp) { fb.className = 'feedback err'; fb.textContent = 'Ingresa tu nombre y número de WhatsApp para continuar.'; return; }
+        const orig = btn.textContent; btn.disabled = true; btn.textContent = 'Enviando brief…'; fb.className = 'feedback';
         try {
-          const res = await fetch('/api/leads', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            keepalive: true,
-            body: JSON.stringify({
-              action: 'submit',
-              subdominio: 'LatamKnow',
-              subdominioLabel: 'Latam Know (UGC Agency)',
-              categoria: 'Contenido UGC & Distribución',
-              nombre, whatsapp, email, interes: perfil,
-              detalles: { Modalidad: perfil, Escenario_Calculado: calcSummary || 'No adjuntado', Brief: msg || 'Sin detalle adicional' },
-              origenUrl: window.location.href
-            })
-          });
+          const res = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ action: 'submit', subdominio: 'LatamKnow', subdominioLabel: 'Latam Know (UGC Agency)', categoria: 'Contenido UGC & Distribución', nombre, whatsapp, email, interes: perfil, detalles: { Modalidad: perfil, Escenario_Calculado: calcSummary || 'No adjuntado', Brief: msg || 'Sin detalle adicional' }, origenUrl: window.location.href }) });
           const data = await res.json().catch(() => ({ ok: false }));
           if (!res.ok || !data.ok) throw new Error('Err');
-          fb.className = 'feedback ok';
-          fb.textContent = `¡Solicitud recibida, ${nombre}! Coordinaremos tu entrega UGC por WhatsApp.`;
-          form.reset();
-        } catch (_) {
-          fb.className = 'feedback err';
-          fb.textContent = 'No se pudo enviar en este momento. Intenta nuevamente.';
-        } finally {
-          btn.disabled = false;
-          btn.textContent = orig;
-        }
+          fb.className = 'feedback ok'; fb.textContent = `¡Solicitud recibida, ${nombre}! Coordinaremos tu entrega UGC por WhatsApp.`; form.reset();
+        } catch (_) { fb.className = 'feedback err'; fb.textContent = 'No se pudo enviar en este momento. Intenta nuevamente.'; }
+        finally { btn.disabled = false; btn.textContent = orig; }
       });
 
       const rev = document.querySelectorAll('[data-reveal]');
       if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver(es => {
-          es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
-        }, { threshold: 0.12 });
+        const io = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } }); }, { threshold: 0.1 });
         rev.forEach(el => io.observe(el));
       } else { rev.forEach(el => el.classList.add('is-visible')); }
     })();

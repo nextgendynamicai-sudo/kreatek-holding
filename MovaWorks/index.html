@@ -9,39 +9,36 @@
   <link rel="icon" type="image/jpeg" href="/MovaWorks/assets/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --pearl: #FFFFFF;
-      --stone: #F6F5F1;
+      --stone: #F7F6F2;
       --onyx: #0A0A0D;
-      --charcoal: #15151B;
+      --charcoal: #16161B;
       --ink: #111114;
       --ink-soft: #52525C;
       --orange: #FF5500;
       --orange-deep: #DC4900;
-      --orange-soft: rgba(255, 85, 0, 0.1);
-      --border: #E6E4DE;
-      --radius-lg: 22px;
-      --shadow-editorial: 0 24px 60px -22px rgba(10, 10, 13, 0.14), 0 4px 12px -4px rgba(10, 10, 13, 0.04);
-      --shadow-onyx: 0 32px 72px -24px rgba(10, 10, 13, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      --border: rgba(17, 17, 20, 0.1);
+      --border-strong: rgba(17, 17, 20, 0.22);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-editorial: 0 26px 60px -24px rgba(10, 10, 13, 0.16), 0 1px 3px rgba(10, 10, 13, 0.05);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      margin: 0;
-      background: var(--pearl);
-      color: var(--ink);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      line-height: 1.56;
-      overflow-x: hidden;
-      padding-bottom: 72px;
+      margin: 0; background: var(--pearl); color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.56; overflow-x: hidden; padding-bottom: 72px;
       -webkit-font-smoothing: antialiased;
     }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
 
     .font-display { font-family: 'Outfit', sans-serif; }
+    .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
     .font-mono { font-family: 'JetBrains Mono', monospace; }
     .tabular { font-variant-numeric: tabular-nums; }
 
@@ -49,244 +46,154 @@
     @media (min-width: 768px) { .container { padding: 0 32px; } }
 
     /* Header */
-    .site-header {
-      position: sticky; top: 0; z-index: 60;
-      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 14px; }
-    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); min-width: 0; }
-    .brand-mark {
-      height: 44px; padding: 4px 10px; border-radius: 11px; background: #FFFFFF;
-      border: 1px solid var(--border); display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04); flex-shrink: 0;
-    }
-    .brand-mark img { height: 32px; width: auto; object-fit: contain; display: block; }
-    .brand-text strong { display: block; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 0.96rem; line-height: 1.1; }
-    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
+    .site-header { position: sticky; top: 0; z-index: 60; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 16px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand-mark { height: 42px; padding: 4px 10px; border-radius: 10px; background: #FFFFFF; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .brand-mark img { height: 30px; width: auto; object-fit: contain; display: block; }
+    .brand-text strong { display: block; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.95rem; line-height: 1.1; }
+    .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.63rem; color: var(--orange); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
 
     .nav-links { display: none; gap: 26px; align-items: center; }
     @media (min-width: 960px) { .nav-links { display: flex; } }
     .nav-links a { text-decoration: none; color: var(--ink-soft); font-weight: 600; font-size: 0.86rem; transition: color 0.18s; }
     .nav-links a:hover { color: var(--orange); }
 
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.88rem;
-      border-radius: 999px; padding: 12px 22px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
-      transition: transform 0.16s, background 0.18s, box-shadow 0.18s, border-color 0.18s;
-    }
-    .btn:active { transform: scale(0.98); }
-    .btn-orange {
-      background: linear-gradient(135deg, #FF6A1A 0%, var(--orange) 100%); color: #FFFFFF;
-      box-shadow: 0 12px 28px -10px rgba(255, 85, 0, 0.55), inset 0 1px 0 rgba(255,255,255,0.22);
-    }
-    .btn-orange:hover { background: var(--orange-deep); transform: translateY(-1px); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.88rem; border-radius: 999px; padding: 12px 22px; border: 1px solid transparent; cursor: pointer; text-decoration: none; white-space: nowrap; transition: transform 0.16s, background 0.18s, box-shadow 0.18s, border-color 0.18s; }
+    @media (max-width: 559px) { .btn { white-space: normal; text-align: center; } }
+    .btn:active { transform: scale(0.985); }
+    .btn-orange { background: var(--orange); color: #FFFFFF; box-shadow: 0 12px 28px -10px rgba(255, 85, 0, 0.55); }
+    .btn-orange:hover { background: var(--orange-deep); }
     .btn-dark { background: var(--onyx); color: #FFFFFF; }
-    .btn-dark:hover { background: #222229; transform: translateY(-1px); }
-    .btn-outline { background: var(--pearl); color: var(--ink); border-color: #D4D2CC; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+    .btn-dark:hover { background: #23232B; }
+    .btn-outline { background: var(--pearl); color: var(--ink); border-color: var(--border-strong); }
     .btn-outline:hover { border-color: var(--onyx); }
 
     .nav-desktop-cta { display: none; }
     @media (min-width: 640px) { .nav-desktop-cta { display: inline-flex; } }
-    .mobile-menu-btn {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border);
-      background: var(--pearl); color: var(--ink); cursor: pointer;
-    }
+    .mobile-menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border); background: var(--pearl); cursor: pointer; }
     @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
     .mobile-drawer { display: none; background: var(--pearl); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
     .mobile-drawer.is-open { display: block; }
-    .mobile-drawer a { display: block; padding: 12px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
+    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
 
-    /* Hero Editorial Fashion */
+    /* Hero Lookbook */
     .hero {
-      padding: 38px 0 58px;
+      padding: 40px 0 60px;
       background:
-        radial-gradient(circle at 86% 18%, rgba(255, 85, 0, 0.08), transparent 36%),
+        radial-gradient(ellipse 55% 45% at 85% 20%, rgba(255, 85, 0, 0.08), transparent),
         linear-gradient(180deg, var(--stone) 0%, var(--pearl) 100%);
       border-bottom: 1px solid var(--border);
     }
     @media (min-width: 960px) { .hero { padding: 54px 0 74px; } }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
-    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.04fr 0.96fr; gap: 48px; } }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 38px; align-items: center; }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.04fr 0.96fr; gap: 50px; } }
 
-    .identity-pill {
-      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
-      background: var(--pearl); border: 1px solid var(--border);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-      font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
-    }
+    .identity-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px; border-radius: 999px; background: #FFFFFF; border: 1px solid var(--border); font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; font-weight: 600; text-transform: uppercase; color: var(--ink); box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
     .identity-pill span.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
 
-    h1.hero-title {
-      font-family: 'Outfit', sans-serif; font-weight: 800;
-      font-size: clamp(2rem, 3.85vw, 3.35rem);
-      line-height: 1.05; letter-spacing: -0.03em; margin: 18px 0 18px;
-    }
-    h1.hero-title span { color: var(--orange); }
+    h1.hero-title { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(2.15rem, 4.4vw, 3.6rem); line-height: 1.04; letter-spacing: -0.03em; margin: 16px 0 16px; }
+    h1.hero-title em { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 600; color: var(--orange); font-size: 1.08em; }
     .hero-lead { font-size: clamp(0.96rem, 1.3vw, 1.08rem); color: var(--ink-soft); margin: 0 0 24px; max-width: 56ch; }
     .hero-actions { display: flex; flex-direction: column; gap: 11px; margin-bottom: 26px; }
-    @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: wrap; } }
-    .hero-actions .btn { padding: 14px 24px; }
+    @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: nowrap; } }
+    .hero-actions .btn { padding: 13px 24px; }
 
-    .hero-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 20px; border-top: 1px solid var(--border); }
-    .spec-num { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.1rem, 2vw, 1.48rem); }
-    .spec-lbl { font-size: 0.74rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.35; }
+    .hero-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .spec-num { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.2rem, 2.2vw, 1.55rem); letter-spacing: -0.02em; }
+    .spec-lbl { font-size: 0.77rem; color: var(--ink-soft); margin-top: 3px; }
 
     /* Interactive Fashion Lookbook Artifact */
     .lookbook-widget {
-      background: linear-gradient(165deg, #131318 0%, var(--onyx) 100%);
-      color: #FFFFFF; border-radius: 24px; padding: 18px;
-      border: 1px solid rgba(255,255,255,0.12);
-      box-shadow: var(--shadow-onyx);
+      background: linear-gradient(155deg, #131318 0%, var(--onyx) 100%);
+      color: #FFFFFF; border-radius: var(--radius-lg); padding: 18px;
+      box-shadow: 0 32px 68px -22px rgba(10, 10, 13, 0.42);
+      border: 1px solid rgba(255,255,255,0.1);
       display: grid; grid-template-columns: 1fr; gap: 16px;
     }
-    @media (min-width: 540px) { .lookbook-widget { grid-template-columns: 1.08fr 0.92fr; padding: 20px; } }
-    .lookbook-stage {
-      position: relative; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; background: #1A1A22;
-      border: 1px solid rgba(255,255,255,0.1);
-    }
+    @media (min-width: 540px) { .lookbook-widget { grid-template-columns: 1.05fr 0.95fr; padding: 20px; } }
+    .lookbook-stage { position: relative; aspect-ratio: 3 / 4; border-radius: 15px; overflow: hidden; background: #1A1A20; }
     .lookbook-stage img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; transition: transform 0.45s ease; }
     .lookbook-stage:hover img { transform: scale(1.03); }
-    .lookbook-badge {
-      position: absolute; top: 10px; left: 10px;
-      background: rgba(10, 10, 13, 0.84); backdrop-filter: blur(8px); color: #FFFFFF;
-      font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 700;
-      padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(255, 85, 0, 0.55);
-    }
-    .exif-strip {
-      position: absolute; top: 10px; right: 10px;
-      background: rgba(10, 10, 13, 0.78); backdrop-filter: blur(8px); color: #D4D4D8;
-      font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; padding: 4px 8px; border-radius: 6px;
-    }
-    .lookbook-caption {
-      position: absolute; inset: auto 10px 10px 10px;
-      background: rgba(10, 10, 13, 0.86); backdrop-filter: blur(10px);
-      border-radius: 12px; padding: 10px 12px; border: 1px solid rgba(255, 255, 255, 0.14);
-    }
-    .lookbook-roster { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .lookbook-meta-top { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .lookbook-badge { background: rgba(10, 10, 13, 0.8); backdrop-filter: blur(8px); color: #FFFFFF; font-family: 'JetBrains Mono', monospace; font-size: 0.63rem; font-weight: 700; padding: 5px 9px; border-radius: 999px; border: 1px solid rgba(255, 85, 0, 0.55); }
+    .lookbook-cam { background: rgba(10, 10, 13, 0.7); backdrop-filter: blur(8px); color: #D4D4D8; font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; padding: 4px 8px; border-radius: 6px; }
+    .lookbook-caption { position: absolute; inset: auto 10px 10px 10px; background: rgba(10, 10, 13, 0.88); backdrop-filter: blur(10px); border-radius: 12px; padding: 11px 13px; border: 1px solid rgba(255, 255, 255, 0.14); }
+    .lookbook-roster { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
     .roster-btn {
-      width: 100%; text-align: left; background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.09); color: #D4D4D8; border-radius: 11px;
-      padding: 9px 12px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
-      font-family: inherit; font-size: 0.8rem; font-weight: 600; transition: background 0.18s, border-color 0.18s;
+      width: 100%; text-align: left; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.09);
+      color: #D4D4D8; border-radius: 10px; padding: 9px 12px; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; font-family: inherit; font-size: 0.81rem; font-weight: 600;
+      transition: background 0.18s, border-color 0.18s;
     }
-    .roster-btn.is-active {
-      background: linear-gradient(135deg, #FF6A1A 0%, var(--orange) 100%);
-      border-color: var(--orange); color: #FFFFFF;
-      box-shadow: 0 8px 20px -8px rgba(255, 85, 0, 0.5);
-    }
+    .roster-btn.is-active { background: var(--orange); border-color: var(--orange); color: #FFFFFF; }
 
     /* Sections */
-    section.band { padding: 66px 0; border-bottom: 1px solid var(--border); }
-    @media (min-width: 960px) { section.band { padding: 86px 0; } }
+    section.band { padding: 70px 0; border-bottom: 1px solid var(--border); }
+    @media (min-width: 960px) { section.band { padding: 88px 0; } }
     .band-stone { background: var(--stone); }
     .band-dark { background: var(--onyx); color: #FFFFFF; border-bottom-color: rgba(255, 255, 255, 0.08); }
 
-    .sec-head { max-width: 760px; margin-bottom: 38px; }
-    .sec-kicker { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--orange); margin-bottom: 8px; }
-    h2.sec-title { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.9rem, 3.7vw, 2.85rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px; }
+    .sec-head { max-width: 740px; margin-bottom: 42px; }
+    .sec-kicker { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--orange); margin-bottom: 8px; }
+    h2.sec-title { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(1.95rem, 3.8vw, 2.9rem); line-height: 1.07; letter-spacing: -0.025em; margin: 0 0 12px; }
     .sec-desc { color: var(--ink-soft); margin: 0; font-size: 0.98rem; }
     .band-dark .sec-desc { color: #A1A1AA; }
 
-    /* Full 8K Grid */
     .models-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 20px; }
-    .model-card {
-      background: var(--pearl); border: 1px solid var(--border); border-radius: 18px; overflow: hidden;
-      display: flex; flex-direction: column; justify-content: space-between;
-      box-shadow: var(--shadow-editorial); transition: transform 0.24s, box-shadow 0.24s;
-    }
-    .model-card:hover { transform: translateY(-4px); box-shadow: 0 26px 52px -20px rgba(0,0,0,0.18); }
-    .model-photo { aspect-ratio: 4 / 5; background: #EAE8E2; position: relative; overflow: hidden; }
-    .model-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; transition: transform 0.5s ease; }
-    .model-card:hover .model-photo img { transform: scale(1.04); }
-    .model-central-tag {
-      position: absolute; top: 10px; left: 10px; background: var(--orange); color: #FFFFFF;
-      font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
-      box-shadow: 0 4px 12px rgba(255, 85, 0, 0.35);
-    }
+    .model-card { background: var(--pearl); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-editorial); transition: transform 0.22s; }
+    .model-card:hover { transform: translateY(-4px); }
+    .model-photo { aspect-ratio: 4 / 5; background: #EAE8E0; position: relative; overflow: hidden; }
+    .model-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; transition: transform 0.45s ease; }
+    .model-card:hover .model-photo img { transform: scale(1.03); }
+    .model-central-tag { position: absolute; top: 10px; left: 10px; background: var(--orange); color: #FFFFFF; font-family: 'JetBrains Mono', monospace; font-size: 0.63rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
     .model-body { padding: 18px; }
-    .model-body h3 { margin: 0 0 5px; font-family: 'Outfit', sans-serif; font-size: 1.14rem; font-weight: 800; }
+    .model-body h3 { margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-size: 1.15rem; font-weight: 800; }
     .model-body p { margin: 0 0 14px; font-size: 0.85rem; color: var(--ink-soft); }
 
-    /* IG Quick Reply Interactive Funnel */
+    /* IG Quick Reply Mockup */
     .ig-shell { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
     @media (min-width: 960px) { .ig-shell { grid-template-columns: 1fr 1fr; gap: 40px; } }
     .ig-handles { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 20px; }
     @media (min-width: 520px) { .ig-handles { grid-template-columns: 1fr 1fr; } }
-    .ig-btn {
-      text-align: left; padding: 14px; border-radius: 14px;
-      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12);
-      color: #FFFFFF; cursor: pointer; font-family: inherit; transition: border-color 0.2s, background 0.2s;
-    }
-    .ig-btn.is-active { background: linear-gradient(135deg, #FF6A1A, var(--orange)); border-color: var(--orange); }
+    .ig-btn { text-align: left; padding: 14px; border-radius: 13px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); color: #FFFFFF; cursor: pointer; font-family: inherit; transition: background 0.18s, border-color 0.18s; }
+    .ig-btn.is-active { background: var(--orange); border-color: var(--orange); }
     .ig-btn strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
-    .ig-btn span { display: block; font-size: 0.74rem; opacity: 0.84; margin-top: 3px; }
+    .ig-btn span { display: block; font-size: 0.74rem; opacity: 0.82; margin-top: 3px; }
 
-    .dm-mock {
-      background: #13131A; border: 1px solid rgba(255,255,255,0.14); border-radius: 22px; padding: 22px;
-      box-shadow: var(--shadow-onyx);
-    }
-    .dm-head {
-      display: flex; justify-content: space-between; align-items: center;
-      padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1);
-      font-family: 'JetBrains Mono', monospace; font-size: 0.76rem;
-    }
-    .dm-bubble { margin-top: 14px; padding: 13px 15px; border-radius: 15px; font-size: 0.86rem; line-height: 1.48; }
-    .dm-in { background: rgba(255,255,255,0.07); color: #E4E4E7; max-width: 88%; border-bottom-left-radius: 4px; }
-    .dm-qr { background: rgba(255, 85, 0, 0.16); border: 1px solid rgba(255, 85, 0, 0.42); color: #FFFFFF; margin-left: auto; max-width: 92%; border-bottom-right-radius: 4px; }
-    .wa-route-chip {
-      margin-top: 14px; padding: 10px 14px; border-radius: 12px;
-      background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(52, 211, 153, 0.35);
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #6EE7B7;
-    }
+    .dm-mock { background: #14141A; border: 1px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 20px; box-shadow: 0 26px 60px -20px rgba(0,0,0,0.5); }
+    .dm-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1); font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; }
+    .dm-bubble { margin-top: 14px; padding: 12px 14px; border-radius: 14px; font-size: 0.86rem; line-height: 1.48; }
+    .dm-in { background: rgba(255,255,255,0.08); color: #E4E4E7; max-width: 88%; }
+    .dm-qr { background: rgba(255, 85, 0, 0.18); border: 1px solid rgba(255, 85, 0, 0.45); color: #FFFFFF; margin-left: auto; max-width: 92%; }
+    .wa-bridge { margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 14px; border-radius: 12px; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); color: #A7F3D0; font-size: 0.78rem; font-weight: 600; }
 
-    /* Dual Monetization */
     .monet-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
     @media (min-width: 900px) { .monet-grid { grid-template-columns: 1fr 1fr; } }
-    .monet-card { background: var(--stone); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-editorial); }
-    .ico-orange {
-      width: 40px; height: 40px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center;
-      background: var(--orange-soft); color: var(--orange); margin-bottom: 12px;
-    }
+    .monet-card { background: var(--pearl); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-editorial); }
 
-    /* Form */
     .intake-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
     @media (min-width: 900px) { .intake-grid { grid-template-columns: 0.9fr 1.1fr; gap: 44px; } }
     .form-box { background: var(--pearl); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-editorial); }
     @media (min-width: 640px) { .form-box { padding: 34px; } }
     .field { margin-bottom: 14px; }
-    .field label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
-    .field input, .field select, .field textarea {
-      width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid #D4D4D8;
-      background: var(--stone); color: var(--ink); font-family: inherit; font-size: 0.92rem;
-    }
+    .field label { display: block; font-size: 0.81rem; font-weight: 700; margin-bottom: 6px; }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--border-strong); background: var(--stone); color: var(--ink); font-family: inherit; font-size: 0.92rem; }
     .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--orange); background: #FFFFFF; box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.14); }
-    .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; }
-    .feedback.ok { display: block; background: #DCFCE7; color: #166534; }
-    .feedback.err { display: block; background: #FEE2E2; color: #991B1B; }
+    .feedback { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-size: 0.87rem; font-weight: 600; }
+    .feedback.ok { display: block; background: #ECFDF5; color: #065F46; }
+    .feedback.err { display: block; background: #FEF2F2; color: #991B1B; }
 
     footer { background: var(--onyx); color: #A1A1AA; padding: 38px 0; }
     .footer-inner { display: flex; flex-direction: column; gap: 18px; justify-content: space-between; }
     @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
-    .kreatek-seal {
-      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px;
-      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
-      text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600;
-    }
+    .kreatek-seal { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600; }
     .kreatek-seal img { width: 24px; height: 24px; border-radius: 6px; object-fit: cover; }
 
-    .mobile-sticky {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
-      background: rgba(10, 10, 13, 0.96); backdrop-filter: blur(10px);
-      border-top: 1px solid rgba(255, 85, 0, 0.45);
-      padding: 10px 16px; display: flex; align-items: center; justify-content: space-between;
-    }
+    .mobile-sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: rgba(10, 10, 13, 0.96); backdrop-filter: blur(10px); border-top: 1px solid rgba(255, 85, 0, 0.45); padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; }
     @media (min-width: 768px) { .mobile-sticky { display: none; } }
 
-    [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s ease; }
     [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
@@ -295,91 +202,63 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#inicio" class="brand">
-        <span class="brand-mark">
-          <img src="/MovaWorks/assets/logo.jpg" alt="Logo oficial Mova Works / Muba Works" width="84" height="32" />
-        </span>
-        <span class="brand-text">
-          <strong>Mova Works · Muba Works</strong>
-          <span>Agencia de Imagen &amp; 8K RAW</span>
-        </span>
+        <span class="brand-mark"><img src="/MovaWorks/assets/logo.jpg" alt="Logo oficial Mova Works / Muba Works" width="84" height="30" /></span>
+        <span class="brand-text"><strong>Mova Works · Muba Works</strong><span>Agencia de Imagen &amp; 8K RAW</span></span>
       </a>
-
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#catalogo">Roster 8K RAW</a>
         <a href="#ig-motor">Cuentas IG UGC</a>
         <a href="#monetizacion">Paquetes &amp; Axis Nitro</a>
         <a href="#reservar">Reservar Campaña</a>
       </nav>
-
       <div style="display: flex; align-items: center; gap: 10px;">
         <a href="#reservar" class="btn btn-orange nav-desktop-cta">Cotizar Talento / 8K</a>
-        <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Abrir menú">
-          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
+        <button id="menuBtn" class="mobile-menu-btn" type="button" aria-label="Abrir menú"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
       </div>
     </div>
-
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="#catalogo">Catálogo 8K (Maya y 6 Perfiles)</a>
-      <a href="#ig-motor">Sistema IG Quick-Reply -&gt; WhatsApp</a>
+      <a href="#ig-motor">Sistema IG Quick-Reply -> WhatsApp</a>
       <a href="#monetizacion">Paquetes UGC &amp; Promotoras Axis Nitro</a>
       <a href="#reservar" style="color: var(--orange);">Solicitar Campaña →</a>
     </div>
   </header>
 
   <main>
-    <!-- HERO LOOKBOOK -->
     <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="identity-pill"><span class="dot"></span> Muba Works (Matriz Kreatek) · Variante Mova Works</span>
-
-          <h1 class="hero-title">
-            Imagen corporativa en <span>estándar 8K RAW</span> y representación comercial con ética intacta.
-          </h1>
-
+          <span class="identity-pill"><span class="dot"></span> Muba Works (Matriz Kreatek) · Variante Operativa Mova Works</span>
+          <h1 class="hero-title">Imagen corporativa <em>8K RAW</em> y representación comercial sin vulgaridad.</h1>
           <p class="hero-lead">
-            <strong>Mova Works / Muba Works</strong> representa modelos digitales hiperrealistas sin suavizado artificial de piel y promotoras estrictamente <strong>no sexualizadas</strong>, elevando campañas de marca y la expansión de las unidades de Kreatek.
+            <strong>Mova Works / Muba Works</strong> representa modelos digitales hiperrealistas sin suavizado plástico de piel y promotoras estrictamente <strong>no sexualizadas</strong>, elevando campañas de marca y la expansión comercial de Kreatek.
           </p>
-
           <div class="hero-actions">
-            <a href="#catalogo" class="btn btn-orange">
-              <span>Explorar Roster 8K (7 Modelos)</span>
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
-            </a>
-            <a href="#reservar" class="btn btn-outline">Cotizar Campaña o Activación</a>
+            <a href="#catalogo" class="btn btn-orange">Explorar Roster 8K (7 Modelos)</a>
+            <a href="#reservar" class="btn btn-outline">Cotizar Campaña o BTL</a>
           </div>
-
           <div class="hero-specs tabular">
-            <div>
-              <div class="spec-num">8K RAW</div>
-              <div class="spec-lbl">Poros reales y cero suavizado plástico</div>
-            </div>
-            <div>
-              <div class="spec-num">7 Modelos</div>
-              <div class="spec-lbl">Maya (central) + 6 perfiles editoriales</div>
-            </div>
-            <div>
-              <div class="spec-num">100% Pro</div>
-              <div class="spec-lbl">Política estricta no sexualizada</div>
-            </div>
+            <div><div class="spec-num">8K RAW</div><div class="spec-lbl">Poros reales y cero suavizado plástico de piel</div></div>
+            <div><div class="spec-num">7 Modelos</div><div class="spec-lbl">Maya (central) + Sarah, Elena, Chloe, Isabella, Sophia, Olivia</div></div>
+            <div><div class="spec-num">100% Pro</div><div class="spec-lbl">Política estricta de imagen no sexualizada</div></div>
           </div>
         </div>
 
-        <!-- INTERACTIVE LOOKBOOK HERO ARTIFACT -->
         <aside class="lookbook-widget" aria-label="Visor de roster 8K RAW">
           <div class="lookbook-stage">
             <img id="heroModelImg" src="/nexgendynamicAI/assets/model-01-ejecutiva.webp" alt="Maya — Activo central Mova / Muba Works 8K RAW" />
-            <span class="lookbook-badge" id="heroModelBadge">ACTIVO CENTRAL · 8K RAW</span>
-            <span class="exif-strip">RAW 8K · ZERO FILTER</span>
+            <div class="lookbook-meta-top">
+              <span class="lookbook-badge" id="heroModelBadge">ACTIVO CENTRAL · 8K RAW</span>
+              <span class="lookbook-cam">ISO 100 · RAW</span>
+            </div>
             <div class="lookbook-caption">
-              <strong id="heroModelName" style="display: block; font-family: 'Outfit', sans-serif; font-size: 1.04rem;">Maya · Embajadora Matriz</strong>
+              <strong id="heroModelName" style="display: block; font-family: 'Outfit', sans-serif; font-size: 1.05rem;">Maya · Embajadora Matriz</strong>
               <span id="heroModelRole" style="display: block; font-size: 0.77rem; color: #D4D4D8;">Vocería B2B, campañas holding e imagen ejecutiva de alto nivel.</span>
             </div>
           </div>
 
           <div class="lookbook-roster">
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em;">ROSTER OFICIAL // SELECCIONA PERFIL</div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--orange); font-weight: 700; letter-spacing: 0.08em;">ROSTER OFICIAL · SELECCIONA PERFIL</div>
             <div style="display: flex; flex-direction: column; gap: 6px;">
               <button type="button" class="roster-btn is-active" data-idx="0"><span>01 · Maya</span><span>Central ★</span></button>
               <button type="button" class="roster-btn" data-idx="1"><span>02 · Sarah</span><span>Moda Editorial</span></button>
@@ -394,27 +273,23 @@
       </div>
     </section>
 
-    <!-- FULL 7 MODEL CATALOG (eager-loaded so every photo shows cleanly!) -->
     <section id="catalogo" class="band band-stone">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Catálogo Digital Verificado</span>
           <h2 class="sec-title">Estándar fotográfico 8K RAW sin piel plástica ni estética vulgar</h2>
-          <p class="sec-desc">Cada perfil mantiene textura dérmica orgánica y continuidad visual para posicionar tu marca con credibilidad frente a compradores exigentes.</p>
+          <p class="sec-desc">Cada perfil mantiene textura dérmica orgánica y continuidad visual para posicionar tu marca con credibilidad frente a compradores reales.</p>
         </div>
-
         <div class="models-grid" id="modelsGrid"></div>
       </div>
     </section>
 
-    <!-- INSTAGRAM QUICK REPLY MOTOR -->
     <section id="ig-motor" class="band band-dark">
       <div class="container ig-shell">
         <div data-reveal>
           <span class="sec-kicker">Captación Activa en Redes</span>
           <h2 class="sec-title" style="color: #FFFFFF;">Red UGC documentada con embudo DM → Quick-Reply → WhatsApp</h2>
           <p class="sec-desc">Cuatro cuentas especializadas en Instagram operan respuestas rápidas automatizadas que canalizan cada prospecto comercial sin pérdida hacia WhatsApp.</p>
-
           <div class="ig-handles">
             <button type="button" class="ig-btn is-active" data-ig="@sarittaugc"><strong>@sarittaugc</strong><span>Showcase Beauty &amp; Lifestyle</span></button>
             <button type="button" class="ig-btn" data-ig="@soffia_ugc"><strong>@soffia_ugc</strong><span>Demos Comerciales &amp; Hooks</span></button>
@@ -425,27 +300,19 @@
 
         <aside class="dm-mock" data-reveal aria-label="Simulador Quick-Reply Instagram a WhatsApp">
           <div class="dm-head">
-            <span style="display:inline-flex;align-items:center;gap:6px;color: var(--orange); font-weight: 700;">
-              <span id="igMockHandle">@sarittaugc · Instagram Direct</span>
-              <svg width="14" height="14" fill="#38BDF8" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            </span>
+            <span id="igMockHandle" style="color: var(--orange); font-weight: 700;">@sarittaugc · Instagram Direct</span>
             <span style="color: #34D399;">Quick-Reply Activo</span>
           </div>
-          <div class="dm-bubble dm-in" id="igInMsg">
-            "Hola, vimos tu video. Necesitamos paquete UGC + imagen de marca para nuestro catálogo."
-          </div>
-          <div class="dm-bubble dm-qr" id="igQrMsg">
-            <strong>Respuesta Rápida Enviada:</strong> "¡Gracias por escribir! Trabajamos packs cerrados de $50 a $150 USD junto a Latam Know &amp; Mova/Muba Works. Toca aquí para enviarte catálogo y cotizar por WhatsApp →"
-          </div>
-          <div class="wa-route-chip">
-            <span>ENRUTAMIENTO WHATSAPP DIRECTO</span>
-            <span>SIN FUGA DE LEADS →</span>
+          <div class="dm-bubble dm-in" id="igInMsg">"Hola, vimos tu video. Necesitamos paquete UGC + imagen de marca para nuestro catálogo."</div>
+          <div class="dm-bubble dm-qr" id="igQrMsg"><strong>Respuesta Rápida Enviada:</strong> "¡Gracias por escribir! Trabajamos packs cerrados de $50 a $150 USD junto a Latam Know &amp; Mova/Muba Works. Toca aquí para enviarte catálogo y cotizar por WhatsApp →"</div>
+          <div class="wa-bridge">
+            <span>Canalización Directa a WhatsApp Comercial</span>
+            <span class="font-mono" style="font-size: 0.72rem;">ENLACE ACTIVO</span>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- DUAL MONETIZATION -->
     <section id="monetizacion" class="band">
       <div class="container">
         <div class="sec-head" data-reveal>
@@ -453,30 +320,21 @@
           <h2 class="sec-title">Dos frentes de ejecución comercial claros</h2>
           <p class="sec-desc">Desde campañas empaquetadas con Latam Know hasta la arquitectura presencial diseñada para volumen.</p>
         </div>
-
         <div class="monet-grid">
           <article class="monet-card" data-reveal>
-            <div class="ico-orange">
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-            </div>
             <span class="font-mono" style="font-size: 0.72rem; color: var(--orange); font-weight: 700;">FRENTE 01 // SINERGIA LATAM KNOW</span>
-            <h3 style="margin: 8px 0 10px; font-size: 1.32rem; font-family: 'Outfit', sans-serif;">Paquetes Imagen + UGC ($50 a $150 USD)</h3>
+            <h3 style="margin: 10px 0; font-size: 1.32rem; font-family: 'Outfit', sans-serif;">Paquetes Imagen + UGC ($50 a $150 USD)</h3>
             <p style="margin: 0; color: var(--ink-soft); font-size: 0.94rem;">Comercialización conjunta de paquetes de imagen corporativa, modelos 8K y video creador de alto impacto con distribución multicanal junto a <a href="/LatamKnow" style="color: var(--orange); font-weight: 700;">Latam Know</a>.</p>
           </article>
-
           <article class="monet-card" data-reveal>
-            <div class="ico-orange">
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            </div>
             <span class="font-mono" style="font-size: 0.72rem; color: var(--ink); font-weight: 700;">FRENTE 02 // ARQUITECTURA PLAN 15K</span>
-            <h3 style="margin: 8px 0 10px; font-size: 1.32rem; font-family: 'Outfit', sans-serif;">Promotoras BTL &amp; Despliegue Axis Nitro</h3>
-            <p style="margin: 0; color: var(--ink-soft); font-size: 0.94rem;">Frente diseñado dentro del Plan 15K para activar promotoras presenciales no sexualizadas comercializando suscripciones de <strong>Axis Nitro</strong> por volumen (operado actualmente en fase solopreneur del holding).</p>
+            <h3 style="margin: 10px 0; font-size: 1.32rem; font-family: 'Outfit', sans-serif;">Promotoras BTL &amp; Despliegue Axis Nitro</h3>
+            <p style="margin: 0; color: var(--ink-soft); font-size: 0.94rem;">Frente diseñado dentro del Plan 15K para activar promotoras presenciales no sexualizadas comercializando suscripciones de <strong>Axis Nitro</strong> por volumen (fase actual bajo operación solopreneur del holding).</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- RESERVA & INTAKE -->
     <section id="reservar" class="band band-stone">
       <div class="container intake-grid">
         <div data-reveal>
@@ -484,17 +342,8 @@
           <h2 class="sec-title">Solicita un modelo 8K o paquete Mova / Muba Works</h2>
           <p class="sec-desc" style="margin-bottom: 18px;">Cuéntanos qué modelo del elenco o modalidad de campaña necesitas para enviarte propuesta formal por WhatsApp.</p>
         </div>
-
         <form id="mwForm" class="form-box" novalidate data-reveal>
-          <div class="field">
-            <label for="mwModel">Modelo o Modalidad de Interés</label>
-            <select id="mwModel">
-              <option value="Maya (Activo Central 8K)">Maya — Activo Central 8K</option>
-              <option value="Pack Imagen + UGC ($50–$150 USD)">Pack Imagen + UGC ($50–$150 USD)</option>
-              <option value="Sarah / Elena / Chloe / Isabella / Sophia / Olivia">Otros Perfiles del Elenco 8K</option>
-              <option value="Activación Promotoras No Sexualizadas / BTL">Activación Promotoras No Sexualizadas</option>
-            </select>
-          </div>
+          <div class="field"><label for="mwModel">Modelo o Modalidad de Interés</label><select id="mwModel"><option value="Maya (Activo Central 8K)">Maya — Activo Central 8K</option><option value="Pack Imagen + UGC ($50–$150 USD)">Pack Imagen + UGC ($50–$150 USD)</option><option value="Sarah / Elena / Chloe / Isabella / Sophia / Olivia">Otros Perfiles del Elenco 8K</option><option value="Activación Promotoras No Sexualizadas / BTL">Activación Promotoras No Sexualizadas</option></select></div>
           <div class="field"><label for="mwNombre">Nombre / Empresa *</label><input id="mwNombre" type="text" required placeholder="Tu nombre o empresa" /></div>
           <div class="field"><label for="mwWhatsapp">WhatsApp Directo *</label><input id="mwWhatsapp" type="tel" required placeholder="+58 / +57 / +1 ..." /></div>
           <div class="field"><label for="mwEmail">Correo Corporativo</label><input id="mwEmail" type="email" placeholder="nombre@tumarca.com" /></div>
@@ -508,33 +357,20 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>
-        <strong style="color: #FFFFFF; font-family: 'Outfit', sans-serif; font-size: 1.05rem;">Mova Works · Muba Works</strong>
-        <p style="margin: 4px 0 0; font-size: 0.82rem;">Agencia de imagen, modelos digitales 8K RAW y representación no sexualizada.</p>
-      </div>
-      <a href="/" class="kreatek-seal">
-        <img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="24" height="24" />
-        <span>Unidad Matriz de Kreatek Holding (kreatek.lat)</span>
-      </a>
+      <div><strong style="color: #FFFFFF; font-family: 'Outfit', sans-serif; font-size: 1.05rem;">Mova Works · Muba Works</strong><p style="margin: 4px 0 0; font-size: 0.82rem;">Agencia de imagen, modelos digitales 8K RAW y representación no sexualizada.</p></div>
+      <a href="/" class="kreatek-seal"><img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="24" height="24" /><span>Unidad Matriz de Kreatek Holding (kreatek.lat)</span></a>
     </div>
   </footer>
 
   <div class="mobile-sticky">
-    <div style="color: #FFFFFF; font-size: 0.78rem; line-height: 1.2;">
-      <strong style="color: var(--orange); font-family: 'JetBrains Mono', monospace; display: block;">Mova / Muba Works</strong>
-      <span>Modelos 8K RAW + Packs $50–$150</span>
-    </div>
+    <div style="color: #FFFFFF; font-size: 0.78rem; line-height: 1.2;"><strong style="color: var(--orange); font-family: 'JetBrains Mono', monospace; display: block;">Mova / Muba Works</strong><span>Modelos 8K RAW + Packs $50–$150</span></div>
     <a href="#reservar" class="btn btn-orange" style="padding: 9px 15px; font-size: 0.82rem;">Cotizar</a>
   </div>
 
   <script>
     (() => {
-      const menuBtn = document.getElementById('menuBtn');
-      const drawer = document.getElementById('mobileDrawer');
-      if (menuBtn && drawer) {
-        menuBtn.addEventListener('click', () => drawer.classList.toggle('is-open'));
-        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open')));
-      }
+      const menuBtn = document.getElementById('menuBtn'), drawer = document.getElementById('mobileDrawer');
+      if (menuBtn && drawer) { menuBtn.addEventListener('click', () => drawer.classList.toggle('is-open')); drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('is-open'))); }
 
       const roster = [
         { name: 'Maya', tag: 'ACTIVO CENTRAL · 8K RAW', role: 'Vocería corporativa, holding B2B e imagen ejecutiva de alto nivel.', img: '/nexgendynamicAI/assets/model-01-ejecutiva.webp' },
@@ -546,20 +382,14 @@
         { name: 'Olivia', tag: 'COMERCIAL RETAIL · 8K RAW', role: 'Presentación de producto y campañas cotidianas versátiles en alianza UGC.', img: '/nexgendynamicAI/assets/model-02-lookbook.webp' }
       ];
 
-      const heroImg = document.getElementById('heroModelImg');
-      const heroBadge = document.getElementById('heroModelBadge');
-      const heroName = document.getElementById('heroModelName');
-      const heroRole = document.getElementById('heroModelRole');
-
+      const heroImg = document.getElementById('heroModelImg'), heroBadge = document.getElementById('heroModelBadge'), heroName = document.getElementById('heroModelName'), heroRole = document.getElementById('heroModelRole');
       document.querySelectorAll('.roster-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.roster-btn').forEach(b => b.classList.remove('is-active'));
           btn.classList.add('is-active');
           const m = roster[Number(btn.dataset.idx)] || roster[0];
-          heroImg.src = m.img;
-          heroBadge.textContent = m.tag;
-          heroName.textContent = `${m.name} ${m.name === 'Maya' ? '· Activo Central' : '· Elenco Mova'}`;
-          heroRole.textContent = m.role;
+          heroImg.src = m.img; heroBadge.textContent = m.tag;
+          heroName.textContent = `${m.name} ${m.name === 'Maya' ? '· Activo Central' : '· Elenco Mova'}`; heroRole.textContent = m.role;
         });
       });
 
@@ -572,109 +402,51 @@
               ${m.name === 'Maya' ? '<span class="model-central-tag">ACTIVO CENTRAL</span>' : ''}
             </div>
             <div class="model-body">
-              <span class="font-mono" style="font-size:0.66rem; color:var(--orange); font-weight:700;">${m.tag}</span>
+              <span class="font-mono" style="font-size:0.68rem;color:var(--orange);font-weight:700;">${m.tag}</span>
               <h3>${m.name}</h3>
               <p>${m.role}</p>
-              <button type="button" class="btn btn-dark pick-model-btn" data-pick="${m.name}" style="width:100%; padding:10px 14px; font-size:0.84rem;">Seleccionar a ${m.name}</button>
+              <button type="button" class="btn btn-dark pick-model-btn" data-pick="${m.name}" style="width:100%;padding:10px 14px;font-size:0.84rem;">Seleccionar a ${m.name}</button>
             </div>
           </article>
         `).join('');
-
         grid.querySelectorAll('.pick-model-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            const notes = document.getElementById('mwNotas');
-            if (notes) notes.value = `Interés específico en perfil 8K RAW: ${btn.dataset.pick}. `;
-            document.getElementById('reservar').scrollIntoView({ behavior: 'smooth' });
-          });
+          btn.addEventListener('click', () => { document.getElementById('mwNotas').value = `Interés específico en perfil 8K RAW: ${btn.dataset.pick}. `; document.getElementById('reservar').scrollIntoView({ behavior: 'smooth' }); });
         });
       }
 
       const igFlows = {
-        '@sarittaugc': {
-          in: '"Hola, vimos tu reel. Queremos paquete de imagen + UGC para skincare manteniendo estética limpia."',
-          qr: '<strong>Quick-Reply @sarittaugc:</strong> "¡Hola! En Mova Works × Latam Know creamos tu paquete 8K/UGC ($50–$150 USD) sin filtros artificiales. Toca aquí para pasarte directo a WhatsApp →"'
-        },
-        '@soffia_ugc': {
-          in: '"Necesitamos probar 3 ganchos distintos en TikTok/Reels para producto físico esta semana."',
-          qr: '<strong>Quick-Reply @soffia_ugc:</strong> "¡Excelente! Operamos entregas cerradas desde $50 a $150 USD optimizadas para conversión en DM. Te atendemos ahora en WhatsApp →"'
-        },
-        '@gime.ugc': {
-          in: '"¿Tienen talento femenino profesional y no sexualizado para representar nuestra marca retail?"',
-          qr: '<strong>Quick-Reply @gime.ugc:</strong> "Sí, toda nuestra representación bajo Mova / Muba Works es estrictamente profesional y corporativa. Escríbenos directo por WhatsApp →"'
-        },
-        '@ariav_ceo': {
-          in: '"Buscamos combinar modelo digital exclusiva + producción comercial para lanzamiento B2B."',
-          qr: '<strong>Quick-Reply @ariav_ceo:</strong> "Podemos activar a Maya o un perfil a medida 8K RAW junto a Latam Know. Pasamos tu solicitud directa a WhatsApp gerencial →"'
-        }
+        '@sarittaugc': { in: '"Hola, vimos tu reel. Queremos paquete de imagen + UGC para skincare manteniendo estética limpia."', qr: '<strong>Quick-Reply @sarittaugc:</strong> "¡Hola! En Mova Works × Latam Know creamos tu paquete 8K/UGC ($50–$150 USD) sin filtros artificiales. Toca aquí para pasarte directo a WhatsApp →"' },
+        '@soffia_ugc': { in: '"Necesitamos probar 3 ganchos distintos en TikTok/Reels para producto físico esta semana."', qr: '<strong>Quick-Reply @soffia_ugc:</strong> "¡Excelente! Operamos entregas cerradas desde $50 a $150 USD optimizadas para conversión en DM. Te atendemos ahora en WhatsApp →"' },
+        '@gime.ugc': { in: '"¿Tienen talento femenino profesional y no sexualizado para representar nuestra marca retail?"', qr: '<strong>Quick-Reply @gime.ugc:</strong> "Sí, toda nuestra representación bajo Mova / Muba Works es estrictamente profesional y corporativa. Escríbenos directo por WhatsApp →"' },
+        '@ariav_ceo': { in: '"Buscamos combinar modelo digital exclusiva + producción comercial para lanzamiento B2B."', qr: '<strong>Quick-Reply @ariav_ceo:</strong> "Podemos activar a Maya o un perfil a medida 8K RAW junto a Latam Know. Pasamos tu solicitud directa a WhatsApp gerencial →"' }
       };
-
       document.querySelectorAll('.ig-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.ig-btn').forEach(b => b.classList.remove('is-active'));
           btn.classList.add('is-active');
           const d = igFlows[btn.dataset.ig];
-          if (d) {
-            document.getElementById('igMockHandle').textContent = `${btn.dataset.ig} · Instagram Direct`;
-            document.getElementById('igInMsg').textContent = d.in;
-            document.getElementById('igQrMsg').innerHTML = d.qr;
-          }
+          if (d) { document.getElementById('igMockHandle').textContent = `${btn.dataset.ig} · Instagram Direct`; document.getElementById('igInMsg').textContent = d.in; document.getElementById('igQrMsg').innerHTML = d.qr; }
         });
       });
 
-      const form = document.getElementById('mwForm');
-      const fb = document.getElementById('mwFeedback');
-      const submit = document.getElementById('mwSubmit');
+      const form = document.getElementById('mwForm'), fb = document.getElementById('mwFeedback'), submit = document.getElementById('mwSubmit');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const modal = document.getElementById('mwModel').value;
-        const nombre = document.getElementById('mwNombre').value.trim();
-        const whatsapp = document.getElementById('mwWhatsapp').value.trim();
-        const email = document.getElementById('mwEmail').value.trim();
-        const notas = document.getElementById('mwNotas').value.trim();
-        if (!nombre || !whatsapp) {
-          fb.className = 'feedback err';
-          fb.textContent = 'Completa nombre y WhatsApp para coordinar tu propuesta.';
-          return;
-        }
-        const orig = submit.textContent;
-        submit.disabled = true;
-        submit.textContent = 'Enviando a Mova / Muba Works…';
-        fb.className = 'feedback';
-
+        const modal = document.getElementById('mwModel').value, nombre = document.getElementById('mwNombre').value.trim(), whatsapp = document.getElementById('mwWhatsapp').value.trim(), email = document.getElementById('mwEmail').value.trim(), notas = document.getElementById('mwNotas').value.trim();
+        if (!nombre || !whatsapp) { fb.className = 'feedback err'; fb.textContent = 'Completa nombre y WhatsApp para coordinar tu propuesta.'; return; }
+        const orig = submit.textContent; submit.disabled = true; submit.textContent = 'Enviando a Mova / Muba Works…'; fb.className = 'feedback';
         try {
-          const res = await fetch('/api/leads', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            keepalive: true,
-            body: JSON.stringify({
-              action: 'submit',
-              subdominio: 'MovaWorks',
-              subdominioLabel: 'Mova Works (Muba Works)',
-              categoria: 'Modelos 8K & Imagen Corporativa',
-              nombre, whatsapp, email, interes: modal,
-              detalles: { Modalidad: modal, Detalles: notas || 'Sin detalle adicional' },
-              origenUrl: window.location.href
-            })
-          });
+          const res = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ action: 'submit', subdominio: 'MovaWorks', subdominioLabel: 'Mova Works (Muba Works)', categoria: 'Modelos 8K & Imagen Corporativa', nombre, whatsapp, email, interes: modal, detalles: { Modalidad: modal, Detalles: notas || 'Sin detalle adicional' }, origenUrl: window.location.href }) });
           const data = await res.json().catch(() => ({ ok: false }));
           if (!res.ok || !data.ok) throw new Error('Err');
-          fb.className = 'feedback ok';
-          fb.textContent = `Solicitud registrada para ${nombre}. Te contactaremos vía WhatsApp para coordinar el roster o pack.`;
-          form.reset();
-        } catch (_) {
-          fb.className = 'feedback err';
-          fb.textContent = 'No pudimos conectar con el servidor. Intenta de nuevo.';
-        } finally {
-          submit.disabled = false;
-          submit.textContent = orig;
-        }
+          fb.className = 'feedback ok'; fb.textContent = `Solicitud registrada para ${nombre}. Te contactaremos vía WhatsApp para coordinar el roster o pack.`; form.reset();
+        } catch (_) { fb.className = 'feedback err'; fb.textContent = 'No pudimos conectar con el servidor. Intenta de nuevo.'; }
+        finally { submit.disabled = false; submit.textContent = orig; }
       });
 
       const rev = document.querySelectorAll('[data-reveal]');
       if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver(es => {
-          es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
-        }, { threshold: 0.12 });
+        const io = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } }); }, { threshold: 0.1 });
         rev.forEach(el => io.observe(el));
       } else { rev.forEach(el => el.classList.add('is-visible')); }
     })();

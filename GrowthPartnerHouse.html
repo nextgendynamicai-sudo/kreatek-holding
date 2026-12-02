@@ -5,33 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Growth Partner House | Consultoría B2B &amp; Adquisición High-Ticket — Kreatek Holding</title>
   <meta name="description" content="Consultoría integral de marketing B2B y adquisición de clientes de alto valor para cuentas premium locales y mercado EE. UU. Fee $1,500 USD/mes. División estratégica de Kreatek." />
-  <meta name="theme-color" content="#052018" />
+  <meta name="theme-color" content="#041E16" />
   <link rel="icon" type="image/png" href="/GrowthPartnerHouse/assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #F6F4EE;
-      --bg-warm: #EDE9DE;
-      --surface: #FFFFFF;
+      --paper: #FFFFFF;
+      --tint: #ECE9DF;
       --ink: #0B1411;
       --ink-soft: #43524C;
-      --ink-faint: #6D7D76;
-      --emerald: #073B2D;
-      --emerald-deep: #041C15;
-      --emerald-soft: rgba(7, 59, 45, 0.08);
-      --gold: #C49746;
-      --gold-bright: #DFB565;
-      --gold-soft: rgba(196, 151, 70, 0.14);
-      --border: #E0DBD0;
-      --border-strong: #C9C2B2;
+      --ink-faint: #6D7D75;
+      --emerald: #063829;
+      --emerald-deep: #031B13;
+      --gold: #C2953D;
+      --gold-tint: rgba(194, 149, 61, 0.14);
+      --border: rgba(11, 20, 17, 0.1);
+      --border-strong: rgba(11, 20, 17, 0.22);
       --danger: #B42318;
       --ok: #0E7A55;
-      --radius-lg: 22px;
+      --radius-lg: 20px;
       --radius-md: 14px;
-      --shadow-card: 0 20px 50px -22px rgba(4, 28, 21, 0.14), 0 2px 6px rgba(4, 28, 21, 0.04);
-      --shadow-dark: 0 30px 70px -24px rgba(4, 28, 21, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      --shadow-card: 0 22px 50px -24px rgba(3, 27, 19, 0.16), 0 1px 3px rgba(3, 27, 19, 0.05);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -52,73 +49,28 @@
     .font-mono { font-family: 'JetBrains Mono', monospace; }
     .tabular { font-variant-numeric: tabular-nums; }
 
-    /* Custom Precision Sliders */
-    input[type="range"] {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 100%;
-      height: 6px;
-      border-radius: 999px;
-      background: var(--bg-warm);
-      border: 1px solid var(--border);
-      outline: none;
-      cursor: pointer;
-    }
-    input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--emerald);
-      border: 3px solid #FFFFFF;
-      box-shadow: 0 2px 10px rgba(7, 59, 45, 0.4);
-      transition: transform 0.15s ease;
-    }
-    input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.12); background: var(--gold); }
-    input[type="range"]::-moz-range-thumb {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--emerald);
-      border: 3px solid #FFFFFF;
-      box-shadow: 0 2px 10px rgba(7, 59, 45, 0.4);
-      cursor: pointer;
-    }
-
     .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
     @media (min-width: 768px) { .container { padding: 0 32px; } }
 
-    /* Subtle architectural grid texture */
-    .bg-arch-grid {
-      background-image:
-        linear-gradient(to right, rgba(7, 59, 45, 0.035) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(7, 59, 45, 0.035) 1px, transparent 1px);
-      background-size: 56px 56px;
-    }
-
-    /* Navigation */
+    /* Header */
     .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 60;
+      position: sticky; top: 0; z-index: 60;
       background: rgba(246, 244, 238, 0.88);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 16px; }
-    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); min-width: 0; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
     .brand-mark {
       width: 44px; height: 44px; border-radius: 12px; background: #FFFFFF;
-      border: 1px solid var(--border); padding: 3px;
+      border: 1px solid var(--border); padding: 4px;
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 4px 14px rgba(4, 28, 21, 0.07); flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(3, 27, 19, 0.06); flex-shrink: 0;
     }
     .brand-mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
-    .brand-copy { display: flex; flex-direction: column; min-width: 0; }
-    .brand-title { font-weight: 800; font-size: 0.96rem; letter-spacing: -0.02em; line-height: 1.1; white-space: nowrap; }
-    .brand-sub { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--emerald); font-weight: 700; margin-top: 3px; }
+    .brand-copy strong { display: block; font-weight: 800; font-size: 0.94rem; letter-spacing: -0.02em; line-height: 1.1; }
+    .brand-copy span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.63rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--emerald); font-weight: 600; margin-top: 3px; }
 
     .nav-links { display: none; align-items: center; gap: 28px; }
     @media (min-width: 960px) { .nav-links { display: flex; } }
@@ -127,281 +79,240 @@
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 0.88rem;
-      border-radius: 12px; padding: 12px 20px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
-      transition: transform 0.18s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      font-family: inherit; font-weight: 700; font-size: 0.88rem;
+      border-radius: 11px; padding: 12px 20px; border: 1px solid transparent; cursor: pointer; text-decoration: none;
+      white-space: nowrap; transition: transform 0.16s, background 0.18s, border-color 0.18s, box-shadow 0.18s;
     }
-    .btn:active { transform: scale(0.98); }
+    @media (max-width: 559px) { .btn { white-space: normal; text-align: center; } }
+    .btn:active { transform: scale(0.985); }
     .btn-primary {
-      background: linear-gradient(180deg, #094938 0%, var(--emerald) 100%);
-      color: #FFFFFF;
-      box-shadow: 0 12px 28px -10px rgba(7, 59, 45, 0.55), inset 0 1px 0 rgba(255,255,255,0.16);
+      background: var(--emerald); color: #FFFFFF;
+      box-shadow: 0 10px 24px -10px rgba(6, 56, 41, 0.55);
     }
-    .btn-primary:hover { background: var(--emerald-deep); transform: translateY(-1px); }
-    .btn-secondary { background: var(--surface); color: var(--ink); border-color: var(--border-strong); box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+    .btn-primary:hover { background: var(--emerald-deep); }
+    .btn-secondary { background: var(--paper); color: var(--ink); border-color: var(--border-strong); }
     .btn-secondary:hover { border-color: var(--emerald); color: var(--emerald); }
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 100%);
-      color: var(--emerald-deep); font-weight: 800;
-      box-shadow: 0 10px 24px -8px rgba(196, 151, 70, 0.45);
-    }
-    .btn-gold:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .btn-gold { background: linear-gradient(135deg, #D3A54C, #B6872E); color: #041912; }
+    .btn-gold:hover { filter: brightness(1.06); }
 
     .nav-desktop-cta { display: none; }
     @media (min-width: 640px) { .nav-desktop-cta { display: inline-flex; } }
     .mobile-menu-btn {
       display: inline-flex; align-items: center; justify-content: center;
-      width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border);
-      background: var(--surface); color: var(--ink); cursor: pointer;
+      width: 44px; height: 44px; border-radius: 11px; border: 1px solid var(--border);
+      background: var(--paper); color: var(--ink); cursor: pointer;
     }
     @media (min-width: 960px) { .mobile-menu-btn { display: none; } }
-    .mobile-drawer { display: none; background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
+    .mobile-drawer { display: none; background: var(--paper); border-bottom: 1px solid var(--border); padding: 12px 20px 20px; }
     .mobile-drawer.is-open { display: block; }
-    .mobile-drawer a { display: block; padding: 12px 8px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.94rem; }
+    .mobile-drawer a { display: block; padding: 11px 6px; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--ink); font-weight: 600; }
 
-    /* Hero Editorial Grid */
+    /* Hero */
     .hero {
-      padding: 38px 0 56px;
+      padding: 40px 0 60px;
       border-bottom: 1px solid var(--border);
       background:
-        radial-gradient(circle at 86% 14%, rgba(196, 151, 70, 0.14), transparent 36%),
-        radial-gradient(circle at 12% 80%, rgba(7, 59, 45, 0.06), transparent 42%),
+        radial-gradient(ellipse 60% 50% at 88% 10%, rgba(194, 149, 61, 0.12), transparent),
+        radial-gradient(ellipse 50% 45% at 10% 88%, rgba(6, 56, 41, 0.06), transparent),
         var(--bg);
     }
-    @media (min-width: 960px) { .hero { padding: 54px 0 74px; } }
+    @media (min-width: 960px) { .hero { padding: 56px 0 74px; } }
     .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
-    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 48px; } }
+    @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1.12fr 0.88fr; gap: 52px; } }
 
     .eyebrow-row {
-      display: inline-flex; align-items: center; gap: 9px; padding: 6px 14px; border-radius: 999px;
-      background: var(--surface); border: 1px solid var(--border);
-      box-shadow: 0 2px 8px rgba(4, 28, 21, 0.04);
-      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700;
-      letter-spacing: 0.06em; text-transform: uppercase; color: var(--emerald);
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 6px 13px; border-radius: 999px;
+      background: var(--paper); border: 1px solid var(--border);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600;
+      letter-spacing: 0.05em; text-transform: uppercase; color: var(--emerald);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
     }
-    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px var(--gold-soft); }
+    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
 
     h1.hero-title {
       font-family: 'Instrument Serif', Georgia, serif; font-weight: 400;
-      font-size: clamp(2.3rem, 4.4vw, 3.85rem); line-height: 1.04; letter-spacing: -0.025em;
+      font-size: clamp(2.35rem, 4.6vw, 4.1rem); line-height: 1.03; letter-spacing: -0.025em;
       margin: 18px 0 18px; color: var(--ink);
     }
     h1.hero-title em { font-style: italic; color: var(--emerald); }
-    .hero-lead { font-size: clamp(0.98rem, 1.3vw, 1.1rem); color: var(--ink-soft); max-width: 56ch; margin: 0 0 24px; }
+    .hero-lead { font-size: clamp(0.98rem, 1.3vw, 1.1rem); color: var(--ink-soft); max-width: 56ch; margin: 0 0 26px; }
+
     .hero-actions { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
-    @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: wrap; } }
-    .hero-actions .btn { padding: 14px 24px; font-size: 0.92rem; }
+    @media (min-width: 560px) { .hero-actions { flex-direction: row; flex-wrap: nowrap; } }
+    .hero-actions .btn { padding: 14px 22px; font-size: 0.9rem; }
 
     .hero-kpis {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
       padding-top: 22px; border-top: 1px solid var(--border);
     }
-    .kpi-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: clamp(1.1rem, 2vw, 1.5rem); color: var(--ink); line-height: 1.1; }
-    .kpi-lbl { font-size: 0.75rem; color: var(--ink-soft); margin-top: 5px; line-height: 1.35; }
-
-    /* Executive Dossier Artifact */
-    .dossier {
-      background: linear-gradient(165deg, #06251D 0%, var(--emerald-deep) 100%);
-      color: #F4F2EC;
-      border-radius: var(--radius-lg);
-      padding: 24px;
-      box-shadow: var(--shadow-dark);
-      border: 1px solid rgba(196, 151, 70, 0.35);
-      position: relative;
-      overflow: hidden;
+    .kpi-val {
+      font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+      color: var(--ink); line-height: 1; letter-spacing: -0.02em;
     }
-    @media (min-width: 640px) { .dossier { padding: 28px; } }
+    .kpi-lbl { font-size: 0.78rem; color: var(--ink-soft); margin-top: 6px; line-height: 1.35; }
+
+    /* Executive Dossier Card */
+    .dossier {
+      background: linear-gradient(165deg, #06281D 0%, var(--emerald-deep) 100%);
+      color: #F4F2EC; border-radius: var(--radius-lg); padding: 26px;
+      box-shadow: 0 32px 68px -24px rgba(3, 27, 19, 0.42);
+      border: 1px solid rgba(194, 149, 61, 0.35);
+      position: relative; overflow: hidden;
+    }
+    @media (min-width: 640px) { .dossier { padding: 30px; } }
     .dossier::before {
-      content: '';
-      position: absolute; top: -70px; right: -70px; width: 230px; height: 230px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(196, 151, 70, 0.22), transparent 70%); pointer-events: none;
+      content: ''; position: absolute; inset: 0 0 auto 0; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.28), transparent);
     }
     .dossier-top {
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 10px;
       padding-bottom: 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
-    .dossier-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-bright); font-weight: 700; }
+    .dossier-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
     .dossier-status {
       font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; padding: 4px 10px; border-radius: 999px;
-      background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(52, 211, 153, 0.35); color: #A7F3D0; white-space: nowrap;
+      background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.3); color: #A7F3D0;
     }
-
     .market-tabs {
       display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
-      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255,255,255,0.08);
-      padding: 4px; border-radius: 12px; margin: 16px 0;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.08);
+      padding: 4px; border-radius: 11px; margin: 16px 0;
     }
     .market-tab {
-      border: none; background: transparent; color: #C7D1CC;
-      font-family: inherit; font-size: 0.79rem; font-weight: 700; padding: 9px 10px; border-radius: 8px;
-      cursor: pointer; transition: background 0.2s, color 0.2s;
+      border: none; background: transparent; color: #C5D0CB;
+      font-family: inherit; font-size: 0.78rem; font-weight: 700;
+      padding: 9px 10px; border-radius: 8px; cursor: pointer; transition: background 0.2s, color 0.2s;
     }
-    .market-tab.is-active { background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: var(--emerald-deep); }
+    .market-tab.is-active { background: var(--gold); color: #041912; }
 
     .anchor-box {
-      background: rgba(0, 0, 0, 0.24); border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 14px; padding: 14px 16px; margin-bottom: 14px;
+      background: rgba(0, 0, 0, 0.22); border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 13px; padding: 14px 16px; margin-bottom: 14px;
     }
     .anchor-row {
-      display: flex; justify-content: space-between; align-items: center; gap: 10px;
-      padding: 8px 0; border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
+      display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+      padding: 9px 0; border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
     }
     .anchor-row:last-child { border-bottom: none; padding-bottom: 0; }
-    .anchor-name { font-size: 0.8rem; color: #BAC7C1; }
+    .anchor-name { font-size: 0.82rem; color: #B9C7C1; }
     .anchor-price-strike { font-family: 'JetBrains Mono', monospace; font-size: 0.84rem; color: #FCA5A5; text-decoration: line-through; white-space: nowrap; }
     .anchor-price-gph { font-family: 'JetBrains Mono', monospace; font-size: 1.05rem; font-weight: 700; color: #FFFFFF; white-space: nowrap; }
+    .market-profile-note { font-size: 0.84rem; color: #D5DFDB; margin: 0 0 14px; line-height: 1.5; }
 
-    /* Mini Architectural Bar Visualizer inside Dossier */
-    .dossier-bars {
-      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 12px; padding: 12px 14px; margin-bottom: 14px;
-    }
-    .dbar-row { margin-bottom: 8px; }
-    .dbar-row:last-child { margin-bottom: 0; }
-    .dbar-label { display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: #D7E0DC; margin-bottom: 4px; }
-    .dbar-track { height: 6px; border-radius: 999px; background: rgba(255,255,255,0.1); overflow: hidden; }
-    .dbar-fill { height: 100%; border-radius: 999px; transition: width 0.4s ease; }
-
-    .market-profile-note { font-size: 0.82rem; color: #D7E0DC; margin: 0 0 14px; line-height: 1.5; }
-    .capacity-box { padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.1); }
-    .capacity-head { display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: #CBD5D0; margin-bottom: 7px; }
+    .capacity-box { padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+    .capacity-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; color: #C4D0CB; margin-bottom: 8px; }
     .capacity-bar { height: 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
     .capacity-fill { height: 100%; width: 70%; background: linear-gradient(90deg, var(--gold), #FDE68A); border-radius: 999px; }
-    .capacity-foot { font-size: 0.72rem; color: #9EB0A8; margin-top: 7px; }
+    .capacity-foot { font-size: 0.74rem; color: #9CB0A8; margin-top: 8px; }
 
     /* Sections */
-    section.band { padding: 68px 0; border-bottom: 1px solid var(--border); }
-    @media (min-width: 960px) { section.band { padding: 88px 0; } }
+    section.band { padding: 72px 0; border-bottom: 1px solid var(--border); }
+    @media (min-width: 960px) { section.band { padding: 92px 0; } }
     .band-dark { background: var(--emerald-deep); color: #F4F2EC; border-bottom-color: rgba(255, 255, 255, 0.08); }
-    .band-white { background: var(--surface); }
+    .band-white { background: var(--paper); }
 
-    .sec-head { max-width: 740px; margin-bottom: 40px; }
-    .sec-kicker {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: 0.14em; color: var(--emerald); margin-bottom: 10px; display: block;
-    }
-    .band-dark .sec-kicker { color: var(--gold-bright); }
-    h2.sec-title {
-      font-family: 'Instrument Serif', Georgia, serif; font-weight: 400;
-      font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.07; letter-spacing: -0.02em; margin: 0 0 12px;
-    }
-    .sec-desc { font-size: 0.98rem; color: var(--ink-soft); margin: 0; }
-    .band-dark .sec-desc { color: #C2CEC9; }
+    .sec-head { max-width: 720px; margin-bottom: 42px; }
+    .sec-kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.73rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.13em; color: var(--emerald); margin-bottom: 10px; display: block; }
+    .band-dark .sec-kicker { color: var(--gold); }
+    h2.sec-title { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(2rem, 4vw, 3.05rem); line-height: 1.07; letter-spacing: -0.02em; margin: 0 0 12px; }
+    .sec-desc { font-size: 1rem; color: var(--ink-soft); margin: 0; }
+    .band-dark .sec-desc { color: #B9C7C1; }
 
-    /* SVG Icons helper */
-    .ico-box {
-      width: 40px; height: 40px; border-radius: 10px;
-      display: inline-flex; align-items: center; justify-content: center;
-      background: var(--emerald-soft); color: var(--emerald); margin-bottom: 14px;
-    }
-    .band-dark .ico-box { background: rgba(196, 151, 70, 0.16); color: var(--gold-bright); }
-
-    /* Contrast Matrix */
-    .contrast-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    @media (min-width: 900px) { .contrast-grid { grid-template-columns: 1fr 1fr; gap: 26px; } }
-    .contrast-col {
-      border-radius: var(--radius-lg); padding: 28px; border: 1px solid var(--border);
-      background: var(--bg); box-shadow: var(--shadow-card);
-    }
-    .contrast-col.is-partner {
-      background: linear-gradient(160deg, #073B2D 0%, var(--emerald-deep) 100%);
-      color: #FFFFFF; border-color: rgba(196, 151, 70, 0.4); box-shadow: var(--shadow-dark);
-    }
-    .contrast-badge {
-      display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem;
-      text-transform: uppercase; letter-spacing: 0.1em; padding: 4px 10px; border-radius: 6px; margin-bottom: 14px; font-weight: 700;
-    }
-    .badge-bad { background: #FEE2E2; color: var(--danger); }
-    .badge-good { background: var(--gold); color: var(--emerald-deep); }
+    /* Matrix */
+    .contrast-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    @media (min-width: 900px) { .contrast-grid { grid-template-columns: 1fr 1fr; gap: 28px; } }
+    .contrast-col { border-radius: var(--radius-lg); padding: 30px; border: 1px solid var(--border); background: var(--bg); }
+    .contrast-col.is-partner { background: var(--emerald); color: #FFFFFF; border-color: rgba(194,149,61,0.4); box-shadow: var(--shadow-card); }
+    .contrast-badge { display: inline-flex; align-items: center; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; text-transform: uppercase; letter-spacing: 0.09em; padding: 5px 11px; border-radius: 6px; margin-bottom: 14px; font-weight: 700; }
+    .badge-bad { background: #FEE4E2; color: var(--danger); }
+    .badge-good { background: var(--gold); color: #041912; }
     .contrast-list { list-style: none; padding: 0; margin: 18px 0 0; }
-    .contrast-list li {
-      display: flex; gap: 12px; align-items: flex-start;
-      padding: 12px 0; border-top: 1px solid var(--border); font-size: 0.92rem;
-    }
-    .contrast-col.is-partner .contrast-list li { border-top-color: rgba(255, 255, 255, 0.12); color: #ECFDF5; }
+    .contrast-list li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-top: 1px solid var(--border); font-size: 0.93rem; }
+    .contrast-col.is-partner .contrast-list li { border-top-color: rgba(255, 255, 255, 0.14); color: #ECFDF5; }
 
-    /* Bento Architecture */
+    /* Fee Bento */
     .bento-arch { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    @media (min-width: 900px) { .bento-arch { grid-template-columns: 1.2fr 1fr 1fr; } }
+    @media (min-width: 900px) { .bento-arch { grid-template-columns: 1.25fr 1fr 1fr; } }
     .arch-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px;
-      display: flex; flex-direction: column; justify-content: space-between;
-      box-shadow: var(--shadow-card); transition: border-color 0.25s, transform 0.25s;
+      background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-card); transition: transform 0.22s, border-color 0.22s;
     }
-    .arch-card:hover { border-color: var(--emerald); transform: translateY(-3px); }
-    .arch-num { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--gold); font-weight: 700; letter-spacing: 0.12em; }
-    .arch-figure { font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(2.1rem, 3.2vw, 2.75rem); color: var(--ink); margin: 10px 0 8px; line-height: 1; }
+    .arch-card:hover { border-color: var(--emerald); transform: translateY(-2px); }
+    .arch-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--gold-tint); color: var(--emerald); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+    .arch-figure { font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(2.15rem, 3.3vw, 2.85rem); color: var(--ink); margin: 4px 0 8px; line-height: 1; }
     .arch-card h3 { font-size: 1.06rem; margin: 0 0 8px; font-weight: 800; }
     .arch-card p { font-size: 0.9rem; color: var(--ink-soft); margin: 0; }
 
-    /* Phases */
+    /* Roadmap */
     .phases-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
     @media (min-width: 768px) { .phases-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (min-width: 1080px) { .phases-grid { grid-template-columns: repeat(4, 1fr); } }
     .phase-card {
-      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: var(--radius-md); padding: 24px; transition: border-color 0.25s;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: var(--radius-md); padding: 24px; transition: border-color 0.2s;
     }
-    .phase-card:hover { border-color: var(--gold); }
-    .phase-step { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--gold-bright); font-weight: 700; margin-bottom: 10px; display: block; }
-    .phase-card h3 { font-size: 1.04rem; margin: 0 0 10px; color: #FFFFFF; }
-    .phase-card p { font-size: 0.87rem; color: #BAC7C1; margin: 0; line-height: 1.55; }
+    .phase-card:hover { border-color: rgba(194, 149, 61, 0.5); }
+    .phase-step { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--gold); font-weight: 600; margin-bottom: 10px; display: block; }
+    .phase-card h3 { font-size: 1.04rem; margin: 0 0 8px; color: #FFFFFF; }
+    .phase-card p { font-size: 0.87rem; color: #B8C7C1; margin: 0; line-height: 1.55; }
+
+    /* Custom Range Sliders */
+    input[type="range"] {
+      -webkit-appearance: none; appearance: none; width: 100%; height: 6px;
+      border-radius: 999px; background: var(--tint); outline: none; cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 50%;
+      background: var(--emerald); border: 3px solid #FFFFFF; box-shadow: 0 2px 8px rgba(3,27,19,0.3); cursor: pointer;
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 20px; height: 20px; border-radius: 50%; background: var(--emerald);
+      border: 3px solid #FFFFFF; box-shadow: 0 2px 8px rgba(3,27,19,0.3); cursor: pointer;
+    }
 
     /* Simulator */
     .sim-shell {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px;
-      box-shadow: var(--shadow-card); display: grid; grid-template-columns: 1fr; gap: 28px;
+      background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 26px; box-shadow: var(--shadow-card); display: grid; grid-template-columns: 1fr; gap: 28px;
     }
     @media (min-width: 960px) { .sim-shell { grid-template-columns: 1.05fr 0.95fr; padding: 36px; gap: 36px; } }
     .control-group { margin-bottom: 20px; }
-    .control-label { display: flex; justify-content: space-between; align-items: center; font-size: 0.87rem; font-weight: 700; margin-bottom: 10px; }
-    .control-val { font-family: 'JetBrains Mono', monospace; color: var(--emerald); background: var(--bg); border: 1px solid var(--border); padding: 3px 9px; border-radius: 6px; font-size: 0.82rem; }
+    .control-label { display: flex; justify-content: space-between; align-items: center; font-size: 0.87rem; font-weight: 700; margin-bottom: 8px; }
+    .control-val { font-family: 'JetBrains Mono', monospace; color: var(--emerald); background: var(--tint); padding: 3px 9px; border-radius: 6px; font-size: 0.8rem; }
     .share-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
-    .share-pill {
-      border: 1px solid var(--border-strong); background: var(--bg); color: var(--ink);
-      padding: 8px 13px; border-radius: 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; cursor: pointer;
-    }
+    .share-pill { border: 1px solid var(--border-strong); background: var(--bg); color: var(--ink); padding: 8px 13px; border-radius: 9px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
     .share-pill.is-active { background: var(--emerald); border-color: var(--emerald); color: #FFFFFF; }
 
-    .sim-ledger {
-      background: linear-gradient(165deg, #06251D 0%, var(--emerald-deep) 100%);
-      color: #FFFFFF; border-radius: var(--radius-md); padding: 24px;
-      border: 1px solid rgba(196, 151, 70, 0.35);
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .ledger-row { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.88rem; }
+    .sim-ledger { background: var(--emerald-deep); color: #FFFFFF; border-radius: var(--radius-md); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
+    .ledger-row { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.89rem; }
     .ledger-row strong { font-family: 'JetBrains Mono', monospace; }
-    .ledger-net { margin-top: 16px; padding: 16px; border-radius: 12px; background: rgba(196, 151, 70, 0.14); border: 1px solid rgba(196, 151, 70, 0.45); }
+    .ledger-net { margin-top: 16px; padding: 16px; border-radius: 12px; background: rgba(194, 149, 61, 0.14); border: 1px solid rgba(194, 149, 61, 0.4); }
     .ledger-net-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; text-transform: uppercase; color: #FDE68A; letter-spacing: 0.08em; }
-    .ledger-net-val { font-family: 'JetBrains Mono', monospace; font-size: clamp(1.5rem, 2.8vw, 2.05rem); font-weight: 800; color: #FFFFFF; margin-top: 4px; }
+    .ledger-net-val { font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(1.9rem, 3vw, 2.5rem); color: #FFFFFF; margin-top: 2px; line-height: 1.05; }
 
-    /* Two-Step Intake Form */
+    /* Intake Form */
     .intake-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
     @media (min-width: 960px) { .intake-grid { grid-template-columns: 0.95fr 1.05fr; gap: 48px; } }
-    .form-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-card); }
+    .form-card { background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-card); }
     @media (min-width: 640px) { .form-card { padding: 34px; } }
     .step-indicator { display: flex; gap: 8px; margin-bottom: 20px; }
-    .step-bar { flex: 1; height: 5px; border-radius: 999px; background: var(--bg-warm); }
+    .step-bar { flex: 1; height: 4px; border-radius: 999px; background: var(--tint); }
     .step-bar.is-done { background: var(--emerald); }
 
     .choice-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 18px; }
     @media (min-width: 540px) { .choice-grid { grid-template-columns: 1fr 1fr; } }
-    .choice-btn {
-      text-align: left; padding: 14px; border-radius: 12px; border: 1.5px solid var(--border);
-      background: var(--surface); cursor: pointer; font-family: inherit; transition: border-color 0.2s, background 0.2s;
-    }
-    .choice-btn.is-selected { border-color: var(--emerald); background: var(--emerald-soft); }
+    .choice-btn { text-align: left; padding: 14px; border-radius: 12px; border: 1.5px solid var(--border); background: var(--bg); cursor: pointer; font-family: inherit; transition: border-color 0.2s, background 0.2s; }
+    .choice-btn.is-selected { border-color: var(--emerald); background: rgba(6, 56, 41, 0.06); }
     .choice-btn strong { display: block; font-size: 0.9rem; color: var(--ink); }
     .choice-btn span { display: block; font-size: 0.77rem; color: var(--ink-soft); margin-top: 3px; }
 
     .field { margin-bottom: 14px; }
-    .field label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
-    .field input, .field select, .field textarea {
-      width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--border-strong);
-      background: var(--surface); color: var(--ink); font-family: inherit; font-size: 0.92rem;
-    }
-    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(7, 59, 45, 0.12); }
-    .form-feedback { display: none; margin-top: 14px; padding: 12px 14px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; }
+    .field label { display: block; font-size: 0.81rem; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--border-strong); background: #FFFFFF; color: var(--ink); font-family: inherit; font-size: 0.92rem; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(6, 56, 41, 0.12); }
+    .form-feedback { display: none; margin-top: 14px; padding: 12px 14px; border-radius: 10px; font-size: 0.87rem; font-weight: 600; }
     .form-feedback.is-ok { display: block; background: #ECFDF5; color: var(--ok); border: 1px solid #A7F3D0; }
     .form-feedback.is-err { display: block; background: #FEF2F2; color: var(--danger); border: 1px solid #FECACA; }
     .hidden-step { display: none; }
@@ -409,28 +320,17 @@
     footer { background: var(--ink); color: #CBD5D0; padding: 40px 0; }
     .footer-inner { display: flex; flex-direction: column; gap: 20px; justify-content: space-between; }
     @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
-    .kreatek-seal {
-      display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 12px;
-      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12);
-      text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600;
-    }
+    .kreatek-seal { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 10px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); text-decoration: none; color: #FFFFFF; font-size: 0.82rem; font-weight: 600; }
     .kreatek-seal img { width: 26px; height: 26px; border-radius: 6px; object-fit: cover; }
 
-    .mobile-sticky-cta {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
-      background: rgba(4, 28, 21, 0.96); backdrop-filter: blur(12px);
-      border-top: 1px solid rgba(196, 151, 70, 0.35);
-      padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
+    .mobile-sticky-cta { position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: rgba(3, 27, 19, 0.96); backdrop-filter: blur(12px); border-top: 1px solid rgba(194, 149, 61, 0.35); padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     @media (min-width: 768px) { .mobile-sticky-cta { display: none; } }
-    .mobile-sticky-meta { color: #E5E7EB; font-size: 0.78rem; line-height: 1.2; }
-    .mobile-sticky-meta strong { display: block; color: var(--gold-bright); font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
 
-    [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s ease; }
     [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body class="bg-arch-grid">
+<body>
 
   <header class="site-header">
     <div class="container nav-inner">
@@ -439,8 +339,8 @@
           <img src="/GrowthPartnerHouse/assets/logo.png" alt="Logo oficial Growth Partner House" width="38" height="38" />
         </span>
         <span class="brand-copy">
-          <span class="brand-title">Growth Partner House</span>
-          <span class="brand-sub">B2B Growth Advisory · Kreatek</span>
+          <strong>Growth Partner House</strong>
+          <span>B2B Growth Advisory · Kreatek</span>
         </span>
       </a>
 
@@ -469,28 +369,17 @@
   </header>
 
   <main>
-    <!-- HERO -->
     <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow-row">
-            <span class="eyebrow-dot"></span>
-            Consultoría B2B High-Ticket · Local &amp; Mercado EE. UU.
-          </span>
-
-          <h1 class="hero-title">
-            Deja de financiar agencias de volumen. Instala un <em>socio de adquisición</em> enfocado en utilidad neta.
-          </h1>
-
+          <span class="eyebrow-row"><span class="eyebrow-dot"></span> Consultoría B2B High-Ticket · Local &amp; Mercado EE. UU.</span>
+          <h1 class="hero-title">Instala un <em>socio de adquisición</em> enfocado en utilidad neta.</h1>
           <p class="hero-lead">
-            <strong>Growth Partner House (GPH)</strong> opera separada de paquetes comerciales masivos: dirigimos captación integral, posicionamiento consultivo y cierre B2B de alto valor para cuentas premium locales y empresas proyectadas al mercado estadounidense.
+            <strong>Growth Partner House (GPH)</strong> opera separada de paquetes masivos: dirigimos captación integral, posicionamiento consultivo y cierre B2B de alto valor para cuentas premium locales y empresas proyectadas al mercado estadounidense.
           </p>
 
           <div class="hero-actions">
-            <a href="#aplicar" class="btn btn-primary">
-              <span>Solicitar Evaluación Ejecutiva</span>
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
-            </a>
+            <a href="#aplicar" class="btn btn-primary">Solicitar Evaluación Ejecutiva</a>
             <a href="#simulador" class="btn btn-secondary">Modelar Escenario $1,500 + Utilidad</a>
           </div>
 
@@ -510,7 +399,6 @@
           </div>
         </div>
 
-        <!-- DOSSIER EJECUTIVO HERO -->
         <aside class="dossier" aria-label="Anatomía de inversión Growth Partner House">
           <div class="dossier-top">
             <span class="dossier-tag">Dossier B2B · Comparativa de Costo</span>
@@ -524,27 +412,16 @@
 
           <div class="anchor-box tabular">
             <div class="anchor-row">
-              <span class="anchor-name" id="anchorAlt1Label">Agencia Tradicional / Retainer</span>
+              <span class="anchor-name" id="anchorAlt1Label">Agencia Tradicional / Retainer Completo</span>
               <span class="anchor-price-strike" id="anchorAlt1Price">$3,500+/mes</span>
             </div>
             <div class="anchor-row">
-              <span class="anchor-name">Director Comercial In-House + Media</span>
+              <span class="anchor-name">Director Comercial In-House + Media Buyer</span>
               <span class="anchor-price-strike">$4,000+/mes</span>
             </div>
             <div class="anchor-row">
               <span class="anchor-name" style="color: #FFFFFF; font-weight: 700;">Growth Partner House (GPH)</span>
               <span class="anchor-price-gph">$1,500 USD / mes</span>
-            </div>
-          </div>
-
-          <div class="dossier-bars tabular">
-            <div class="dbar-row">
-              <div class="dbar-label"><span>Alineación a Margen Neto</span><span>GPH</span></div>
-              <div class="dbar-track"><div class="dbar-fill" id="barMargin" style="width: 92%; background: linear-gradient(90deg, var(--gold), #FDE68A);"></div></div>
-            </div>
-            <div class="dbar-row">
-              <div class="dbar-label"><span>Calificación Pre-Llamada B2B</span><span id="barQualText">Premium Local</span></div>
-              <div class="dbar-track"><div class="dbar-fill" id="barQual" style="width: 88%; background: #34D399;"></div></div>
             </div>
           </div>
 
@@ -557,62 +434,57 @@
               <span>TECHO OPERATIVO PLAN 15K</span>
               <span>MÁX. 10 CUENTAS · $15,000/MES</span>
             </div>
-            <div class="capacity-bar" aria-hidden="true">
-              <div class="capacity-fill"></div>
-            </div>
-            <div class="capacity-foot">
-              Gobernanza directa del fundador o dirección ejecutiva gerencial (20% comisión) para impedir dilución estratégica.
-            </div>
+            <div class="capacity-bar" aria-hidden="true"><div class="capacity-fill"></div></div>
+            <div class="capacity-foot">Gobernanza directa del fundador o bajo dirección ejecutiva gerencial (20% comisión) para impedir la dilución estratégica.</div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- SESGO DE AVERSIÓN A LA PÉRDIDA -->
     <section id="inaccion" class="band band-white">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Costo de Inacción Comercial</span>
           <h2 class="sec-title">Por qué contratar entregas sueltas destruye tu margen antes del segundo trimestre</h2>
-          <p class="sec-desc">El problema rara vez es falta de impresiones; es desconexión entre la promesa publicitaria, el ticket B2B y la solvencia financiera del prospecto que agenda llamada.</p>
+          <p class="sec-desc">El problema rara vez es falta de impresiones; es desconexión entre la promesa publicitaria, el ticket B2B y la solvencia real del prospecto que agenda llamada.</p>
         </div>
 
         <div class="contrast-grid">
           <div class="contrast-col" data-reveal>
             <span class="contrast-badge badge-bad">Agencia Convencional de Volumen</span>
-            <h3 style="margin: 0 0 8px; font-size: 1.24rem;">Métricas cosméticas, cero responsabilidad</h3>
+            <h3 style="margin: 0 0 8px; font-size: 1.22rem;">Métricas cosméticas, cero responsabilidad</h3>
             <p style="margin: 0; font-size: 0.92rem; color: var(--ink-soft);">Modelos pensados para retener decenas de cuentas pequeñas con ejecutores junior.</p>
             <ul class="contrast-list">
               <li>
-                <svg width="18" height="18" fill="none" stroke="#B42318" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-                <span>Reportan clics o "leads baratos" que jamás cuentan con liquidez para contratar tu oferta B2B.</span>
+                <svg width="18" height="18" fill="none" stroke="var(--danger)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                <span>Reportan clics, alcance o "leads baratos" que jamás tienen presupuesto para contratar tu servicio B2B.</span>
               </li>
               <li>
-                <svg width="18" height="18" fill="none" stroke="#B42318" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-                <span>Tu equipo pierde horas valiosas atendiendo curiosos porque el embudo no filtra capacidad de pago.</span>
+                <svg width="18" height="18" fill="none" stroke="var(--danger)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                <span>Tu equipo pierde horas valiosas calificando curiosos porque el embudo no filtra solvencia ni urgencia.</span>
               </li>
               <li>
-                <svg width="18" height="18" fill="none" stroke="#B42318" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-                <span>Cobran exactamente igual si tu utilidad sube o baja: cero lectura sobre tu P&amp;L real.</span>
+                <svg width="18" height="18" fill="none" stroke="var(--danger)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                <span>Cobran igual si tu factura sube o baja: no existe lectura real de tu margen neto ni unit economics.</span>
               </li>
             </ul>
           </div>
 
           <div class="contrast-col is-partner" data-reveal>
             <span class="contrast-badge badge-good">Modelo Growth Partner House</span>
-            <h3 style="margin: 0 0 8px; font-size: 1.24rem;">Alineación directa a caja y cartera acotada</h3>
+            <h3 style="margin: 0 0 8px; font-size: 1.22rem;">Alineación directa a caja y cartera acotada</h3>
             <p style="margin: 0; font-size: 0.92rem; color: #D1FAE5;">Arquitectura B2B de alto valor separada de paquetes comerciales de volumen.</p>
             <ul class="contrast-list">
               <li>
-                <svg width="18" height="18" fill="none" stroke="#DFB565" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <svg width="18" height="18" fill="none" stroke="var(--gold)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                 <span>Reestructuración de oferta high-ticket para elevar ticket promedio sin fricción de descuento.</span>
               </li>
               <li>
-                <svg width="18" height="18" fill="none" stroke="#DFB565" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                <span>Ecosistema integrado de demanda: outbound consultivo, pauta calificada y pre-filtro financiero.</span>
+                <svg width="18" height="18" fill="none" stroke="var(--gold)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>Ecosistema integrado de demanda: adquisición outbound, pauta calificada y pre-filtro antes de agenda.</span>
               </li>
               <li>
-                <svg width="18" height="18" fill="none" stroke="#DFB565" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <svg width="18" height="18" fill="none" stroke="var(--gold)" stroke-width="2.4" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:2px;"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                 <span>Disciplina Plan 15K: cartera tope de 10 cuentas activas para operar con dirección real y foco gerencial.</span>
               </li>
             </ul>
@@ -621,136 +493,89 @@
       </div>
     </section>
 
-    <!-- ESTRUCTURA COMERCIAL -->
     <section id="estructura" class="band">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Estructura Económica Transparente</span>
           <h2 class="sec-title">Reglas claras desde el día uno: fee predecible e incentivos alineados</h2>
-          <p class="sec-desc">Diseñado para empresas que valoran dirección senior directa sobre un ejército burocrático de ejecutivos junior.</p>
+          <p class="sec-desc">Diseñado para empresas que valoran dirección senior directa sobre un ejército burocrático de cuentas junior.</p>
         </div>
 
         <div class="bento-arch">
           <article class="arch-card" data-reveal>
             <div>
-              <div class="ico-box">
+              <div class="arch-icon">
                 <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               </div>
-              <span class="arch-num">PILAR 01 // RETAINER BASE</span>
-              <div class="arch-figure tabular">$1,500 <span style="font-size: 1rem; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--ink-soft);">USD/mes</span></div>
+              <span class="font-mono" style="font-size:0.7rem;color:var(--gold);font-weight:700;letter-spacing:0.1em;">PILAR 01 · RETAINER BASE</span>
+              <div class="arch-figure tabular">$1,500 <span style="font-size:0.95rem;font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink-soft);">USD/mes</span></div>
               <h3>Consultoría Integral &amp; Dirección Activa</h3>
-              <p>Diseño de narrativa comercial, embudos B2B, dirección creativa y seguimiento semanal del pipeline orientado a mercados locales premium o EE. UU.</p>
+              <p>Incluye diseño de narrativa comercial, embudos B2B, dirección creativa y seguimiento semanal del pipeline orientado a mercados locales premium o EE. UU.</p>
             </div>
-            <div style="margin-top: 20px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--emerald); font-weight: 700;">Sin contratos forzosos multianuales</div>
+            <div style="margin-top: 18px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--emerald); font-weight: 700;">Sin permanencias forzadas multianuales</div>
           </article>
 
           <article class="arch-card" data-reveal>
             <div>
-              <div class="ico-box">
+              <div class="arch-icon">
                 <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
               </div>
-              <span class="arch-num">PILAR 02 // MARGEN NUEVO</span>
+              <span class="font-mono" style="font-size:0.7rem;color:var(--gold);font-weight:700;letter-spacing:0.1em;">PILAR 02 · MARGEN NUEVO</span>
               <div class="arch-figure tabular">15%–25%</div>
               <h3>Referencia sobre Utilidad Neta</h3>
-              <p>En las definiciones estratégicas iniciales del holding se contempla participación variable exclusivamente sobre la utilidad neta generada en clientes nuevos.</p>
+              <p>En las definiciones estratégicas iniciales del holding se contempla participación variable exclusivamente sobre la utilidad neta generada con clientes nuevos.</p>
             </div>
-            <div style="margin-top: 20px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--ink-soft);">Alineación pura a rentabilidad</div>
+            <div style="margin-top: 18px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--ink-soft);">Sujeto a evaluación de estructura de costos</div>
           </article>
 
           <article class="arch-card" data-reveal>
             <div>
-              <div class="ico-box">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              <div class="arch-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
               </div>
-              <span class="arch-num">PILAR 03 // PLAN 15K</span>
-              <div class="arch-figure tabular">10 <span style="font-size: 1rem; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--ink-soft);">cuentas</span></div>
+              <span class="font-mono" style="font-size:0.7rem;color:var(--gold);font-weight:700;letter-spacing:0.1em;">PILAR 03 · PLAN 15K</span>
+              <div class="arch-figure tabular">10 <span style="font-size:0.95rem;font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink-soft);">cuentas</span></div>
               <h3>Control Directo o Gerencial (20%)</h3>
-              <p>Meta estructural de $15,000 USD mensuales con máximo 10 socios activos, operado directamente en modo solopreneur o mediante dirección comercial ejecutiva.</p>
+              <p>Meta estructural de $15,000 USD mensuales con máximo 10 socios activos, operado en modo solopreneur o mediante dirección comercial ejecutiva.</p>
             </div>
-            <div style="margin-top: 20px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--ink-soft);">Foco en cuentas de alto valor</div>
+            <div style="margin-top: 18px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--ink-soft);">Foco en cuentas de alto valor</div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- METODOLOGÍA 4 FASES -->
     <section id="proceso" class="band band-dark">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Protocolo Operativo B2B</span>
-          <h2 class="sec-title" style="color: #FFFFFF;">Cómo convertimos demanda dispersa en contratos firmados</h2>
-          <p class="sec-desc">Secuencia de ejecución por bloques con entregables medibles sobre pipeline comercial real.</p>
+          <h2 class="sec-title" style="color: #FFFFFF;">Cómo convertimos tráfico disperso en contratos firmados</h2>
+          <p class="sec-desc">Secuencia de ejecución por bloques con entregables medibles sobre pipeline real.</p>
         </div>
 
         <div class="phases-grid">
-          <div class="phase-card" data-reveal>
-            <div class="ico-box"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></div>
-            <span class="phase-step">FASE 01 · SEMANA 1–2</span>
-            <h3>Auditoría de Margen y Oferta</h3>
-            <p>Mapeamos tu cliente de mayor rentabilidad, reempaquetamos la oferta B2B para neutralizar objeciones y fijamos el piso de calificación financiera.</p>
-          </div>
-          <div class="phase-card" data-reveal>
-            <div class="ico-box"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg></div>
-            <span class="phase-step">FASE 02 · SEMANA 3–4</span>
-            <h3>Infraestructura de Demanda</h3>
-            <p>Despliegue de activos digitales consultivos y filtros de precalificación para separar compradores solventes de curiosos sin presupuesto.</p>
-          </div>
-          <div class="phase-card" data-reveal>
-            <div class="ico-box"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
-            <span class="phase-step">FASE 03 · MES 2</span>
-            <h3>Activación Local &amp; EE. UU.</h3>
-            <p>Encendido de adquisición B2B dirigida por vertical, optimización de guiones de cierre y seguimiento diario del flujo de oportunidades.</p>
-          </div>
-          <div class="phase-card" data-reveal>
-            <div class="ico-box"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
-            <span class="phase-step">FASE 04 · MES 3+</span>
-            <h3>Escalamiento de Utilidad Neta</h3>
-            <p>Eliminamos fuentes con alto costo por reunión calificada y consolidamos presupuesto en canales que elevan tu margen neto mensual.</p>
-          </div>
+          <div class="phase-card" data-reveal><span class="phase-step">FASE 01 · SEMANA 1–2</span><h3>Auditoría de Margen y Oferta</h3><p>Mapeamos tu cliente de mayor rentabilidad, reempaquetamos la oferta B2B para neutralizar objeciones de precio y fijamos el piso financiero.</p></div>
+          <div class="phase-card" data-reveal><span class="phase-step">FASE 02 · SEMANA 3–4</span><h3>Infraestructura de Demanda</h3><p>Despliegue de landing consultiva de alta autoridad, activos creativos y flujos de precalificación para separar compradores reales de curiosos.</p></div>
+          <div class="phase-card" data-reveal><span class="phase-step">FASE 03 · MES 2</span><h3>Activación Local &amp; EE. UU.</h3><p>Encendido de adquisición B2B dirigida por industria, ajuste de argumentarios de cierre y trazabilidad de cada oportunidad en pipeline.</p></div>
+          <div class="phase-card" data-reveal><span class="phase-step">FASE 04 · MES 3+</span><h3>Escalamiento de Utilidad Neta</h3><p>Recortamos canales con alto costo por oportunidad, doblamos presupuesto sobre fuentes con mayor cierre neto y estandarizamos repetición.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- SIMULADOR FINANCIERO P&L -->
     <section id="simulador" class="band">
       <div class="container">
         <div class="sec-head" data-reveal>
           <span class="sec-kicker">Modelado Económico Interactivo</span>
           <h2 class="sec-title">Proyecta el impacto sobre tu utilidad neta antes de agendar</h2>
-          <p class="sec-desc">Ajusta tus variables para visualizar cuándo se paga solo el fee de $1,500 USD y cuánto excedente limpio retiene tu empresa.</p>
+          <p class="sec-desc">Ajusta tus variables para evaluar cuándo se paga solo el fee mensual de $1,500 USD y cuánto margen limpio retiene tu empresa.</p>
         </div>
 
         <div class="sim-shell" data-reveal>
           <div>
+            <div class="control-group"><div class="control-label"><label for="simTicket">Ticket promedio B2B (USD)</label><span class="control-val tabular" id="outTicket">$4,500 USD</span></div><input id="simTicket" type="range" min="1500" max="20000" step="500" value="4500" /></div>
+            <div class="control-group"><div class="control-label"><label for="simClients">Nuevos clientes B2B cerrados / mes</label><span class="control-val tabular" id="outClients">3 clientes</span></div><input id="simClients" type="range" min="1" max="10" step="1" value="3" /></div>
+            <div class="control-group"><div class="control-label"><label for="simMargin">Margen neto operativo de tu empresa (%)</label><span class="control-val tabular" id="outMargin">40%</span></div><input id="simMargin" type="range" min="20" max="70" step="5" value="40" /></div>
             <div class="control-group">
-              <div class="control-label">
-                <label for="simTicket">Ticket promedio B2B (USD)</label>
-                <span class="control-val tabular" id="outTicket">$4,500 USD</span>
-              </div>
-              <input id="simTicket" type="range" min="1500" max="20000" step="500" value="4500" />
-            </div>
-
-            <div class="control-group">
-              <div class="control-label">
-                <label for="simClients">Nuevos clientes B2B cerrados / mes</label>
-                <span class="control-val tabular" id="outClients">3 clientes</span>
-              </div>
-              <input id="simClients" type="range" min="1" max="10" step="1" value="3" />
-            </div>
-
-            <div class="control-group">
-              <div class="control-label">
-                <label for="simMargin">Margen neto operativo de tu empresa (%)</label>
-                <span class="control-val tabular" id="outMargin">40%</span>
-              </div>
-              <input id="simMargin" type="range" min="20" max="70" step="5" value="40" />
-            </div>
-
-            <div class="control-group">
-              <div class="control-label">
-                <span>Esquema referencial sobre utilidad nueva</span>
-                <span class="control-val tabular" id="outShareLabel">20%</span>
-              </div>
+              <div class="control-label"><span>Esquema referencial sobre utilidad nueva</span><span class="control-val tabular" id="outShareLabel">20%</span></div>
               <div class="share-pills" role="group" aria-label="Porcentaje de participación sobre utilidad neta">
                 <button type="button" class="share-pill" data-share="0">Solo Fee $1,500</button>
                 <button type="button" class="share-pill" data-share="15">15% Utilidad</button>
@@ -763,50 +588,31 @@
           <div class="sim-ledger tabular">
             <div>
               <span class="dossier-tag">PROYECCIÓN MENSUAL ESTIMADA</span>
-              <div class="ledger-row" style="margin-top: 14px;">
-                <span>Facturación nueva bruta</span>
-                <strong id="resGross">$13,500 USD</strong>
-              </div>
-              <div class="ledger-row">
-                <span>Utilidad neta generada (pre-fee)</span>
-                <strong id="resNetBefore">$5,400 USD</strong>
-              </div>
-              <div class="ledger-row">
-                <span>Fee mensual GPH</span>
-                <strong>-$1,500 USD</strong>
-              </div>
-              <div class="ledger-row" style="border-bottom: none;">
-                <span id="resShareDesc">Participación referencial (20%)</span>
-                <strong id="resShareCost">-$1,080 USD</strong>
-              </div>
+              <div class="ledger-row" style="margin-top: 14px;"><span>Facturación nueva bruta</span><strong id="resGross">$13,500 USD</strong></div>
+              <div class="ledger-row"><span>Utilidad neta generada (pre-fee)</span><strong id="resNetBefore">$5,400 USD</strong></div>
+              <div class="ledger-row"><span>Fee mensual GPH</span><strong>-$1,500 USD</strong></div>
+              <div class="ledger-row" style="border-bottom: none;"><span id="resShareDesc">Participación referencial (20%)</span><strong id="resShareCost">-$1,080 USD</strong></div>
             </div>
-
             <div class="ledger-net">
               <span class="ledger-net-label">Utilidad neta adicional para tu empresa</span>
               <div class="ledger-net-val" id="resClientKeep">$2,820 USD / mes</div>
-              <div style="font-size: 0.78rem; color: #D7E0DC; margin-top: 4px;" id="resMultNote">Excedente limpio equivalente a 1.9x el fee base.</div>
+              <div style="font-size: 0.78rem; color: #D7E0DC; margin-top: 4px;" id="resMultNote">Excedente neto equivalente a 1.9x el fee base.</div>
             </div>
-
-            <button type="button" id="applySimBtn" class="btn btn-gold" style="width: 100%; margin-top: 16px;">
-              Adjuntar Escenario y Evaluar Mi Cuenta
-            </button>
+            <button type="button" id="applySimBtn" class="btn btn-gold" style="width: 100%; margin-top: 16px;">Adjuntar Escenario y Evaluar Mi Cuenta</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- POSTULACIÓN EN 2 PASOS -->
     <section id="aplicar" class="band band-white">
       <div class="container intake-grid">
         <div data-reveal>
           <span class="sec-kicker">Admisión Plan 15K</span>
           <h2 class="sec-title">Evaluamos compatibilidad antes de presentar propuesta</h2>
-          <p class="sec-desc" style="margin-bottom: 24px;">
-            Al mantener un techo de 10 cuentas activas para garantizar dirección comercial real, revisamos cada postulación para confirmar encaje de ticket, capacidad de entrega y mercado objetivo.
-          </p>
-          <div style="padding: 22px; border-radius: 16px; background: var(--bg); border: 1px solid var(--border); font-size: 0.9rem;">
-            <strong style="display: block; margin-bottom: 10px;">Criterios recomendados para aplicar:</strong>
-            <ul style="margin: 0; padding-left: 18px; color: var(--ink-soft); display: flex; flex-direction: column; gap: 6px;">
+          <p class="sec-desc" style="margin-bottom: 24px;">Al mantener un techo de 10 cuentas activas para garantizar dirección comercial real, revisamos cada postulación para confirmar encaje de ticket, capacidad de entrega y mercado objetivo.</p>
+          <div style="padding: 20px; border-radius: 16px; background: var(--bg); border: 1px solid var(--border); font-size: 0.9rem;">
+            <strong style="display: block; margin-bottom: 8px;">Criterios recomendados para aplicar:</strong>
+            <ul style="margin: 0; padding-left: 18px; color: var(--ink-soft);">
               <li>Oferta B2B o servicio premium validado con margen saludable.</li>
               <li>Capacidad operativa para atender nuevos contratos locales o en EE. UU.</li>
               <li>Disposición de presupuesto mensual para dirección ($1,500 USD/mes).</li>
@@ -815,25 +621,14 @@
         </div>
 
         <div class="form-card" data-reveal>
-          <div class="step-indicator" aria-hidden="true">
-            <div class="step-bar is-done" id="stepBar1"></div>
-            <div class="step-bar" id="stepBar2"></div>
-          </div>
-
+          <div class="step-indicator" aria-hidden="true"><div class="step-bar is-done" id="stepBar1"></div><div class="step-bar" id="stepBar2"></div></div>
           <form id="gphLeadForm" novalidate>
             <div id="formStep1">
               <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; color: var(--emerald); margin: 0 0 10px;">PASO 1 DE 2 · PERFIL DE EXPANSIÓN</p>
               <div class="choice-grid">
-                <button type="button" class="choice-btn is-selected" data-focus="Cuenta Premium Local ($1,500/mes)">
-                  <strong>Cuenta Premium Local</strong>
-                  <span>Consolidar ventas high-ticket y autoridad en mercado nacional.</span>
-                </button>
-                <button type="button" class="choice-btn" data-focus="Expansión Mercado EE. UU. ($1,500/mes + Utility Share)">
-                  <strong>Mercado Estados Unidos</strong>
-                  <span>Adquisición B2B dolarizada y escalamiento de cuentas USA.</span>
-                </button>
+                <button type="button" class="choice-btn is-selected" data-focus="Cuenta Premium Local ($1,500/mes)"><strong>Cuenta Premium Local</strong><span>Consolidar ventas high-ticket y autoridad en mercado nacional.</span></button>
+                <button type="button" class="choice-btn" data-focus="Expansión Mercado EE. UU. ($1,500/mes + Utility Share)"><strong>Mercado Estados Unidos</strong><span>Adquisición B2B dolarizada y escalamiento de cuentas USA.</span></button>
               </div>
-
               <div class="field">
                 <label for="gphTicketSelect">Ticket promedio actual de tus contratos</label>
                 <select id="gphTicketSelect">
@@ -842,10 +637,7 @@
                   <option value="Más de $10,000 USD">Más de $10,000 USD por contrato</option>
                 </select>
               </div>
-
-              <button type="button" id="nextStepBtn" class="btn btn-primary" style="width: 100%; margin-top: 8px; padding: 14px;">
-                Continuar a Datos Directivos →
-              </button>
+              <button type="button" id="nextStepBtn" class="btn btn-primary" style="width: 100%; margin-top: 8px; padding: 14px;">Continuar a Datos Directivos →</button>
             </div>
 
             <div id="formStep2" class="hidden-step">
@@ -853,13 +645,11 @@
                 <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; color: var(--emerald);">PASO 2 DE 2 · CONTACTO DIRECTIVO</span>
                 <button type="button" id="backStepBtn" style="background: none; border: none; font-size: 0.8rem; font-weight: 700; color: var(--ink-soft); cursor: pointer;">← Editar perfil</button>
               </div>
-
               <div class="field"><label for="gphNombre">Nombre y Cargo *</label><input id="gphNombre" type="text" required placeholder="Ej. Carlos Mendoza · Director General" /></div>
               <div class="field"><label for="gphEmpresa">Empresa / Sitio Web *</label><input id="gphEmpresa" type="text" required placeholder="Ej. Inmobiliaria / Consultora B2B" /></div>
               <div class="field"><label for="gphWhatsapp">WhatsApp Directo *</label><input id="gphWhatsapp" type="tel" required placeholder="+1 / +58 ..." /></div>
               <div class="field"><label for="gphEmail">Correo Corporativo</label><input id="gphEmail" type="email" placeholder="nombre@tuempresa.com" /></div>
-              <div class="field"><label for="gphNotas">Meta de facturación o cuello de botella (opcional)</label><textarea id="gphNotas" rows="2" placeholder="Ej. Necesitamos cerrar 4 cuentas corporativas al mes..."></textarea></div>
-
+              <div class="field"><label for="gphNotas">Meta de facturación o cuello de botella</label><textarea id="gphNotas" rows="2" placeholder="Ej. Necesitamos cerrar 4 cuentas corporativas al mes..."></textarea></div>
               <button type="submit" id="gphSubmitBtn" class="btn btn-primary" style="width: 100%; padding: 15px;">Enviar Evaluación a Growth Partner House</button>
               <div id="gphFeedback" class="form-feedback" role="status" aria-live="polite"></div>
             </div>
@@ -871,23 +661,14 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>
-        <strong style="color: #FFFFFF; font-size: 1rem;">Growth Partner House</strong>
-        <p style="margin: 4px 0 0; font-size: 0.82rem; color: #9CA3AF;">Consultoría integral de adquisición B2B y crecimiento de cuentas de alto valor.</p>
-      </div>
-      <a href="/" class="kreatek-seal">
-        <img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="26" height="26" />
-        <span>Unidad Estratégica de Kreatek Holding (kreatek.lat)</span>
-      </a>
+      <div><strong style="color: #FFFFFF; font-size: 1rem;">Growth Partner House</strong><p style="margin: 4px 0 0; font-size: 0.82rem; color: #9CA3AF;">Consultoría integral de adquisición B2B y crecimiento de cuentas de alto valor.</p></div>
+      <a href="/" class="kreatek-seal"><img src="/assets/kreatek-logo.jpg" alt="Kreatek Holding" width="26" height="26" /><span>Unidad Estratégica de Kreatek Holding (kreatek.lat)</span></a>
     </div>
   </footer>
 
   <div class="mobile-sticky-cta">
-    <div class="mobile-sticky-meta">
-      <strong>$1,500 USD/mes</strong>
-      <span>Adquisición B2B · Plan 15K</span>
-    </div>
-    <a href="#aplicar" class="btn btn-gold" style="padding: 10px 16px; font-size: 0.82rem;">Evaluar Cuenta</a>
+    <div style="color: #E5E7EB; font-size: 0.78rem; line-height: 1.2;"><strong style="display: block; color: var(--gold); font-family: 'JetBrains Mono', monospace; font-size: 0.84rem;">$1,500 USD/mes</strong><span>Adquisición B2B · Plan 15K</span></div>
+    <a href="#aplicar" class="btn btn-gold" style="padding: 9px 15px; font-size: 0.82rem;">Evaluar Cuenta</a>
   </div>
 
   <script>
@@ -895,95 +676,44 @@
       const menuBtn = document.getElementById('mobileMenuBtn');
       const drawer = document.getElementById('mobileDrawer');
       if (menuBtn && drawer) {
-        menuBtn.addEventListener('click', () => {
-          const open = drawer.classList.toggle('is-open');
-          menuBtn.setAttribute('aria-expanded', String(open));
-        });
-        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-          drawer.classList.remove('is-open');
-          menuBtn.setAttribute('aria-expanded', 'false');
-        }));
+        menuBtn.addEventListener('click', () => { const open = drawer.classList.toggle('is-open'); menuBtn.setAttribute('aria-expanded', String(open)); });
+        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { drawer.classList.remove('is-open'); menuBtn.setAttribute('aria-expanded', 'false'); }));
       }
-
-      const marketTabs = document.querySelectorAll('.market-tab');
-      const altLabel = document.getElementById('anchorAlt1Label');
-      const altPrice = document.getElementById('anchorAlt1Price');
-      const marketNote = document.getElementById('marketNote');
-      const barQual = document.getElementById('barQual');
-      const barQualText = document.getElementById('barQualText');
-
       const marketData = {
-        local: {
-          label: 'Agencia Tradicional / Retainer Completo',
-          price: '$3,500+/mes',
-          qualWidth: '88%',
-          qualLabel: 'Premium Local',
-          note: '<strong>Foco Local Premium:</strong> Posicionamiento de autoridad, depuración de oferta high-ticket, pipeline por pauta + outbound directo y calificación financiera previa a reunión.'
-        },
-        usa: {
-          label: 'Agencia Growth EE. UU. / Outbound US',
-          price: '$6,000+/mes',
-          qualWidth: '95%',
-          qualLabel: 'Mercado EE. UU.',
-          note: '<strong>Expansión EE. UU. (USD):</strong> Mensajería B2B adaptada al comprador estadounidense, adquisición dolarizada, optimización de ticket internacional y cierre consultivo.'
-        }
+        local: { label: 'Agencia Tradicional / Retainer Completo', price: '$3,500+/mes', note: '<strong>Foco Local Premium:</strong> Posicionamiento de autoridad, depuración de oferta high-ticket, pipeline por pauta + outbound directo y calificación financiera previa a reunión.' },
+        usa: { label: 'Agencia Growth EE. UU. / Outbound US', price: '$6,000+/mes', note: '<strong>Expansión EE. UU. (USD):</strong> Mensajería B2B adaptada al comprador estadounidense, adquisición dolarizada, optimización de ticket internacional y cierre consultivo.' }
       };
-
-      marketTabs.forEach(tab => {
+      document.querySelectorAll('.market-tab').forEach(tab => {
         tab.addEventListener('click', () => {
-          marketTabs.forEach(t => t.classList.remove('is-active'));
+          document.querySelectorAll('.market-tab').forEach(t => t.classList.remove('is-active'));
           tab.classList.add('is-active');
           const d = marketData[tab.dataset.market] || marketData.local;
-          altLabel.textContent = d.label;
-          altPrice.textContent = d.price;
-          barQual.style.width = d.qualWidth;
-          barQualText.textContent = d.qualLabel;
-          marketNote.innerHTML = d.note;
+          document.getElementById('anchorAlt1Label').textContent = d.label;
+          document.getElementById('anchorAlt1Price').textContent = d.price;
+          document.getElementById('marketNote').innerHTML = d.note;
         });
       });
 
-      const simTicket = document.getElementById('simTicket');
-      const simClients = document.getElementById('simClients');
-      const simMargin = document.getElementById('simMargin');
-      const sharePills = document.querySelectorAll('.share-pill');
+      const simTicket = document.getElementById('simTicket'), simClients = document.getElementById('simClients'), simMargin = document.getElementById('simMargin');
       let sharePct = 20;
       const fmtUSD = n => (n < 0 ? '-$' : '$') + Math.abs(Math.round(n)).toLocaleString('en-US') + ' USD';
-
       function calcSim() {
-        const ticket = Number(simTicket.value);
-        const clients = Number(simClients.value);
-        const margin = Number(simMargin.value);
-
+        const ticket = Number(simTicket.value), clients = Number(simClients.value), margin = Number(simMargin.value);
         document.getElementById('outTicket').textContent = fmtUSD(ticket);
         document.getElementById('outClients').textContent = clients + (clients === 1 ? ' cliente' : ' clientes');
         document.getElementById('outMargin').textContent = margin + '%';
         document.getElementById('outShareLabel').textContent = sharePct + '%';
-
-        const gross = ticket * clients;
-        const netBefore = gross * (margin / 100);
-        const fee = 1500;
-        const shareCost = netBefore * (sharePct / 100);
-        const clientKeep = netBefore - fee - shareCost;
-
+        const gross = ticket * clients, netBefore = gross * (margin / 100), fee = 1500, shareCost = netBefore * (sharePct / 100), clientKeep = netBefore - fee - shareCost;
         document.getElementById('resGross').textContent = fmtUSD(gross);
         document.getElementById('resNetBefore').textContent = fmtUSD(netBefore);
         document.getElementById('resShareDesc').textContent = sharePct === 0 ? 'Participación referencial (Solo Fee)' : `Participación referencial (${sharePct}%)`;
         document.getElementById('resShareCost').textContent = shareCost > 0 ? '-' + fmtUSD(shareCost) : '$0 USD';
         document.getElementById('resClientKeep').textContent = fmtUSD(clientKeep) + ' / mes';
-
         const netMult = fee > 0 ? (clientKeep / fee) : 0;
-        document.getElementById('resMultNote').textContent = clientKeep > 0
-          ? `Excedente limpio equivalente a ${netMult.toFixed(1)}x el fee base.`
-          : 'Ajusta ticket o volumen para superar el punto de equilibrio del retainer.';
+        document.getElementById('resMultNote').textContent = clientKeep > 0 ? `Excedente limpio equivalente a ${netMult.toFixed(1)}x el fee base.` : 'Ajusta ticket o volumen para superar el punto de equilibrio del retainer.';
       }
-
       [simTicket, simClients, simMargin].forEach(el => el && el.addEventListener('input', calcSim));
-      sharePills.forEach(p => p.addEventListener('click', () => {
-        sharePills.forEach(x => x.classList.remove('is-active'));
-        p.classList.add('is-active');
-        sharePct = Number(p.dataset.share);
-        calcSim();
-      }));
+      document.querySelectorAll('.share-pill').forEach(p => p.addEventListener('click', () => { document.querySelectorAll('.share-pill').forEach(x => x.classList.remove('is-active')); p.classList.add('is-active'); sharePct = Number(p.dataset.share); calcSim(); }));
       calcSim();
 
       let attachedScenario = '';
@@ -994,88 +724,29 @@
       });
 
       let selectedFocus = 'Cuenta Premium Local ($1,500/mes)';
-      const choiceBtns = document.querySelectorAll('.choice-btn');
-      choiceBtns.forEach(btn => btn.addEventListener('click', () => {
-        choiceBtns.forEach(b => b.classList.remove('is-selected'));
-        btn.classList.add('is-selected');
-        selectedFocus = btn.dataset.focus;
-      }));
+      document.querySelectorAll('.choice-btn').forEach(btn => btn.addEventListener('click', () => { document.querySelectorAll('.choice-btn').forEach(b => b.classList.remove('is-selected')); btn.classList.add('is-selected'); selectedFocus = btn.dataset.focus; }));
+      const step1 = document.getElementById('formStep1'), step2 = document.getElementById('formStep2'), bar2 = document.getElementById('stepBar2');
+      document.getElementById('nextStepBtn').addEventListener('click', () => { step1.classList.add('hidden-step'); step2.classList.remove('hidden-step'); bar2.classList.add('is-done'); });
+      document.getElementById('backStepBtn').addEventListener('click', () => { step2.classList.add('hidden-step'); step1.classList.remove('hidden-step'); bar2.classList.remove('is-done'); });
 
-      const step1 = document.getElementById('formStep1');
-      const step2 = document.getElementById('formStep2');
-      const bar2 = document.getElementById('stepBar2');
-      document.getElementById('nextStepBtn').addEventListener('click', () => {
-        step1.classList.add('hidden-step');
-        step2.classList.remove('hidden-step');
-        bar2.classList.add('is-done');
-      });
-      document.getElementById('backStepBtn').addEventListener('click', () => {
-        step2.classList.add('hidden-step');
-        step1.classList.remove('hidden-step');
-        bar2.classList.remove('is-done');
-      });
-
-      const form = document.getElementById('gphLeadForm');
-      const fb = document.getElementById('gphFeedback');
-      const submitBtn = document.getElementById('gphSubmitBtn');
-
+      const form = document.getElementById('gphLeadForm'), fb = document.getElementById('gphFeedback'), submitBtn = document.getElementById('gphSubmitBtn');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const nombre = document.getElementById('gphNombre').value.trim();
-        const empresa = document.getElementById('gphEmpresa').value.trim();
-        const whatsapp = document.getElementById('gphWhatsapp').value.trim();
-        const email = document.getElementById('gphEmail').value.trim();
-        const ticketRange = document.getElementById('gphTicketSelect').value;
-        const notas = document.getElementById('gphNotas').value.trim();
-
-        if (!nombre || !empresa || !whatsapp) {
-          fb.className = 'form-feedback is-err';
-          fb.textContent = 'Completa nombre, empresa y WhatsApp para enviar tu evaluación.';
-          return;
-        }
-        const orig = submitBtn.textContent;
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Registrando postulación B2B…';
-        fb.className = 'form-feedback';
-
+        const nombre = document.getElementById('gphNombre').value.trim(), empresa = document.getElementById('gphEmpresa').value.trim(), whatsapp = document.getElementById('gphWhatsapp').value.trim(), email = document.getElementById('gphEmail').value.trim(), ticketRange = document.getElementById('gphTicketSelect').value, notas = document.getElementById('gphNotas').value.trim();
+        if (!nombre || !empresa || !whatsapp) { fb.className = 'form-feedback is-err'; fb.textContent = 'Completa nombre, empresa y WhatsApp para enviar tu evaluación.'; return; }
+        const orig = submitBtn.textContent; submitBtn.disabled = true; submitBtn.textContent = 'Registrando postulación B2B…'; fb.className = 'form-feedback';
         try {
-          const res = await fetch('/api/leads', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            keepalive: true,
-            body: JSON.stringify({
-              action: 'submit',
-              subdominio: 'GrowthPartnerHouse',
-              subdominioLabel: 'Growth Partner House (GPH)',
-              categoria: 'Consultoría B2B & Adquisición',
-              nombre, whatsapp, email, interes: selectedFocus,
-              detalles: {
-                Empresa: empresa, Mercado_Objetivo: selectedFocus,
-                Ticket_B2B: ticketRange, Escenario_Simulado: attachedScenario || 'No adjuntado',
-                Notas: notas || 'Sin notas adicionales'
-              },
-              origenUrl: window.location.href
-            })
-          });
+          const res = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ action: 'submit', subdominio: 'GrowthPartnerHouse', subdominioLabel: 'Growth Partner House (GPH)', categoria: 'Consultoría B2B & Adquisición', nombre, whatsapp, email, interes: selectedFocus, detalles: { Empresa: empresa, Mercado_Objetivo: selectedFocus, Ticket_B2B: ticketRange, Escenario_Simulado: attachedScenario || 'No adjuntado', Notas: notas || 'Sin notas adicionales' }, origenUrl: window.location.href }) });
           const data = await res.json().catch(() => ({ ok: false }));
-          if (!res.ok || !data.ok) throw new Error('Error');
-          fb.className = 'form-feedback is-ok';
-          fb.textContent = `Evaluación recibida para ${empresa}. Revisaremos encaje bajo el Plan 15K y responderemos vía WhatsApp.`;
-          form.reset();
-        } catch (_) {
-          fb.className = 'form-feedback is-err';
-          fb.textContent = 'Error de conexión al registrar tu solicitud. Intenta nuevamente.';
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.textContent = orig;
-        }
+          if (!res.ok || !data.ok) throw new Error('Err');
+          fb.className = 'form-feedback is-ok'; fb.textContent = `Evaluación recibida para ${empresa}. Revisaremos encaje bajo el Plan 15K y responderemos vía WhatsApp.`; form.reset();
+        } catch (_) { fb.className = 'form-feedback is-err'; fb.textContent = 'Error de conexión al registrar tu solicitud. Intenta nuevamente.'; }
+        finally { submitBtn.disabled = false; submitBtn.textContent = orig; }
       });
 
       const revEls = document.querySelectorAll('[data-reveal]');
       if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver((entries) => {
-          entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
-        }, { threshold: 0.12 });
+        const io = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } }); }, { threshold: 0.1 });
         revEls.forEach(el => io.observe(el));
       } else { revEls.forEach(el => el.classList.add('is-visible')); }
     })();
